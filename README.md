@@ -35,16 +35,16 @@ The goal is simple: **practice daily, think deeply, and get better at solving pr
     <img src="https://img.shields.io/badge/Active_Days-250_Days-blue?style=for-the-badge&logo=calendar&logoColor=white" alt="Active Days" />
   </a>&nbsp;&nbsp;
   <a href="https://leetcode.com/u/calligraphyguruji/">
-    <img src="https://img.shields.io/badge/Problems_Solved-344-2ecc71?style=for-the-badge&logo=codeforces&logoColor=white" alt="Solved" />
+    <img src="https://img.shields.io/badge/Problems_Solved-345-2ecc71?style=for-the-badge&logo=codeforces&logoColor=white" alt="Solved" />
   </a>
 </p>
 
 | Metric | Count | Percentage |
 |:---|:---:|:---:|
-| 🟢 **Easy** | 105 | 30.5% |
-| 🟡 **Medium** | 201 | 58.4% |
+| 🟢 **Easy** | 105 | 30.4% |
+| 🟡 **Medium** | 202 | 58.6% |
 | 🔴 **Hard** | 38 | 11.0% |
-| 🎯 **Total Solved** | **344** | **100%** |
+| 🎯 **Total Solved** | **345** | **100%** |
 | 🔥 **Current Streak** | **136 Days** | — |
 | 📅 **Total Active Days** | **250 Days** | — |
 
@@ -625,6 +625,7 @@ public:
 | 0019 | [Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | 🟡 `Medium` | [🪢 Linked List](Linked-List/) | [Problem](Linked-List/0019-remove-nth-node-from-end-of-list/) | [Solution](Linked-List/0019-remove-nth-node-from-end-of-list/0019-remove-nth-node-from-end-of-list.cpp) |
 | 0020 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | 🟢 `Easy` | [📦 Arrays & Hashing](Arrays/) | [Problem](Arrays/0020-valid-parentheses/) | [Solution](Arrays/0020-valid-parentheses/0020-valid-parentheses.cpp) |
 | 0021 | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | 🟢 `Easy` | [🪢 Linked List](Linked-List/) | [Problem](Linked-List/0021-merge-two-sorted-lists/) | [Solution](Linked-List/0021-merge-two-sorted-lists/0021-merge-two-sorted-lists.cpp) |
+| 0022 | [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | 🟡 `Medium` | [🔄 Backtracking](Backtracking/) | [Problem](Backtracking/0022-generate-parentheses/) | [Solution](Backtracking/0022-generate-parentheses/0022-generate-parentheses.cpp) |
 | 0023 | [Merge k Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/) | 🔴 `Hard` | [🪢 Linked List](Linked-List/) | [Problem](Linked-List/0023-merge-k-sorted-lists/) | [Solution](Linked-List/0023-merge-k-sorted-lists/0023-merge-k-sorted-lists.cpp) |
 | 0024 | [Swap Nodes in Pairs](https://leetcode.com/problems/swap-nodes-in-pairs/) | 🟡 `Medium` | [🪢 Linked List](Linked-List/) | [Problem](Linked-List/0024-swap-nodes-in-pairs/) | [Solution](Linked-List/0024-swap-nodes-in-pairs/0024-swap-nodes-in-pairs.cpp) |
 | 0025 | [Reverse Nodes in k-Group](https://leetcode.com/problems/reverse-nodes-in-k-group/) | 🔴 `Hard` | [🪢 Linked List](Linked-List/) | [Problem](Linked-List/0025-reverse-nodes-in-k-group/) | [Solution](Linked-List/0025-reverse-nodes-in-k-group/0025-reverse-nodes-in-k-group.cpp) |
@@ -1891,11 +1892,11 @@ This repository is created **purely for learning and educational purposes**. The
 <!-- NEETCODE150:START -->
 ## NeetCode 150 — Progress Tracker
 
-**Total Questions:** 150 · **Solved Questions:** 117 · **Remaining Questions:** 33
+**Total Questions:** 150 · **Solved Questions:** 118 · **Remaining Questions:** 32
 
-**Completion:** 78.0%
+**Completion:** 78.7%
 
-Progress: ███████████████░░░░░ 78.0%
+Progress: ███████████████░░░░░ 78.7%
 
 Official [roadmap](https://neetcode.io/roadmap) and [practice list](https://neetcode.io/practice), verified 2026-10-18. Topics follow the current official practice order; the roadmap itself is a dependency graph. Titles and ordering are preserved from NeetCode; LeetCode IDs and URLs are cross-checked against its catalog.
 
@@ -2003,7 +2004,7 @@ Generated from existing solution files. Run `python3 organize.py` to refresh; do
 | 61 | Design Add And Search Words Data Structure | Medium | [LeetCode #211](https://leetcode.com/problems/design-add-and-search-words-data-structure/) | ✅ Yes | [Solution](Trees/0211-design-add-and-search-words-data-structure/0211-design-add-and-search-words-data-structure.cpp) |
 | 62 | Word Search II | Hard | [LeetCode #212](https://leetcode.com/problems/word-search-ii/) | ✅ Yes | [Solution](Trees/0212-word-search-ii/0212-word-search-ii.cpp) |
 
-### Backtracking — 8/10 Solved (80.0%)
+### Backtracking — 9/10 Solved (90.0%)
 
 | # | Problem | Difficulty | LeetCode Link | Solved | Solution |
 |---:|:---|:---:|:---:|:---:|:---|
@@ -2012,7 +2013,7 @@ Generated from existing solution files. Run `python3 organize.py` to refresh; do
 | 65 | Combination Sum II | Medium | [LeetCode #40](https://leetcode.com/problems/combination-sum-ii/) | ✅ Yes | [Solution](Backtracking/0040-combination-sum-ii/0040-combination-sum-ii.cpp) |
 | 66 | Permutations | Medium | [LeetCode #46](https://leetcode.com/problems/permutations/) | ✅ Yes | [Solution](Backtracking/0046-permutations/0046-permutations.cpp) |
 | 67 | Subsets II | Medium | [LeetCode #90](https://leetcode.com/problems/subsets-ii/) | ✅ Yes | [Solution](Backtracking/0090-subsets-ii/0090-subsets-ii.cpp) |
-| 68 | Generate Parentheses | Medium | [LeetCode #22](https://leetcode.com/problems/generate-parentheses/) | ❌ No | — |
+| 68 | Generate Parentheses | Medium | [LeetCode #22](https://leetcode.com/problems/generate-parentheses/) | ✅ Yes | [Solution](Backtracking/0022-generate-parentheses/0022-generate-parentheses.cpp) |
 | 69 | Word Search | Medium | [LeetCode #79](https://leetcode.com/problems/word-search/) | ✅ Yes | [Solution](Backtracking/0079-word-search/0079-word-search.cpp) |
 | 70 | Palindrome Partitioning | Medium | [LeetCode #131](https://leetcode.com/problems/palindrome-partitioning/) | ✅ Yes | [Solution](Backtracking/0131-palindrome-partitioning/0131-palindrome-partitioning.cpp) |
 | 71 | Letter Combinations of a Phone Number | Medium | [LeetCode #17](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) | ❌ No | — |

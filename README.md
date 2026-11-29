@@ -1554,6 +1554,7 @@ This repository is created **purely for learning and educational purposes**. The
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0020-valid-parentheses](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0020-valid-parentheses) |
+| [0022-generate-parentheses](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0022-generate-parentheses) |
 | [0043-multiply-strings](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0043-multiply-strings) |
 | [0076-minimum-window-substring](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0076-minimum-window-substring) |
 | [0125-valid-palindrome](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0125-valid-palindrome) |
@@ -1598,6 +1599,7 @@ This repository is created **purely for learning and educational purposes**. The
 ## Dynamic Programming
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0022-generate-parentheses) |
 | [0042-trapping-rain-water](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0055-jump-game) |
@@ -1797,6 +1799,7 @@ This repository is created **purely for learning and educational purposes**. The
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0020-valid-parentheses) |
+| [0022-generate-parentheses](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0022-generate-parentheses) |
 ## Binary Tree
 |  |
 | ------- |
@@ -1861,6 +1864,7 @@ This repository is created **purely for learning and educational purposes**. The
 ## Backtracking
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0022-generate-parentheses) |
 | [0212-word-search-ii](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0212-word-search-ii) |
 ## Rolling Hash
 |  |

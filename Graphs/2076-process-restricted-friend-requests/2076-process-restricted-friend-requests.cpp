@@ -1,5 +1,22 @@
 class Solution {
 public:
+    //Approach : DSU(Disjoint Set Union)
+
+    // Time Complexity : O(n + Q * R * α(n))
+    /* n = number of people, Q = requests.size(), R = restrictions.size()
+    * Initialization: O(n) to set parent[i] = i and rank[i] = 0
+    * Outer loop runs Q times (once per request)
+    * Inside each request: up to R restriction checks, each calling find() twice
+    * Each find() takes O(α(n)) amortized (inverse Ackermann, ~O(1))
+    * Total: O(n + Q * R * α(n)) -> with n, Q, R <= 1000, ~10^6 ops (fast)
+    */
+
+    // Space Complexity : O(n) auxiliary  [O(n + Q) including output]
+    /* parent and rank arrays: O(n)
+    * find() recursion stack: O(α(n)) amortized (~O(1))
+    * result vector: O(Q) output space
+    */
+    
     //Make DSU functions   
     vector<int> parent;
     vector<int> rank;

@@ -35,16 +35,16 @@ The goal is simple: **practice daily, think deeply, and get better at solving pr
     <img src="https://img.shields.io/badge/Active_Days-250_Days-blue?style=for-the-badge&logo=calendar&logoColor=white" alt="Active Days" />
   </a>&nbsp;&nbsp;
   <a href="https://leetcode.com/u/calligraphyguruji/">
-    <img src="https://img.shields.io/badge/Problems_Solved-343-2ecc71?style=for-the-badge&logo=codeforces&logoColor=white" alt="Solved" />
+    <img src="https://img.shields.io/badge/Problems_Solved-344-2ecc71?style=for-the-badge&logo=codeforces&logoColor=white" alt="Solved" />
   </a>
 </p>
 
 | Metric | Count | Percentage |
 |:---|:---:|:---:|
-| 🟢 **Easy** | 105 | 30.6% |
-| 🟡 **Medium** | 200 | 58.3% |
-| 🔴 **Hard** | 38 | 11.1% |
-| 🎯 **Total Solved** | **343** | **100%** |
+| 🟢 **Easy** | 105 | 30.5% |
+| 🟡 **Medium** | 201 | 58.4% |
+| 🔴 **Hard** | 38 | 11.0% |
+| 🎯 **Total Solved** | **344** | **100%** |
 | 🔥 **Current Streak** | **136 Days** | — |
 | 📅 **Total Active Days** | **250 Days** | — |
 
@@ -813,6 +813,7 @@ public:
 | 0947 | [Most Stones Removed with Same Row or Column](https://leetcode.com/problems/most-stones-removed-with-same-row-or-column/) | 🟡 `Medium` | [🕸️ Graphs & BFS/DFS](Graphs/) | [Problem](Graphs/0947-most-stones-removed-with-same-row-or-column/) | [Solution](Graphs/0947-most-stones-removed-with-same-row-or-column/0947-most-stones-removed-with-same-row-or-column.cpp) |
 | 0951 | [Flip Equivalent Binary Trees](https://leetcode.com/problems/flip-equivalent-binary-trees/) | 🟡 `Medium` | [🌳 Trees & Binary Search Trees](Trees/) | [Problem](Trees/0951-flip-equivalent-binary-trees/) | [Solution](Trees/0951-flip-equivalent-binary-trees/0951-flip-equivalent-binary-trees.cpp) |
 | 0958 | [Check Completeness of a Binary Tree](https://leetcode.com/problems/check-completeness-of-a-binary-tree/) | 🟡 `Medium` | [🌳 Trees & Binary Search Trees](Trees/) | [Problem](Trees/0958-check-completeness-of-a-binary-tree/) | [Solution](Trees/0958-check-completeness-of-a-binary-tree/0958-check-completeness-of-a-binary-tree.cpp) |
+| 0973 | [K Closest Points to Origin](https://leetcode.com/problems/k-closest-points-to-origin/) | 🟡 `Medium` | [⛰️ Heaps & Priority Queues](Heaps/) | [Problem](Heaps/0973-k-closest-points-to-origin/) | [Solution](Heaps/0973-k-closest-points-to-origin/0973-k-closest-points-to-origin.cpp) |
 | 0979 | [Distribute Coins in Binary Tree](https://leetcode.com/problems/distribute-coins-in-binary-tree/) | 🟡 `Medium` | [🌳 Trees & Binary Search Trees](Trees/) | [Problem](Trees/0979-distribute-coins-in-binary-tree/) | [Solution](Trees/0979-distribute-coins-in-binary-tree/0979-distribute-coins-in-binary-tree.cpp) |
 | 0981 | [Time Based Key-Value Store](https://leetcode.com/problems/time-based-key-value-store/) | 🟡 `Medium` | [🔍 Binary Search](BinarySearch/) | [Problem](BinarySearch/0981-time-based-key-value-store/) | [Solution](BinarySearch/0981-time-based-key-value-store/0981-time-based-key-value-store.cpp) |
 | 0988 | [Smallest String Starting From Leaf](https://leetcode.com/problems/smallest-string-starting-from-leaf/) | 🟡 `Medium` | [🌳 Trees & Binary Search Trees](Trees/) | [Problem](Trees/0988-smallest-string-starting-from-leaf/) | [Solution](Trees/0988-smallest-string-starting-from-leaf/0988-smallest-string-starting-from-leaf.cpp) |
@@ -1886,11 +1887,11 @@ This repository is created **purely for learning and educational purposes**. The
 <!-- NEETCODE150:START -->
 ## NeetCode 150 — Progress Tracker
 
-**Total Questions:** 150 · **Solved Questions:** 116 · **Remaining Questions:** 34
+**Total Questions:** 150 · **Solved Questions:** 117 · **Remaining Questions:** 33
 
-**Completion:** 77.3%
+**Completion:** 78.0%
 
-Progress: ███████████████░░░░░ 77.3%
+Progress: ███████████████░░░░░ 78.0%
 
 Official [roadmap](https://neetcode.io/roadmap) and [practice list](https://neetcode.io/practice), verified 2026-10-18. Topics follow the current official practice order; the roadmap itself is a dependency graph. Titles and ordering are preserved from NeetCode; LeetCode IDs and URLs are cross-checked against its catalog.
 
@@ -2013,13 +2014,13 @@ Generated from existing solution files. Run `python3 organize.py` to refresh; do
 | 71 | Letter Combinations of a Phone Number | Medium | [LeetCode #17](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) | ❌ No | — |
 | 72 | N Queens | Hard | [LeetCode #51](https://leetcode.com/problems/n-queens/) | ✅ Yes | [Solution](Backtracking/0051-n-queens/0051-n-queens.cpp) |
 
-### Heap / Priority Queue — 3/7 Solved (42.9%)
+### Heap / Priority Queue — 4/7 Solved (57.1%)
 
 | # | Problem | Difficulty | LeetCode Link | Solved | Solution |
 |---:|:---|:---:|:---:|:---:|:---|
 | 73 | Kth Largest Element In a Stream | Easy | [LeetCode #703](https://leetcode.com/problems/kth-largest-element-in-a-stream/) | ✅ Yes | [Solution](Heaps/0703-kth-largest-element-in-a-stream/0703-kth-largest-element-in-a-stream.cpp) |
 | 74 | Last Stone Weight | Easy | [LeetCode #1046](https://leetcode.com/problems/last-stone-weight/) | ✅ Yes | [Solution](Heaps/1046-last-stone-weight/1046-last-stone-weight.cpp) |
-| 75 | K Closest Points to Origin | Medium | [LeetCode #973](https://leetcode.com/problems/k-closest-points-to-origin/) | ❌ No | — |
+| 75 | K Closest Points to Origin | Medium | [LeetCode #973](https://leetcode.com/problems/k-closest-points-to-origin/) | ✅ Yes | [Solution](Heaps/0973-k-closest-points-to-origin/0973-k-closest-points-to-origin.cpp) |
 | 76 | Kth Largest Element In An Array | Medium | [LeetCode #215](https://leetcode.com/problems/kth-largest-element-in-an-array/) | ✅ Yes | [Solution](Heaps/0215-kth-largest-element-in-an-array/0215-kth-largest-element-in-an-array.cpp) |
 | 77 | Task Scheduler | Medium | [LeetCode #621](https://leetcode.com/problems/task-scheduler/) | ❌ No | — |
 | 78 | Design Twitter | Medium | [LeetCode #355](https://leetcode.com/problems/design-twitter/) | ❌ No | — |

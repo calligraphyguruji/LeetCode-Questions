@@ -3,11 +3,15 @@ public:
     //Approach : Optimised
 
     //Time Complexity = O(n * logk) =>
-    /* 
+    /* Loop runs n times: O(n)
+     * Each heap push/pop (size <= k + 1): O(logk)
+     * Extracting k elements from heap: O(k * logk)
+     * Total: O(n * logk)
     */
 
-    //Space Complexity = O(n) =>
-    /*
+    //Space Complexity = O(k) =>
+    /* Max-heap stores at most k + 1 elements: O(k) auxiliary
+     * Output array (ans): O(k)
     */
 
 

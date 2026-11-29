@@ -1,15 +1,13 @@
 class Solution {
 public:
-    //Approach : Brute Force
+    //Approach : Optimised
 
-    //Time Complexity = O(n * logn) =>
-    /* Compute dist : O(n)
-    * Sorting : O(n * logn)
+    //Time Complexity = O(n * logk) =>
+    /* 
     */
 
     //Space Complexity = O(n) =>
-    /* Sorting stack space : O(logn)
-    * Output array : O(n)
+    /*
     */
 
 
@@ -17,26 +15,36 @@ public:
 
         int n = points.size();
 
-        // Step 1: Compute dist = x*x + y*y for all n points, store {dist, index}
-        vector<pair<int, int>> dists;
-        dists.reserve(n);
+        //1.) Intialization : Create an empty max - heap {sq_dist, idx}
+        priority_queue<pair<int, int>> heap;
 
+        //2.) Main Traversal :
+        //Loop i from 0 to n - 1
         for(int i = 0; i < n; i++){
+
             int x = points[i][0];
             int y = points[i][1];
 
-            dists.push_back({x * x + y * y, i});
+            int d = x * x + y * y;
+
+            //3.) Heap size check & Decision:
+            heap.push({d, i});
+
+            if(heap.size() > k){
+                heap.pop();
+            }
+
         }
 
-        // Step 2: Sort in ascending order by dist
-        sort(dists.begin(), dists.end());
-
-        // Step 3: Return the first k points
+        //4.) Return : Extract remaining k indices from heap & build result array
         vector<vector<int>> ans;
-        ans.reserve(k);
-       
+
         for(int i = 0; i < k; i++){
-            ans.push_back(points[dists[i].second]);
+
+            int idx = heap.top().second;
+            heap.pop();
+
+            ans.push_back(points[idx]);
         }
 
         return ans;

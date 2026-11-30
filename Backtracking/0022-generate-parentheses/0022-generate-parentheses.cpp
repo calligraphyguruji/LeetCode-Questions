@@ -4,16 +4,16 @@ public:
 
     //Time Complexity = O(4^n / sqrt(n)) =>
     /*
-       Total valid combinations = nth Catalan number C_n = (1/(n+1)) * (2n choose n) ~ 4^n / (n * sqrt(n)).
-       Each valid string of length 2n takes O(n) time to copy into result.
-       Total Time = O(C_n * n) = O(4^n / sqrt(n)).
+    * Total valid combinations = nth Catalan number C_n = (1/(n+1)) * (2n choose n) ~ 4^n / (n * sqrt(n)).
+    * Each valid string of length 2n takes O(n) time to copy into result.
+    * Total Time = O(C_n * n) = O(4^n / sqrt(n)).
     */
 
     //Space Complexity = O(n) auxiliary =>
     /*
-       Recursion stack depth reaches at most 2n = O(n).
-       Current string `curr` holds at most 2n characters = O(n).
-       (Excluding output list `result`, which takes O(4^n / sqrt(n)) space.)
+    * Recursion stack depth reaches at most 2n = O(n).
+    * Current string `curr` holds at most 2n characters = O(n).
+    * (Excluding output list `result`, which takes O(4^n / sqrt(n)) space.)
     */
 
     void solve(int n, int open, int close, string& curr, vector<string>& result){

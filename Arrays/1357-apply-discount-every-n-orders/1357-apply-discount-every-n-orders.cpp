@@ -1,5 +1,19 @@
 class Cashier {
 public:
+    //Approach : Hash Map + Counter
+
+    //Time Complexity = O(P) for Cashier, O(M) for getBill =>
+    /*
+    * Cashier(): Loops once through `products` of size P to populate `priceMap` -> O(P).
+    * getBill(): Loops once through `product` of size M, doing O(1) lookup per item -> O(M).
+    */
+
+    //Space Complexity = O(P) (or O(1) fixed) =>
+    /*
+    * `priceMap[201]` uses fixed 201-int array -> O(1) constant auxiliary space (O(max_id) / O(P) conceptually).
+    * `n`, `discount`, `customerCount` use O(1) space.
+    */
+
     int n;
     int discount;
     int count = 0;

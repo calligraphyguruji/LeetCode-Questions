@@ -1,5 +1,20 @@
 class Solution {
 public:
+    //Approach : Binary Search + Inclusion-Exclusion
+
+    //Time Complexity = O(log(max_ans) + log(max(a, b, c))) => O(log(2e9))
+    /* 
+    * LCM/GCD Precompute : O(log(max(a, b, c)))
+    * Binary Search      : O(log(max_ans)), at most 31 iterations (high <= 2 * 10^9)
+    * cnt                : O(1) per iteration (constant arithmetic operations)
+    */
+
+    //Space Complexity = O(1) =>
+    /* 
+    * No extra data structures are used for storage.
+    * Only a few scalar variables used : O(1)
+    */
+
     int nthUglyNumber(int n, int a, int b, int c) {
         // Step 1: Initialization
         // Divide before multiplying to prevent 64-bit overflow

@@ -1336,6 +1336,7 @@ This repository is created **purely for learning and educational purposes**. The
 | [0435-non-overlapping-intervals](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0435-non-overlapping-intervals) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0621-task-scheduler](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0621-task-scheduler) |
 | [0704-binary-search](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0704-binary-search) |
 | [0739-daily-temperatures](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0739-daily-temperatures) |
 | [0746-min-cost-climbing-stairs](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0746-min-cost-climbing-stairs) |
@@ -1399,6 +1400,7 @@ This repository is created **purely for learning and educational purposes**. The
 | [0347-top-k-frequent-elements](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0347-top-k-frequent-elements) |
 | [0435-non-overlapping-intervals](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0435-non-overlapping-intervals) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0621-task-scheduler](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0621-task-scheduler) |
 | [0846-hand-of-straights](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0846-hand-of-straights) |
 | [0853-car-fleet](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0853-car-fleet) |
 | [0973-k-closest-points-to-origin](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0973-k-closest-points-to-origin) |
@@ -1426,6 +1428,7 @@ This repository is created **purely for learning and educational purposes**. The
 | [0355-design-twitter](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0355-design-twitter) |
 | [0424-longest-repeating-character-replacement](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0424-longest-repeating-character-replacement) |
 | [0567-permutation-in-string](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0567-permutation-in-string) |
+| [0621-task-scheduler](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0621-task-scheduler) |
 | [0846-hand-of-straights](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0846-hand-of-straights) |
 | [0981-time-based-key-value-store](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0981-time-based-key-value-store) |
 | [1357-apply-discount-every-n-orders](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/1357-apply-discount-every-n-orders) |
@@ -1450,6 +1453,7 @@ This repository is created **purely for learning and educational purposes**. The
 | [0239-sliding-window-maximum](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0239-sliding-window-maximum) |
 | [0347-top-k-frequent-elements](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0347-top-k-frequent-elements) |
 | [0355-design-twitter](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0355-design-twitter) |
+| [0621-task-scheduler](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0621-task-scheduler) |
 | [0973-k-closest-points-to-origin](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0973-k-closest-points-to-origin) |
 | [1046-last-stone-weight](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/1046-last-stone-weight) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
@@ -1464,6 +1468,7 @@ This repository is created **purely for learning and educational purposes**. The
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0347-top-k-frequent-elements) |
+| [0621-task-scheduler](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0621-task-scheduler) |
 | [2013-detect-squares](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/2013-detect-squares) |
 ## Quickselect
 |  |
@@ -1591,6 +1596,7 @@ This repository is created **purely for learning and educational purposes**. The
 | [0045-jump-game-ii](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0055-jump-game) |
 | [0435-non-overlapping-intervals](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0435-non-overlapping-intervals) |
+| [0621-task-scheduler](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0621-task-scheduler) |
 | [0846-hand-of-straights](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0846-hand-of-straights) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/3789-minimum-cost-to-acquire-required-items) |

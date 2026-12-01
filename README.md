@@ -1384,6 +1384,7 @@ This repository is created **purely for learning and educational purposes**. The
 | [0704-binary-search](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0875-koko-eating-bananas) |
 | [0981-time-based-key-value-store](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0981-time-based-key-value-store) |
+| [1201-ugly-number-iii](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [3934-smallest-unique-subarray](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/3934-smallest-unique-subarray) |
@@ -1509,6 +1510,7 @@ This repository is created **purely for learning and educational purposes**. The
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0973-k-closest-points-to-origin](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0973-k-closest-points-to-origin) |
+| [1201-ugly-number-iii](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2409-count-days-spent-together](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/2409-count-days-spent-together) |
@@ -1643,6 +1645,7 @@ This repository is created **purely for learning and educational purposes**. The
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/1201-ugly-number-iii) |
 | [2413-smallest-even-multiple](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/2413-smallest-even-multiple) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Depth-First Search
@@ -1891,6 +1894,26 @@ This repository is created **purely for learning and educational purposes**. The
 |  |
 | ------- |
 | [0973-k-closest-points-to-origin](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0973-k-closest-points-to-origin) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
 
 <!-- NEETCODE150:START -->

@@ -1430,6 +1430,7 @@ This repository is created **purely for learning and educational purposes**. The
 | [0424-longest-repeating-character-replacement](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0424-longest-repeating-character-replacement) |
 | [0567-permutation-in-string](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0567-permutation-in-string) |
 | [0621-task-scheduler](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0621-task-scheduler) |
+| [0763-partition-labels](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0763-partition-labels) |
 | [0846-hand-of-straights](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0846-hand-of-straights) |
 | [0981-time-based-key-value-store](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0981-time-based-key-value-store) |
 | [1357-apply-discount-every-n-orders](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/1357-apply-discount-every-n-orders) |
@@ -1563,6 +1564,7 @@ This repository is created **purely for learning and educational purposes**. The
 | [0202-happy-number](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0202-happy-number) |
 | [0287-find-the-duplicate-number](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0287-find-the-duplicate-number) |
 | [0567-permutation-in-string](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0567-permutation-in-string) |
+| [0763-partition-labels](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0763-partition-labels) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 ## String
@@ -1580,6 +1582,7 @@ This repository is created **purely for learning and educational purposes**. The
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0424-longest-repeating-character-replacement](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0424-longest-repeating-character-replacement) |
 | [0567-permutation-in-string](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0567-permutation-in-string) |
+| [0763-partition-labels](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0763-partition-labels) |
 | [0981-time-based-key-value-store](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0981-time-based-key-value-store) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -1598,6 +1601,7 @@ This repository is created **purely for learning and educational purposes**. The
 | [0055-jump-game](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0055-jump-game) |
 | [0435-non-overlapping-intervals](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0435-non-overlapping-intervals) |
 | [0621-task-scheduler](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0621-task-scheduler) |
+| [0763-partition-labels](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0763-partition-labels) |
 | [0846-hand-of-straights](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0846-hand-of-straights) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/3789-minimum-cost-to-acquire-required-items) |

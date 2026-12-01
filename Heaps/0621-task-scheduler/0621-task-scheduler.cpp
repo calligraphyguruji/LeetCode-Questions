@@ -1,5 +1,22 @@
 class Solution {
 public:
+    //Approach: Max-Heap + Queue
+
+    //Time Complexity = O(T * log26) = O(T) =>
+    /*
+    * Counting frequencies takes O(N), where N = tasks.size().
+    * Main while loop runs T times (T = total CPU intervals, including idle ticks).
+    * In each tick, heap push/pop takes O(log 26) = O(1) since at most 26 unique tasks exist.
+    * Overall time = O(N + T * log 26) = O(T) (as T >= N).
+    */
+
+    //Space Complexity = O(26) = O(1) =>
+    /*
+    * Frequency array holds fixed 26 slots for 'A'-'Z'.
+    * Max-heap and cooldown queue together hold at most 26 active task types at any tick.
+    * Auxiliary space is constant: O(26) = O(1).
+    */
+
     int leastInterval(vector<char>& tasks, int n) {
         // Step 1: Count frequencies of 'A'-'Z'
         vector<int> freq(26, 0);

@@ -1,5 +1,25 @@
 class Twitter {
 public:
+    //Approach : Hash Map / Hash Set + Max-Heap
+
+    // Time Complexity = O(1) for write/follow ops, O(F log F) for getNewsFeed =>
+    /*
+    * postTweet, follow, unfollow : O(1) average
+    *   - Hash map/set lookup, insert, erase, and vector push_back are O(1) amortized.
+    * getNewsFeed : O(F log F)  [where F = number of followees + 1 (self)]
+    *   - Seed Max-Heap with latest tweet from up to F users: O(F log F).
+    *   - Pop & push up to 10 times to extract top 10 tweets: O(10 log F) = O(log F).
+    */
+
+    // Space Complexity = O(T + E) overall, O(F) auxiliary per getNewsFeed =>
+    /*
+    * Overall stored state : O(T + E)
+    *   - T = total tweets stored in `tweets` map.
+    *   - E = total follow edges stored in `following` sets.
+    * Auxiliary per getNewsFeed : O(F) for the Max-Heap + O(1) for `feed` (max 10 IDs).
+    */
+
+
     //Step 1: Initialization
     int time = 0;
     unordered_map<int, vector<pair<int,int>> > tweets;// userId -> [(time, tweetId)]

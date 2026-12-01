@@ -35,16 +35,16 @@ The goal is simple: **practice daily, think deeply, and get better at solving pr
     <img src="https://img.shields.io/badge/Active_Days-252_Days-blue?style=for-the-badge&logo=calendar&logoColor=white" alt="Active Days" />
   </a>&nbsp;&nbsp;
   <a href="https://leetcode.com/u/calligraphyguruji/">
-    <img src="https://img.shields.io/badge/Problems_Solved-348-2ecc71?style=for-the-badge&logo=codeforces&logoColor=white" alt="Solved" />
+    <img src="https://img.shields.io/badge/Problems_Solved-349-2ecc71?style=for-the-badge&logo=codeforces&logoColor=white" alt="Solved" />
   </a>
 </p>
 
 | Metric | Count | Percentage |
 |:---|:---:|:---:|
-| 🟢 **Easy** | 105 | 30.2% |
-| 🟡 **Medium** | 205 | 58.9% |
+| 🟢 **Easy** | 105 | 30.1% |
+| 🟡 **Medium** | 206 | 59.0% |
 | 🔴 **Hard** | 38 | 10.9% |
-| 🎯 **Total Solved** | **348** | **100%** |
+| 🎯 **Total Solved** | **349** | **100%** |
 | 🔥 **Current Streak** | **138 Days** | — |
 | 📅 **Total Active Days** | **252 Days** | — |
 
@@ -781,6 +781,7 @@ public:
 | 0560 | [Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) | 🟡 `Medium` | [📦 Arrays & Hashing](Arrays/) | [Problem](Arrays/0560-subarray-sum-equals-k/) | [Solution](Arrays/0560-subarray-sum-equals-k/0560-subarray-sum-equals-k.cpp) |
 | 0567 | [Permutation in String](https://leetcode.com/problems/permutation-in-string/) | 🟡 `Medium` | [📦 Arrays & Hashing](Arrays/) | [Problem](Arrays/0567-permutation-in-string/) | [Solution](Arrays/0567-permutation-in-string/0567-permutation-in-string.cpp) |
 | 0572 | [Subtree of Another Tree](https://leetcode.com/problems/subtree-of-another-tree/) | 🟢 `Easy` | [🌳 Trees & Binary Search Trees](Trees/) | [Problem](Trees/0572-subtree-of-another-tree/) | [Solution](Trees/0572-subtree-of-another-tree/0572-subtree-of-another-tree.cpp) |
+| 0621 | [Task Scheduler](https://leetcode.com/problems/task-scheduler/) | 🟡 `Medium` | [⛰️ Heaps & Priority Queues](Heaps/) | [Problem](Heaps/0621-task-scheduler/) | [Solution](Heaps/0621-task-scheduler/0621-task-scheduler.cpp) |
 | 0623 | [Add One Row to Tree](https://leetcode.com/problems/add-one-row-to-tree/) | 🟡 `Medium` | [🌳 Trees & Binary Search Trees](Trees/) | [Problem](Trees/0623-add-one-row-to-tree/) | [Solution](Trees/0623-add-one-row-to-tree/0623-add-one-row-to-tree.cpp) |
 | 0646 | [Maximum Length of Pair Chain](https://leetcode.com/problems/maximum-length-of-pair-chain/) | 🟡 `Medium` | [🧩 Dynamic Programming](DynamicProgramming/) | [Problem](DynamicProgramming/0646-maximum-length-of-pair-chain/) | [Solution](DynamicProgramming/0646-maximum-length-of-pair-chain/0646-maximum-length-of-pair-chain.cpp) |
 | 0647 | [Palindromic Substrings](https://leetcode.com/problems/palindromic-substrings/) | 🟡 `Medium` | [🧩 Dynamic Programming](DynamicProgramming/) | [Problem](DynamicProgramming/0647-palindromic-substrings/) | [Solution](DynamicProgramming/0647-palindromic-substrings/0647-palindromic-substrings.cpp) |
@@ -1931,11 +1932,11 @@ This repository is created **purely for learning and educational purposes**. The
 <!-- NEETCODE150:START -->
 ## NeetCode 150 — Progress Tracker
 
-**Total Questions:** 150 · **Solved Questions:** 119 · **Remaining Questions:** 31
+**Total Questions:** 150 · **Solved Questions:** 120 · **Remaining Questions:** 30
 
-**Completion:** 79.3%
+**Completion:** 80.0%
 
-Progress: ███████████████░░░░░ 79.3%
+Progress: ████████████████░░░░ 80.0%
 
 Official [roadmap](https://neetcode.io/roadmap) and [practice list](https://neetcode.io/practice), verified 2026-10-18. Topics follow the current official practice order; the roadmap itself is a dependency graph. Titles and ordering are preserved from NeetCode; LeetCode IDs and URLs are cross-checked against its catalog.
 
@@ -2058,7 +2059,7 @@ Generated from existing solution files. Run `python3 organize.py` to refresh; do
 | 71 | Letter Combinations of a Phone Number | Medium | [LeetCode #17](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) | ❌ No | — |
 | 72 | N Queens | Hard | [LeetCode #51](https://leetcode.com/problems/n-queens/) | ✅ Yes | [Solution](Backtracking/0051-n-queens/0051-n-queens.cpp) |
 
-### Heap / Priority Queue — 5/7 Solved (71.4%)
+### Heap / Priority Queue — 6/7 Solved (85.7%)
 
 | # | Problem | Difficulty | LeetCode Link | Solved | Solution |
 |---:|:---|:---:|:---:|:---:|:---|
@@ -2066,7 +2067,7 @@ Generated from existing solution files. Run `python3 organize.py` to refresh; do
 | 74 | Last Stone Weight | Easy | [LeetCode #1046](https://leetcode.com/problems/last-stone-weight/) | ✅ Yes | [Solution](Heaps/1046-last-stone-weight/1046-last-stone-weight.cpp) |
 | 75 | K Closest Points to Origin | Medium | [LeetCode #973](https://leetcode.com/problems/k-closest-points-to-origin/) | ✅ Yes | [Solution](Heaps/0973-k-closest-points-to-origin/0973-k-closest-points-to-origin.cpp) |
 | 76 | Kth Largest Element In An Array | Medium | [LeetCode #215](https://leetcode.com/problems/kth-largest-element-in-an-array/) | ✅ Yes | [Solution](Heaps/0215-kth-largest-element-in-an-array/0215-kth-largest-element-in-an-array.cpp) |
-| 77 | Task Scheduler | Medium | [LeetCode #621](https://leetcode.com/problems/task-scheduler/) | ❌ No | — |
+| 77 | Task Scheduler | Medium | [LeetCode #621](https://leetcode.com/problems/task-scheduler/) | ✅ Yes | [Solution](Heaps/0621-task-scheduler/0621-task-scheduler.cpp) |
 | 78 | Design Twitter | Medium | [LeetCode #355](https://leetcode.com/problems/design-twitter/) | ✅ Yes | [Solution](Heaps/0355-design-twitter/0355-design-twitter.cpp) |
 | 79 | Find Median From Data Stream | Hard | [LeetCode #295](https://leetcode.com/problems/find-median-from-data-stream/) | ❌ No | — |
 

@@ -35,16 +35,16 @@ The goal is simple: **practice daily, think deeply, and get better at solving pr
     <img src="https://img.shields.io/badge/Active_Days-252_Days-blue?style=for-the-badge&logo=calendar&logoColor=white" alt="Active Days" />
   </a>&nbsp;&nbsp;
   <a href="https://leetcode.com/u/calligraphyguruji/">
-    <img src="https://img.shields.io/badge/Problems_Solved-349-2ecc71?style=for-the-badge&logo=codeforces&logoColor=white" alt="Solved" />
+    <img src="https://img.shields.io/badge/Problems_Solved-350-2ecc71?style=for-the-badge&logo=codeforces&logoColor=white" alt="Solved" />
   </a>
 </p>
 
 | Metric | Count | Percentage |
 |:---|:---:|:---:|
-| 🟢 **Easy** | 105 | 30.1% |
-| 🟡 **Medium** | 206 | 59.0% |
+| 🟢 **Easy** | 105 | 30.0% |
+| 🟡 **Medium** | 207 | 59.1% |
 | 🔴 **Hard** | 38 | 10.9% |
-| 🎯 **Total Solved** | **349** | **100%** |
+| 🎯 **Total Solved** | **350** | **100%** |
 | 🔥 **Current Streak** | **138 Days** | — |
 | 📅 **Total Active Days** | **252 Days** | — |
 
@@ -795,6 +795,7 @@ public:
 | 0739 | [Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | 🟡 `Medium` | [📦 Arrays & Hashing](Arrays/) | [Problem](Arrays/0739-daily-temperatures/) | [Solution](Arrays/0739-daily-temperatures/0739-daily-temperatures.cpp) |
 | 0743 | [Network Delay Time](https://leetcode.com/problems/network-delay-time/) | 🟡 `Medium` | [🕸️ Graphs & BFS/DFS](Graphs/) | [Problem](Graphs/0743-network-delay-time/) | [Solution](Graphs/0743-network-delay-time/0743-network-delay-time.cpp) |
 | 0746 | [Min Cost Climbing Stairs](https://leetcode.com/problems/min-cost-climbing-stairs/) | 🟢 `Easy` | [🧩 Dynamic Programming](DynamicProgramming/) | [Problem](DynamicProgramming/0746-min-cost-climbing-stairs/) | [Solution](DynamicProgramming/0746-min-cost-climbing-stairs/0746-min-cost-climbing-stairs.cpp) |
+| 0763 | [Partition Labels](https://leetcode.com/problems/partition-labels/) | 🟡 `Medium` | [💡 Greedy Algorithms](Greedy/) | [Problem](Greedy/0763-partition-labels/) | [Solution](Greedy/0763-partition-labels/0763-partition-labels.cpp) |
 | 0771 | [Jewels and Stones](https://leetcode.com/problems/jewels-and-stones/) | 🟢 `Easy` | [📦 Arrays & Hashing](Arrays/) | [Problem](Arrays/0771-jewels-and-stones/) | [Solution](Arrays/0771-jewels-and-stones/0771-jewels-and-stones.cpp) |
 | 0783 | [Minimum Distance Between BST Nodes](https://leetcode.com/problems/minimum-distance-between-bst-nodes/) | 🟢 `Easy` | [🌳 Trees & Binary Search Trees](Trees/) | [Problem](Trees/0783-minimum-distance-between-bst-nodes/) | [Solution](Trees/0783-minimum-distance-between-bst-nodes/0783-minimum-distance-between-bst-nodes.cpp) |
 | 0785 | [Is Graph Bipartite?](https://leetcode.com/problems/is-graph-bipartite/) | 🟡 `Medium` | [🕸️ Graphs & BFS/DFS](Graphs/) | [Problem](Graphs/0785-is-graph-bipartite/) | [Solution](Graphs/0785-is-graph-bipartite/0785-is-graph-bipartite.cpp) |
@@ -1936,11 +1937,11 @@ This repository is created **purely for learning and educational purposes**. The
 <!-- NEETCODE150:START -->
 ## NeetCode 150 — Progress Tracker
 
-**Total Questions:** 150 · **Solved Questions:** 120 · **Remaining Questions:** 30
+**Total Questions:** 150 · **Solved Questions:** 121 · **Remaining Questions:** 29
 
-**Completion:** 80.0%
+**Completion:** 80.7%
 
-Progress: ████████████████░░░░ 80.0%
+Progress: ████████████████░░░░ 80.7%
 
 Official [roadmap](https://neetcode.io/roadmap) and [practice list](https://neetcode.io/practice), verified 2026-10-18. Topics follow the current official practice order; the roadmap itself is a dependency graph. Titles and ordering are preserved from NeetCode; LeetCode IDs and URLs are cross-checked against its catalog.
 
@@ -2137,7 +2138,7 @@ Generated from existing solution files. Run `python3 organize.py` to refresh; do
 | 120 | Burst Balloons | Hard | [LeetCode #312](https://leetcode.com/problems/burst-balloons/) | ❌ No | — |
 | 121 | Regular Expression Matching | Hard | [LeetCode #10](https://leetcode.com/problems/regular-expression-matching/) | ❌ No | — |
 
-### Greedy — 5/8 Solved (62.5%)
+### Greedy — 6/8 Solved (75.0%)
 
 | # | Problem | Difficulty | LeetCode Link | Solved | Solution |
 |---:|:---|:---:|:---:|:---:|:---|
@@ -2147,7 +2148,7 @@ Generated from existing solution files. Run `python3 organize.py` to refresh; do
 | 125 | Gas Station | Medium | [LeetCode #134](https://leetcode.com/problems/gas-station/) | ✅ Yes | [Solution](Greedy/0134-gas-station/0134-gas-station.cpp) |
 | 126 | Hand of Straights | Medium | [LeetCode #846](https://leetcode.com/problems/hand-of-straights/) | ✅ Yes | [Solution](Greedy/0846-hand-of-straights/0846-hand-of-straights.cpp) |
 | 127 | Merge Triplets to Form Target Triplet | Medium | [LeetCode #1899](https://leetcode.com/problems/merge-triplets-to-form-target-triplet/) | ❌ No | — |
-| 128 | Partition Labels | Medium | [LeetCode #763](https://leetcode.com/problems/partition-labels/) | ❌ No | — |
+| 128 | Partition Labels | Medium | [LeetCode #763](https://leetcode.com/problems/partition-labels/) | ✅ Yes | [Solution](Greedy/0763-partition-labels/0763-partition-labels.cpp) |
 | 129 | Valid Parenthesis String | Medium | [LeetCode #678](https://leetcode.com/problems/valid-parenthesis-string/) | ❌ No | — |
 
 ### Intervals — 3/6 Solved (50.0%)

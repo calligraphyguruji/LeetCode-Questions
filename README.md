@@ -35,16 +35,16 @@ The goal is simple: **practice daily, think deeply, and get better at solving pr
     <img src="https://img.shields.io/badge/Active_Days-252_Days-blue?style=for-the-badge&logo=calendar&logoColor=white" alt="Active Days" />
   </a>&nbsp;&nbsp;
   <a href="https://leetcode.com/u/calligraphyguruji/">
-    <img src="https://img.shields.io/badge/Problems_Solved-347-2ecc71?style=for-the-badge&logo=codeforces&logoColor=white" alt="Solved" />
+    <img src="https://img.shields.io/badge/Problems_Solved-348-2ecc71?style=for-the-badge&logo=codeforces&logoColor=white" alt="Solved" />
   </a>
 </p>
 
 | Metric | Count | Percentage |
 |:---|:---:|:---:|
-| 🟢 **Easy** | 105 | 30.3% |
-| 🟡 **Medium** | 204 | 58.8% |
-| 🔴 **Hard** | 38 | 11.0% |
-| 🎯 **Total Solved** | **347** | **100%** |
+| 🟢 **Easy** | 105 | 30.2% |
+| 🟡 **Medium** | 205 | 58.9% |
+| 🔴 **Hard** | 38 | 10.9% |
+| 🎯 **Total Solved** | **348** | **100%** |
 | 🔥 **Current Streak** | **138 Days** | — |
 | 📅 **Total Active Days** | **252 Days** | — |
 
@@ -750,6 +750,7 @@ public:
 | 0342 | [Power of Four](https://leetcode.com/problems/power-of-four/) | 🟢 `Easy` | [⚡ Bit Manipulation](BitManipulation/) | [Problem](BitManipulation/0342-power-of-four/) | [Solution](BitManipulation/0342-power-of-four/0342-power-of-four.cpp) |
 | 0344 | [Reverse String](https://leetcode.com/problems/reverse-string/) | 🟢 `Easy` | [📦 Arrays & Hashing](Arrays/) | [Problem](Arrays/0344-reverse-string/) | [Solution](Arrays/0344-reverse-string/0344-reverse-string.cpp) |
 | 0347 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | 🟡 `Medium` | [⛰️ Heaps & Priority Queues](Heaps/) | [Problem](Heaps/0347-top-k-frequent-elements/) | [Solution](Heaps/0347-top-k-frequent-elements/0347-top-k-frequent-elements.cpp) |
+| 0355 | [Design Twitter](https://leetcode.com/problems/design-twitter/) | 🟡 `Medium` | [⛰️ Heaps & Priority Queues](Heaps/) | [Problem](Heaps/0355-design-twitter/) | [Solution](Heaps/0355-design-twitter/0355-design-twitter.cpp) |
 | 0365 | [Water and Jug Problem](https://leetcode.com/problems/water-and-jug-problem/) | 🟡 `Medium` | [🕸️ Graphs & BFS/DFS](Graphs/) | [Problem](Graphs/0365-water-and-jug-problem/) | [Solution](Graphs/0365-water-and-jug-problem/0365-water-and-jug-problem.cpp) |
 | 0368 | [Largest Divisible Subset](https://leetcode.com/problems/largest-divisible-subset/) | 🟡 `Medium` | [🧩 Dynamic Programming](DynamicProgramming/) | [Problem](DynamicProgramming/0368-largest-divisible-subset/) | [Solution](DynamicProgramming/0368-largest-divisible-subset/0368-largest-divisible-subset.cpp) |
 | 0371 | [Sum of Two Integers](https://leetcode.com/problems/sum-of-two-integers/) | 🟡 `Medium` | [⚡ Bit Manipulation](BitManipulation/) | [Problem](BitManipulation/0371-sum-of-two-integers/) | [Solution](BitManipulation/0371-sum-of-two-integers/0371-sum-of-two-integers.cpp) |
@@ -1924,11 +1925,11 @@ This repository is created **purely for learning and educational purposes**. The
 <!-- NEETCODE150:START -->
 ## NeetCode 150 — Progress Tracker
 
-**Total Questions:** 150 · **Solved Questions:** 118 · **Remaining Questions:** 32
+**Total Questions:** 150 · **Solved Questions:** 119 · **Remaining Questions:** 31
 
-**Completion:** 78.7%
+**Completion:** 79.3%
 
-Progress: ███████████████░░░░░ 78.7%
+Progress: ███████████████░░░░░ 79.3%
 
 Official [roadmap](https://neetcode.io/roadmap) and [practice list](https://neetcode.io/practice), verified 2026-10-18. Topics follow the current official practice order; the roadmap itself is a dependency graph. Titles and ordering are preserved from NeetCode; LeetCode IDs and URLs are cross-checked against its catalog.
 
@@ -2051,7 +2052,7 @@ Generated from existing solution files. Run `python3 organize.py` to refresh; do
 | 71 | Letter Combinations of a Phone Number | Medium | [LeetCode #17](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) | ❌ No | — |
 | 72 | N Queens | Hard | [LeetCode #51](https://leetcode.com/problems/n-queens/) | ✅ Yes | [Solution](Backtracking/0051-n-queens/0051-n-queens.cpp) |
 
-### Heap / Priority Queue — 4/7 Solved (57.1%)
+### Heap / Priority Queue — 5/7 Solved (71.4%)
 
 | # | Problem | Difficulty | LeetCode Link | Solved | Solution |
 |---:|:---|:---:|:---:|:---:|:---|
@@ -2060,7 +2061,7 @@ Generated from existing solution files. Run `python3 organize.py` to refresh; do
 | 75 | K Closest Points to Origin | Medium | [LeetCode #973](https://leetcode.com/problems/k-closest-points-to-origin/) | ✅ Yes | [Solution](Heaps/0973-k-closest-points-to-origin/0973-k-closest-points-to-origin.cpp) |
 | 76 | Kth Largest Element In An Array | Medium | [LeetCode #215](https://leetcode.com/problems/kth-largest-element-in-an-array/) | ✅ Yes | [Solution](Heaps/0215-kth-largest-element-in-an-array/0215-kth-largest-element-in-an-array.cpp) |
 | 77 | Task Scheduler | Medium | [LeetCode #621](https://leetcode.com/problems/task-scheduler/) | ❌ No | — |
-| 78 | Design Twitter | Medium | [LeetCode #355](https://leetcode.com/problems/design-twitter/) | ❌ No | — |
+| 78 | Design Twitter | Medium | [LeetCode #355](https://leetcode.com/problems/design-twitter/) | ✅ Yes | [Solution](Heaps/0355-design-twitter/0355-design-twitter.cpp) |
 | 79 | Find Median From Data Stream | Hard | [LeetCode #295](https://leetcode.com/problems/find-median-from-data-stream/) | ❌ No | — |
 
 ### Graphs — 6/13 Solved (46.2%)

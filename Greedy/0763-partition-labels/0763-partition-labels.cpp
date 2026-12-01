@@ -1,5 +1,20 @@
 class Solution {
 public:
+    //Approach : Brute Force
+
+    //Time Complexity = O(n * n) =>
+    /*
+    * Outer loop + inner j-loop visit each index i in s at most once: O(n) total iterations.
+    * For each j, the right-to-left while loop scans up to n characters to find lastIndex: O(n).
+    * Total = n * O(n) = O(n^2).
+    */
+
+    //Space Complexity = O(1) =>
+    /*
+    * Only constant scalar variables (n, start, end, j, lastIndex) are used.
+    * Output vector `result` holds at most 26 integers (<= n), so auxiliary space is O(1).
+    */
+
     vector<int> partitionLabels(string s) {
         
         int n = s.size();

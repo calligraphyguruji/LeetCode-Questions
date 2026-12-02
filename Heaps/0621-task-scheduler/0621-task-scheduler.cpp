@@ -48,13 +48,14 @@ public:
 
             // Step 6: Run highest-count task; if count remains, schedule next ready_time
             if(!maxHeap.empty()){
+                // Read largest count from heap top, subtract 1 (using/processing 1 unit now),
                 int remaining = maxHeap.top() - 1;
                 maxHeap.pop();
 
                 if(remaining > 0){
+                    // Task runs at `t` and skips `n` cooldown slots (t+1..t+n), so next ready time is `t + n + 1`
                     cooldown.push({remaining, t + n + 1});
-                }
-                
+                }               
             }
 
             // Step 7: If maxHeap is empty, CPU stays idle at tick t

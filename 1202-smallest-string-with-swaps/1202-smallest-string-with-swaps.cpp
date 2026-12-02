@@ -1,5 +1,25 @@
 class Solution {
 public:
+    //Approach: DSU + Sorting
+
+    //Time Complexity = O(m * α(n) + n log n) =>
+    /* 
+    * n = s.length(), m = pairs.size(), α(n) = inverse Ackermann (nearly O(1)).
+    * Initialization: O(n) to fill parent and rank arrays.
+    * Union m pairs: O(m * α(n)) using path compression + union by rank.
+    * Grouping indices: O(n * α(n)) calling find(i) for n indices.
+    * Sorting components: sum of k_i log(k_i) <= O(n log n) across all components.
+    * Overall: O(m * α(n) + n log n).
+    */
+
+    //Space Complexity = O(n) =>
+    /* 
+    * parent and rank arrays: O(n).
+    * groups map storing all n indices: O(n).
+    * Temporary chars string per component: up to O(n) in worst case.
+    * Overall Auxiliary Space: O(n).
+    */
+
     //Make DSU functions
     vector<int> parent;
     vector<int> rank;

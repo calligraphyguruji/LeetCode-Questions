@@ -1,5 +1,27 @@
 class Solution {
 public:
+    //Approach: Two-Level Topo-Sort
+    
+    //Time Complexity = O(n + E) =>
+    /*
+    * Let E = total dependencies across beforeItems (sum of beforeItems[i].size()).
+    * After Step 1, total groups m <= original_m + n <= 2n, so O(m) = O(n).
+    * - Step 1 (Normalize Groups): O(n) loop over all items.
+    * - Step 2 (Build Graphs): O(n + E) to iterate items and add item/group edges.
+    * - Step 3 (Topo Sort): O(n + E) for itemGraph + O(m + E) for groupGraph = O(n + E).
+    * - Step 4 & 5 (Bucket + Build Result): O(n + m) = O(n).
+    * Total = O(n + E).
+    */
+
+    //Space Complexity = O(n + E) =>
+    /*
+    * - itemGraph + itemIndegree: O(n + E) for n nodes and E edges.
+    * - groupGraph + groupIndegree: O(m + E) <= O(n + E) for <= 2n groups and <= E edges.
+    * - BFS queues, itemOrder, groupOrder, groupBuckets: O(n + m) = O(n).
+    * - Output result: O(n).
+    * Total Auxiliary Space = O(n + E).
+    */
+
     // Kahn's BFS topological sort helper
     vector<int> topoSort(vector<vector<int>>& graph, vector<int>& indegree){
         

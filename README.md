@@ -35,16 +35,16 @@ The goal is simple: **practice daily, think deeply, and get better at solving pr
     <img src="https://img.shields.io/badge/Active_Days-254_Days-blue?style=for-the-badge&logo=calendar&logoColor=white" alt="Active Days" />
   </a>&nbsp;&nbsp;
   <a href="https://leetcode.com/u/calligraphyguruji/">
-    <img src="https://img.shields.io/badge/Problems_Solved-352-2ecc71?style=for-the-badge&logo=codeforces&logoColor=white" alt="Solved" />
+    <img src="https://img.shields.io/badge/Problems_Solved-353-2ecc71?style=for-the-badge&logo=codeforces&logoColor=white" alt="Solved" />
   </a>
 </p>
 
 | Metric | Count | Percentage |
 |:---|:---:|:---:|
-| 🟢 **Easy** | 105 | 29.8% |
-| 🟡 **Medium** | 208 | 59.1% |
-| 🔴 **Hard** | 39 | 11.1% |
-| 🎯 **Total Solved** | **352** | **100%** |
+| 🟢 **Easy** | 105 | 29.7% |
+| 🟡 **Medium** | 209 | 59.2% |
+| 🔴 **Hard** | 39 | 11.0% |
+| 🎯 **Total Solved** | **353** | **100%** |
 | 🔥 **Current Streak** | **140 Days** | — |
 | 📅 **Total Active Days** | **254 Days** | — |
 
@@ -621,6 +621,7 @@ public:
 | 0011 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | 🟡 `Medium` | [📦 Arrays & Hashing](Arrays/) | [Problem](Arrays/0011-container-with-most-water/) | [Solution](Arrays/0011-container-with-most-water/0011-container-with-most-water.cpp) |
 | 0014 | [Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) | 🟢 `Easy` | [📦 Arrays & Hashing](Arrays/) | [Problem](Arrays/0014-longest-common-prefix/) | [Solution](Arrays/0014-longest-common-prefix/0014-longest-common-prefix.cpp) |
 | 0015 | [3Sum](https://leetcode.com/problems/3sum/) | 🟡 `Medium` | [📦 Arrays & Hashing](Arrays/) | [Problem](Arrays/0015-3sum/) | [Solution](Arrays/0015-3sum/0015-3sum.cpp) |
+| 0017 | [Letter Combinations of a Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) | 🟡 `Medium` | [🔄 Backtracking](Backtracking/) | [Problem](Backtracking/0017-letter-combinations-of-a-phone-number/) | [Solution](Backtracking/0017-letter-combinations-of-a-phone-number/0017-letter-combinations-of-a-phone-number.cpp) |
 | 0018 | [4Sum](https://leetcode.com/problems/4sum/) | 🟡 `Medium` | [📦 Arrays & Hashing](Arrays/) | [Problem](Arrays/0018-4sum/) | [Solution](Arrays/0018-4sum/0018-4sum.cpp) |
 | 0019 | [Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | 🟡 `Medium` | [🪢 Linked List](Linked-List/) | [Problem](Linked-List/0019-remove-nth-node-from-end-of-list/) | [Solution](Linked-List/0019-remove-nth-node-from-end-of-list/0019-remove-nth-node-from-end-of-list.cpp) |
 | 0020 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | 🟢 `Easy` | [📦 Arrays & Hashing](Arrays/) | [Problem](Arrays/0020-valid-parentheses/) | [Solution](Arrays/0020-valid-parentheses/0020-valid-parentheses.cpp) |
@@ -1960,11 +1961,11 @@ This repository is created **purely for learning and educational purposes**. The
 <!-- NEETCODE150:START -->
 ## NeetCode 150 — Progress Tracker
 
-**Total Questions:** 150 · **Solved Questions:** 121 · **Remaining Questions:** 29
+**Total Questions:** 150 · **Solved Questions:** 122 · **Remaining Questions:** 28
 
-**Completion:** 80.7%
+**Completion:** 81.3%
 
-Progress: ████████████████░░░░ 80.7%
+Progress: ████████████████░░░░ 81.3%
 
 Official [roadmap](https://neetcode.io/roadmap) and [practice list](https://neetcode.io/practice), verified 2026-10-18. Topics follow the current official practice order; the roadmap itself is a dependency graph. Titles and ordering are preserved from NeetCode; LeetCode IDs and URLs are cross-checked against its catalog.
 
@@ -2072,7 +2073,7 @@ Generated from existing solution files. Run `python3 organize.py` to refresh; do
 | 61 | Design Add And Search Words Data Structure | Medium | [LeetCode #211](https://leetcode.com/problems/design-add-and-search-words-data-structure/) | ✅ Yes | [Solution](Trees/0211-design-add-and-search-words-data-structure/0211-design-add-and-search-words-data-structure.cpp) |
 | 62 | Word Search II | Hard | [LeetCode #212](https://leetcode.com/problems/word-search-ii/) | ✅ Yes | [Solution](Trees/0212-word-search-ii/0212-word-search-ii.cpp) |
 
-### Backtracking — 9/10 Solved (90.0%)
+### Backtracking — 10/10 Solved (100.0%)
 
 | # | Problem | Difficulty | LeetCode Link | Solved | Solution |
 |---:|:---|:---:|:---:|:---:|:---|
@@ -2084,7 +2085,7 @@ Generated from existing solution files. Run `python3 organize.py` to refresh; do
 | 68 | Generate Parentheses | Medium | [LeetCode #22](https://leetcode.com/problems/generate-parentheses/) | ✅ Yes | [Solution](Backtracking/0022-generate-parentheses/0022-generate-parentheses.cpp) |
 | 69 | Word Search | Medium | [LeetCode #79](https://leetcode.com/problems/word-search/) | ✅ Yes | [Solution](Backtracking/0079-word-search/0079-word-search.cpp) |
 | 70 | Palindrome Partitioning | Medium | [LeetCode #131](https://leetcode.com/problems/palindrome-partitioning/) | ✅ Yes | [Solution](Backtracking/0131-palindrome-partitioning/0131-palindrome-partitioning.cpp) |
-| 71 | Letter Combinations of a Phone Number | Medium | [LeetCode #17](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) | ❌ No | — |
+| 71 | Letter Combinations of a Phone Number | Medium | [LeetCode #17](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) | ✅ Yes | [Solution](Backtracking/0017-letter-combinations-of-a-phone-number/0017-letter-combinations-of-a-phone-number.cpp) |
 | 72 | N Queens | Hard | [LeetCode #51](https://leetcode.com/problems/n-queens/) | ✅ Yes | [Solution](Backtracking/0051-n-queens/0051-n-queens.cpp) |
 
 ### Heap / Priority Queue — 6/7 Solved (85.7%)

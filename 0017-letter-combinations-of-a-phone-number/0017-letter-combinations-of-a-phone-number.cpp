@@ -6,7 +6,7 @@ public:
         "pqrs", "tuv", "wxyz"
     };
 
-    // Step 2: Main Traversal (Recursive Function backtrack(index))
+    // Step 2: Main Traversal (Recursive Function)
     // index tracks which digit we are currently processing, starting at 0
     void solve(int index, string& digits, vector<string>& result, string& curr){
         // Step 3: Base Case (Condition & Decision)

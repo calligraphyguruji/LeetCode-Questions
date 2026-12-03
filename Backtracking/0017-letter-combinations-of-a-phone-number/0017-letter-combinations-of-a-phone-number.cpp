@@ -6,13 +6,9 @@ public:
         "pqrs", "tuv", "wxyz"
     };
 
-    // Create empty result list and empty current string buffer
-    vector<string> result;
-    string curr;
-
-    // Step 2: Main Traversal (Recursive Function backtrack(index))
+    // Step 2: Main Traversal (Recursive Function)
     // index tracks which digit we are currently processing, starting at 0
-    void solve(int index, string& digits){
+    void solve(int index, string& digits, vector<string>& result, string& curr){
         // Step 3: Base Case (Condition & Decision)
         // If index == digits.length: current is complete. Append and return.
         if(index == digits.length()){
@@ -26,7 +22,7 @@ public:
 
         for(char ch : letters){
             curr.push_back(ch); 
-            solve(index+1, digits);// Recurse (index + 1)
+            solve(index+1, digits, result, curr);// Recurse (index + 1)
             curr.pop_back(); //Remove last char(Backtracking)
         }
     }
@@ -38,8 +34,12 @@ public:
             return {};
         }
 
+        //Create empty result & curr string
+        vector<string> result;
+        string curr;
+
         //Func. call to solve
-        solve(0, digits);
+        solve(0, digits, result, curr);
 
         //Step 5: Return the output
         return result;

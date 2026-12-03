@@ -1,5 +1,23 @@
 class Solution {
 public:
+    //Approach: Backtracking + Hash-Map
+
+    // Time Complexity = O(4^n * n) =>
+    /*
+    * Let n = digits.length().
+    * Each digit maps to at most 4 letters ('7' and '9'), so recursion tree has up to 4^n leaves.
+    * At each leaf, pushing `curr` of length n into `result` copies n characters -> O(n) per leaf.
+    * Total: O(4^n * n). (With n <= 4, max 4^4 * 4 = 1024 operations.)
+    */
+
+    // Space Complexity = O(n) auxiliary (O(4^n * n) including output) =>
+    /*
+    * Recursion call stack reaches max depth n -> O(n).
+    * `curr` string buffer holds at most n characters -> O(n).
+    * `keypad` is fixed size (10 strings) -> O(1).
+    * `result` output vector stores up to 4^n strings of length n -> O(4^n * n) output space.
+    */
+
     //Store keypad mapping in fixed array
     vector<string> keypad = {
         "", "", "abc", "def", "ghi", "jkl", "mno",

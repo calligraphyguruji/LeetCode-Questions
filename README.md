@@ -35,16 +35,16 @@ The goal is simple: **practice daily, think deeply, and get better at solving pr
     <img src="https://img.shields.io/badge/Active_Days-255_Days-blue?style=for-the-badge&logo=calendar&logoColor=white" alt="Active Days" />
   </a>&nbsp;&nbsp;
   <a href="https://leetcode.com/u/calligraphyguruji/">
-    <img src="https://img.shields.io/badge/Problems_Solved-354-2ecc71?style=for-the-badge&logo=codeforces&logoColor=white" alt="Solved" />
+    <img src="https://img.shields.io/badge/Problems_Solved-355-2ecc71?style=for-the-badge&logo=codeforces&logoColor=white" alt="Solved" />
   </a>
 </p>
 
 | Metric | Count | Percentage |
 |:---|:---:|:---:|
 | 🟢 **Easy** | 106 | 29.9% |
-| 🟡 **Medium** | 209 | 59.0% |
+| 🟡 **Medium** | 210 | 59.2% |
 | 🔴 **Hard** | 39 | 11.0% |
-| 🎯 **Total Solved** | **354** | **100%** |
+| 🎯 **Total Solved** | **355** | **100%** |
 | 🔥 **Current Streak** | **141 Days** | — |
 | 📅 **Total Active Days** | **255 Days** | — |
 
@@ -789,6 +789,7 @@ public:
 | 0652 | [Find Duplicate Subtrees](https://leetcode.com/problems/find-duplicate-subtrees/) | 🟡 `Medium` | [🌳 Trees & Binary Search Trees](Trees/) | [Problem](Trees/0652-find-duplicate-subtrees/) | [Solution](Trees/0652-find-duplicate-subtrees/0652-find-duplicate-subtrees.cpp) |
 | 0662 | [Maximum Width of Binary Tree](https://leetcode.com/problems/maximum-width-of-binary-tree/) | 🟡 `Medium` | [🌳 Trees & Binary Search Trees](Trees/) | [Problem](Trees/0662-maximum-width-of-binary-tree/) | [Solution](Trees/0662-maximum-width-of-binary-tree/0662-maximum-width-of-binary-tree.cpp) |
 | 0684 | [Redundant Connection](https://leetcode.com/problems/redundant-connection/) | 🟡 `Medium` | [🕸️ Graphs & BFS/DFS](Graphs/) | [Problem](Graphs/0684-redundant-connection/) | [Solution](Graphs/0684-redundant-connection/0684-redundant-connection.cpp) |
+| 0695 | [Max Area of Island](https://leetcode.com/problems/max-area-of-island/) | 🟡 `Medium` | [🕸️ Graphs & BFS/DFS](Graphs/) | [Problem](Graphs/0695-max-area-of-island/) | [Solution](Graphs/0695-max-area-of-island/0695-max-area-of-island.cpp) |
 | 0703 | [Kth Largest Element in a Stream](https://leetcode.com/problems/kth-largest-element-in-a-stream/) | 🟢 `Easy` | [⛰️ Heaps & Priority Queues](Heaps/) | [Problem](Heaps/0703-kth-largest-element-in-a-stream/) | [Solution](Heaps/0703-kth-largest-element-in-a-stream/0703-kth-largest-element-in-a-stream.cpp) |
 | 0704 | [Binary Search](https://leetcode.com/problems/binary-search/) | 🟢 `Easy` | [🔍 Binary Search](BinarySearch/) | [Problem](BinarySearch/0704-binary-search/) | [Solution](BinarySearch/0704-binary-search/0704-binary-search.cpp) |
 | 0709 | [To Lower Case](https://leetcode.com/problems/to-lower-case/) | 🟢 `Easy` | [📦 Arrays & Hashing](Arrays/) | [Problem](Arrays/0709-to-lower-case/) | [Solution](Arrays/0709-to-lower-case/0709-to-lower-case.cpp) |
@@ -1969,11 +1970,11 @@ This repository is created **purely for learning and educational purposes**. The
 <!-- NEETCODE150:START -->
 ## NeetCode 150 — Progress Tracker
 
-**Total Questions:** 150 · **Solved Questions:** 122 · **Remaining Questions:** 28
+**Total Questions:** 150 · **Solved Questions:** 123 · **Remaining Questions:** 27
 
-**Completion:** 81.3%
+**Completion:** 82.0%
 
-Progress: ████████████████░░░░ 81.3%
+Progress: ████████████████░░░░ 82.0%
 
 Official [roadmap](https://neetcode.io/roadmap) and [practice list](https://neetcode.io/practice), verified 2026-10-18. Topics follow the current official practice order; the roadmap itself is a dependency graph. Titles and ordering are preserved from NeetCode; LeetCode IDs and URLs are cross-checked against its catalog.
 
@@ -2108,12 +2109,12 @@ Generated from existing solution files. Run `python3 organize.py` to refresh; do
 | 78 | Design Twitter | Medium | [LeetCode #355](https://leetcode.com/problems/design-twitter/) | ✅ Yes | [Solution](Heaps/0355-design-twitter/0355-design-twitter.cpp) |
 | 79 | Find Median From Data Stream | Hard | [LeetCode #295](https://leetcode.com/problems/find-median-from-data-stream/) | ❌ No | — |
 
-### Graphs — 6/13 Solved (46.2%)
+### Graphs — 7/13 Solved (53.8%)
 
 | # | Problem | Difficulty | LeetCode Link | Solved | Solution |
 |---:|:---|:---:|:---:|:---:|:---|
 | 80 | Number of Islands | Medium | [LeetCode #200](https://leetcode.com/problems/number-of-islands/) | ✅ Yes | [Solution](Graphs/0200-number-of-islands/0200-number-of-islands.cpp) |
-| 81 | Max Area of Island | Medium | [LeetCode #695](https://leetcode.com/problems/max-area-of-island/) | ❌ No | — |
+| 81 | Max Area of Island | Medium | [LeetCode #695](https://leetcode.com/problems/max-area-of-island/) | ✅ Yes | [Solution](Graphs/0695-max-area-of-island/0695-max-area-of-island.cpp) |
 | 82 | Clone Graph | Medium | [LeetCode #133](https://leetcode.com/problems/clone-graph/) | ✅ Yes | [Solution](Graphs/0133-clone-graph/0133-clone-graph.cpp) |
 | 83 | Walls And Gates | Medium | [LeetCode #286](https://leetcode.com/problems/walls-and-gates/) | ❌ No | — |
 | 84 | Rotting Oranges | Medium | [LeetCode #994](https://leetcode.com/problems/rotting-oranges/) | ✅ Yes | [Solution](Graphs/0994-rotting-oranges/0994-rotting-oranges.cpp) |

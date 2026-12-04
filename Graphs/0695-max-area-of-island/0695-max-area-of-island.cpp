@@ -1,5 +1,21 @@
 class Solution {
 public:
+    //Approach: DFS (Flood Fill)
+
+    // Time Complexity = O(m * n) =>
+    /*
+    * Outer nested loops scan all m * n cells once.
+    * Each land cell (1) is sunk to 0 on first visit, so DFS processes every cell at most once.
+    * Total work = O(m * n).
+    */
+
+    // Space Complexity = O(m * n) =>
+    /*
+    * No extra visited matrix is used (in-place sinking on grid).
+    * Auxiliary space comes only from the DFS recursion call stack.
+    * Worst case (entire grid is 1s in a snake-like path), recursion depth reaches m * n.
+    */
+
     int dfs(vector<vector<int>>& grid, int i, int j){
 
         int m = grid.size(); //row size

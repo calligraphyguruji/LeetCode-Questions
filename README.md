@@ -35,16 +35,16 @@ The goal is simple: **practice daily, think deeply, and get better at solving pr
     <img src="https://img.shields.io/badge/Active_Days-256_Days-blue?style=for-the-badge&logo=calendar&logoColor=white" alt="Active Days" />
   </a>&nbsp;&nbsp;
   <a href="https://leetcode.com/u/calligraphyguruji/">
-    <img src="https://img.shields.io/badge/Problems_Solved-355-2ecc71?style=for-the-badge&logo=codeforces&logoColor=white" alt="Solved" />
+    <img src="https://img.shields.io/badge/Problems_Solved-356-2ecc71?style=for-the-badge&logo=codeforces&logoColor=white" alt="Solved" />
   </a>
 </p>
 
 | Metric | Count | Percentage |
 |:---|:---:|:---:|
-| 🟢 **Easy** | 106 | 29.9% |
-| 🟡 **Medium** | 210 | 59.2% |
+| 🟢 **Easy** | 106 | 29.8% |
+| 🟡 **Medium** | 211 | 59.3% |
 | 🔴 **Hard** | 39 | 11.0% |
-| 🎯 **Total Solved** | **355** | **100%** |
+| 🎯 **Total Solved** | **356** | **100%** |
 | 🔥 **Current Streak** | **142 Days** | — |
 | 📅 **Total Active Days** | **256 Days** | — |
 
@@ -947,6 +947,7 @@ public:
 | 3411 | [Maximum Subarray With Equal Products](https://leetcode.com/problems/maximum-subarray-with-equal-products/) | 🟢 `Easy` | [🔢 Math & Number Theory](Math/) | [Problem](Math/3411-maximum-subarray-with-equal-products/) | [Solution](Math/3411-maximum-subarray-with-equal-products/3411-maximum-subarray-with-equal-products.cpp) |
 | 3420 | [Count Non-Decreasing Subarrays After K Operations](https://leetcode.com/problems/count-non-decreasing-subarrays-after-k-operations/) | 🔴 `Hard` | [🌳 Trees & Binary Search Trees](Trees/) | [Problem](Trees/3420-count-non-decreasing-subarrays-after-k-operations/) | [Solution](Trees/3420-count-non-decreasing-subarrays-after-k-operations/3420-count-non-decreasing-subarrays-after-k-operations.cpp) |
 | 3551 | [Minimum Swaps to Sort by Digit Sum](https://leetcode.com/problems/minimum-swaps-to-sort-by-digit-sum/) | 🟡 `Medium` | [📦 Arrays & Hashing](Arrays/) | [Problem](Arrays/3551-minimum-swaps-to-sort-by-digit-sum/) | [Solution](Arrays/3551-minimum-swaps-to-sort-by-digit-sum/3551-minimum-swaps-to-sort-by-digit-sum.cpp) |
+| 3561 | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | 🟡 `Medium` | [📦 Arrays & Hashing](Arrays/) | [Problem](Arrays/3561-resulting-string-after-adjacent-removals/) | [Solution](Arrays/3561-resulting-string-after-adjacent-removals/3561-resulting-string-after-adjacent-removals.cpp) |
 | 3619 | [Count Islands With Total Value Divisible by K](https://leetcode.com/problems/count-islands-with-total-value-divisible-by-k/) | 🟡 `Medium` | [🕸️ Graphs & BFS/DFS](Graphs/) | [Problem](Graphs/3619-count-islands-with-total-value-divisible-by-k/) | [Solution](Graphs/3619-count-islands-with-total-value-divisible-by-k/3619-count-islands-with-total-value-divisible-by-k.cpp) |
 | 3644 | [Maximum K to Sort a Permutation](https://leetcode.com/problems/maximum-k-to-sort-a-permutation/) | 🟡 `Medium` | [⚡ Bit Manipulation](BitManipulation/) | [Problem](BitManipulation/3644-maximum-k-to-sort-a-permutation/) | [Solution](BitManipulation/3644-maximum-k-to-sort-a-permutation/3644-maximum-k-to-sort-a-permutation.cpp) |
 | 3665 | [Twisted Mirror Path Count](https://leetcode.com/problems/twisted-mirror-path-count/) | 🟡 `Medium` | [🧩 Dynamic Programming](DynamicProgramming/) | [Problem](DynamicProgramming/3665-twisted-mirror-path-count/) | [Solution](DynamicProgramming/3665-twisted-mirror-path-count/3665-twisted-mirror-path-count.cpp) |

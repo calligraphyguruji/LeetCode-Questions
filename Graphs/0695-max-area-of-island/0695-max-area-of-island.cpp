@@ -1,6 +1,6 @@
 class Solution {
 public:
-    //Approach: DFS (Flood Fill)
+    //Approach: DFS (Flood Fill Algorithm)
 
     // Time Complexity = O(m * n) =>
     /*
@@ -26,7 +26,7 @@ public:
             return 0;
         }
 
-        //Mark current cell visited by changing into water
+        //Mark current cell visited by changing it into water
         grid[i][j] = 0;
 
         //Traverse in 4 directions

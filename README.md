@@ -35,16 +35,16 @@ The goal is simple: **practice daily, think deeply, and get better at solving pr
     <img src="https://img.shields.io/badge/Active_Days-257_Days-blue?style=for-the-badge&logo=calendar&logoColor=white" alt="Active Days" />
   </a>&nbsp;&nbsp;
   <a href="https://leetcode.com/u/calligraphyguruji/">
-    <img src="https://img.shields.io/badge/Problems_Solved-356-2ecc71?style=for-the-badge&logo=codeforces&logoColor=white" alt="Solved" />
+    <img src="https://img.shields.io/badge/Problems_Solved-357-2ecc71?style=for-the-badge&logo=codeforces&logoColor=white" alt="Solved" />
   </a>
 </p>
 
 | Metric | Count | Percentage |
 |:---|:---:|:---:|
-| 🟢 **Easy** | 106 | 29.8% |
-| 🟡 **Medium** | 211 | 59.3% |
-| 🔴 **Hard** | 39 | 11.0% |
-| 🎯 **Total Solved** | **356** | **100%** |
+| 🟢 **Easy** | 106 | 29.7% |
+| 🟡 **Medium** | 211 | 59.1% |
+| 🔴 **Hard** | 40 | 11.2% |
+| 🎯 **Total Solved** | **357** | **100%** |
 | 🔥 **Current Streak** | **143 Days** | — |
 | 📅 **Total Active Days** | **257 Days** | — |
 
@@ -909,6 +909,7 @@ public:
 | 2076 | [Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/) | 🔴 `Hard` | [🕸️ Graphs & BFS/DFS](Graphs/) | [Problem](Graphs/2076-process-restricted-friend-requests/) | [Solution](Graphs/2076-process-restricted-friend-requests/2076-process-restricted-friend-requests.cpp) |
 | 2089 | [Find Target Indices After Sorting Array](https://leetcode.com/problems/find-target-indices-after-sorting-array/) | 🟢 `Easy` | [🔍 Binary Search](BinarySearch/) | [Problem](BinarySearch/2089-find-target-indices-after-sorting-array/) | [Solution](BinarySearch/2089-find-target-indices-after-sorting-array/2089-find-target-indices-after-sorting-array.cpp) |
 | 2096 | [Step-By-Step Directions From a Binary Tree Node to Another](https://leetcode.com/problems/step-by-step-directions-from-a-binary-tree-node-to-another/) | 🟡 `Medium` | [🌳 Trees & Binary Search Trees](Trees/) | [Problem](Trees/2096-step-by-step-directions-from-a-binary-tree-node-to-another/) | [Solution](Trees/2096-step-by-step-directions-from-a-binary-tree-node-to-another/2096-step-by-step-directions-from-a-binary-tree-node-to-another.cpp) |
+| 2097 | [Valid Arrangement of Pairs](https://leetcode.com/problems/valid-arrangement-of-pairs/) | 🔴 `Hard` | [🕸️ Graphs & BFS/DFS](Graphs/) | [Problem](Graphs/2097-valid-arrangement-of-pairs/) | [Solution](Graphs/2097-valid-arrangement-of-pairs/2097-valid-arrangement-of-pairs.cpp) |
 | 2114 | [Maximum Number of Words Found in Sentences](https://leetcode.com/problems/maximum-number-of-words-found-in-sentences/) | 🟢 `Easy` | [📦 Arrays & Hashing](Arrays/) | [Problem](Arrays/2114-maximum-number-of-words-found-in-sentences/) | [Solution](Arrays/2114-maximum-number-of-words-found-in-sentences/2114-maximum-number-of-words-found-in-sentences.cpp) |
 | 2119 | [A Number After a Double Reversal](https://leetcode.com/problems/a-number-after-a-double-reversal/) | 🟢 `Easy` | [🔢 Math & Number Theory](Math/) | [Problem](Math/2119-a-number-after-a-double-reversal/) | [Solution](Math/2119-a-number-after-a-double-reversal/2119-a-number-after-a-double-reversal.cpp) |
 | 2124 | [Check if All A's Appears Before All B's](https://leetcode.com/problems/check-if-all-as-appears-before-all-bs/) | 🟢 `Easy` | [📦 Arrays & Hashing](Arrays/) | [Problem](Arrays/2124-check-if-all-as-appears-before-all-bs/) | [Solution](Arrays/2124-check-if-all-as-appears-before-all-bs/2124-check-if-all-as-appears-before-all-bs.cpp) |

@@ -1,5 +1,25 @@
 class Solution {
 public:
+    //Approach: Hierholzer's Algorithm (Iterative Directed Eulerian Path)
+
+    // Time Complexity = O(n), where n = pairs.size() =>
+    /*
+    * 1. Build adj and deg maps: iterate over all n pairs -> O(n) average.
+    * 2. Find start node: scan at most 2n unique nodes in deg -> O(n).
+    * 3. Hierholzer's DFS: each of the n edges is pushed and popped once -> O(n).
+    * 4. Reverse path (size n + 1) and build n result pairs -> O(n).
+    * Total = O(n) average.
+    */
+
+    // Space Complexity = O(n), where n = pairs.size() =>
+    /*
+    * 1. adj stores n directed edges across at most 2n nodes -> O(n).
+    * 2. deg stores at most 2n unique nodes -> O(n).
+    * 3. Iterative stack and path vector each hold at most n + 1 nodes -> O(n).
+    * 4. Output result vector stores n pairs -> O(n).
+    * Total Auxiliary Space = O(n), Output Space = O(n).
+    */
+
     vector<vector<int>> validArrangement(vector<vector<int>>& pairs) {
         
         //1.) Initialization:

@@ -1,5 +1,19 @@
 class Solution {
 public:
+    //Approach: Greedy Left-to-Right Coverage
+
+    //Time Complexity = O(n) =>
+    /* 
+    * Single pass over string `hamsters` of length `n`.
+    * Each index `i` is visited once with O(1) checks and updates.
+    */
+
+    //Space Complexity = O(1) =>
+    /* 
+    * Only constant scalar variables (`n`, `buckets`, `lastBucket`, `i`) used.
+    * No extra arrays or input string copies created.
+    */
+
     int minimumBuckets(string hamsters) {
         
         //1.) Intialization: 
@@ -35,7 +49,7 @@ public:
             }
         }
 
-
+        //Finally Return the output
         return buckets;
     }
 };

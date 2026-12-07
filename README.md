@@ -35,16 +35,16 @@ The goal is simple: **practice daily, think deeply, and get better at solving pr
     <img src="https://img.shields.io/badge/Active_Days-258_Days-blue?style=for-the-badge&logo=calendar&logoColor=white" alt="Active Days" />
   </a>&nbsp;&nbsp;
   <a href="https://leetcode.com/u/calligraphyguruji/">
-    <img src="https://img.shields.io/badge/Problems_Solved-358-2ecc71?style=for-the-badge&logo=codeforces&logoColor=white" alt="Solved" />
+    <img src="https://img.shields.io/badge/Problems_Solved-359-2ecc71?style=for-the-badge&logo=codeforces&logoColor=white" alt="Solved" />
   </a>
 </p>
 
 | Metric | Count | Percentage |
 |:---|:---:|:---:|
-| 🟢 **Easy** | 106 | 29.6% |
-| 🟡 **Medium** | 212 | 59.2% |
-| 🔴 **Hard** | 40 | 11.2% |
-| 🎯 **Total Solved** | **358** | **100%** |
+| 🟢 **Easy** | 106 | 29.5% |
+| 🟡 **Medium** | 213 | 59.3% |
+| 🔴 **Hard** | 40 | 11.1% |
+| 🎯 **Total Solved** | **359** | **100%** |
 | 🔥 **Current Streak** | **144 Days** | — |
 | 📅 **Total Active Days** | **258 Days** | — |
 
@@ -788,6 +788,7 @@ public:
 | 0647 | [Palindromic Substrings](https://leetcode.com/problems/palindromic-substrings/) | 🟡 `Medium` | [🧩 Dynamic Programming](DynamicProgramming/) | [Problem](DynamicProgramming/0647-palindromic-substrings/) | [Solution](DynamicProgramming/0647-palindromic-substrings/0647-palindromic-substrings.cpp) |
 | 0652 | [Find Duplicate Subtrees](https://leetcode.com/problems/find-duplicate-subtrees/) | 🟡 `Medium` | [🌳 Trees & Binary Search Trees](Trees/) | [Problem](Trees/0652-find-duplicate-subtrees/) | [Solution](Trees/0652-find-duplicate-subtrees/0652-find-duplicate-subtrees.cpp) |
 | 0662 | [Maximum Width of Binary Tree](https://leetcode.com/problems/maximum-width-of-binary-tree/) | 🟡 `Medium` | [🌳 Trees & Binary Search Trees](Trees/) | [Problem](Trees/0662-maximum-width-of-binary-tree/) | [Solution](Trees/0662-maximum-width-of-binary-tree/0662-maximum-width-of-binary-tree.cpp) |
+| 0678 | [Valid Parenthesis String](https://leetcode.com/problems/valid-parenthesis-string/) | 🟡 `Medium` | [💡 Greedy Algorithms](Greedy/) | [Problem](Greedy/0678-valid-parenthesis-string/) | [Solution](Greedy/0678-valid-parenthesis-string/0678-valid-parenthesis-string.cpp) |
 | 0684 | [Redundant Connection](https://leetcode.com/problems/redundant-connection/) | 🟡 `Medium` | [🕸️ Graphs & BFS/DFS](Graphs/) | [Problem](Graphs/0684-redundant-connection/) | [Solution](Graphs/0684-redundant-connection/0684-redundant-connection.cpp) |
 | 0695 | [Max Area of Island](https://leetcode.com/problems/max-area-of-island/) | 🟡 `Medium` | [🕸️ Graphs & BFS/DFS](Graphs/) | [Problem](Graphs/0695-max-area-of-island/) | [Solution](Graphs/0695-max-area-of-island/0695-max-area-of-island.cpp) |
 | 0703 | [Kth Largest Element in a Stream](https://leetcode.com/problems/kth-largest-element-in-a-stream/) | 🟢 `Easy` | [⛰️ Heaps & Priority Queues](Heaps/) | [Problem](Heaps/0703-kth-largest-element-in-a-stream/) | [Solution](Heaps/0703-kth-largest-element-in-a-stream/0703-kth-largest-element-in-a-stream.cpp) |
@@ -1999,11 +2000,11 @@ This repository is created **purely for learning and educational purposes**. The
 <!-- NEETCODE150:START -->
 ## NeetCode 150 — Progress Tracker
 
-**Total Questions:** 150 · **Solved Questions:** 123 · **Remaining Questions:** 27
+**Total Questions:** 150 · **Solved Questions:** 124 · **Remaining Questions:** 26
 
-**Completion:** 82.0%
+**Completion:** 82.7%
 
-Progress: ████████████████░░░░ 82.0%
+Progress: ████████████████░░░░ 82.7%
 
 Official [roadmap](https://neetcode.io/roadmap) and [practice list](https://neetcode.io/practice), verified 2026-10-18. Topics follow the current official practice order; the roadmap itself is a dependency graph. Titles and ordering are preserved from NeetCode; LeetCode IDs and URLs are cross-checked against its catalog.
 
@@ -2200,7 +2201,7 @@ Generated from existing solution files. Run `python3 organize.py` to refresh; do
 | 120 | Burst Balloons | Hard | [LeetCode #312](https://leetcode.com/problems/burst-balloons/) | ❌ No | — |
 | 121 | Regular Expression Matching | Hard | [LeetCode #10](https://leetcode.com/problems/regular-expression-matching/) | ❌ No | — |
 
-### Greedy — 6/8 Solved (75.0%)
+### Greedy — 7/8 Solved (87.5%)
 
 | # | Problem | Difficulty | LeetCode Link | Solved | Solution |
 |---:|:---|:---:|:---:|:---:|:---|
@@ -2211,7 +2212,7 @@ Generated from existing solution files. Run `python3 organize.py` to refresh; do
 | 126 | Hand of Straights | Medium | [LeetCode #846](https://leetcode.com/problems/hand-of-straights/) | ✅ Yes | [Solution](Greedy/0846-hand-of-straights/0846-hand-of-straights.cpp) |
 | 127 | Merge Triplets to Form Target Triplet | Medium | [LeetCode #1899](https://leetcode.com/problems/merge-triplets-to-form-target-triplet/) | ❌ No | — |
 | 128 | Partition Labels | Medium | [LeetCode #763](https://leetcode.com/problems/partition-labels/) | ✅ Yes | [Solution](Greedy/0763-partition-labels/0763-partition-labels.cpp) |
-| 129 | Valid Parenthesis String | Medium | [LeetCode #678](https://leetcode.com/problems/valid-parenthesis-string/) | ❌ No | — |
+| 129 | Valid Parenthesis String | Medium | [LeetCode #678](https://leetcode.com/problems/valid-parenthesis-string/) | ✅ Yes | [Solution](Greedy/0678-valid-parenthesis-string/0678-valid-parenthesis-string.cpp) |
 
 ### Intervals — 3/6 Solved (50.0%)
 

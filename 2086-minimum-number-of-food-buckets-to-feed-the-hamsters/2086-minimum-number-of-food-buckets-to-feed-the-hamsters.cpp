@@ -21,13 +21,13 @@ public:
             }
 
             else if(i + 1 < n && hamsters[i+1] == '.'){
-                lastBucket = i + 1; //at index i + 1
                 buckets++; //place bucket
+                lastBucket = i + 1; //at index i + 1
             }
 
             else if(i - 1 >= 0 && hamsters[i-1] == '.'){
-                lastBucket = i - 1; //at index i - 1
                 buckets++; //place bucket
+                lastBucket = i - 1; //at index i - 1
             }
 
             else{ //impossible 

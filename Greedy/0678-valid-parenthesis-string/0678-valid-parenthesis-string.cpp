@@ -1,5 +1,19 @@
 class Solution {
 public:
+    //Approach: Two-Pointers Greedy
+    
+    //Time Complexity = O(n) =>
+    /* 
+    * Single loop traversing at most n chars in string s : O(n)
+    */
+
+    //Space Complexity = O(1) =>
+    /* 
+    * Only a few variables are used.(low, high)
+    * No extra data structures are created for storage.
+    */
+
+
     bool checkValidString(string s) {
 
         //1.) Initialization:

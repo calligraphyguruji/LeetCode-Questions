@@ -5,6 +5,8 @@ public:
     //Time Complexity = O(n) =>
     /* 
     * Single loop traversing at most n chars in string s : O(n)
+    * Checking conditions : O(1)
+    * update low uses `max` : O(1) per operation
     */
 
     //Space Complexity = O(1) =>

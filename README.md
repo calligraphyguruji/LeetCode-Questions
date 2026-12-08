@@ -35,16 +35,16 @@ The goal is simple: **practice daily, think deeply, and get better at solving pr
     <img src="https://img.shields.io/badge/Active_Days-259_Days-blue?style=for-the-badge&logo=calendar&logoColor=white" alt="Active Days" />
   </a>&nbsp;&nbsp;
   <a href="https://leetcode.com/u/calligraphyguruji/">
-    <img src="https://img.shields.io/badge/Problems_Solved-360-2ecc71?style=for-the-badge&logo=codeforces&logoColor=white" alt="Solved" />
+    <img src="https://img.shields.io/badge/Problems_Solved-361-2ecc71?style=for-the-badge&logo=codeforces&logoColor=white" alt="Solved" />
   </a>
 </p>
 
 | Metric | Count | Percentage |
 |:---|:---:|:---:|
 | 🟢 **Easy** | 106 | 29.4% |
-| 🟡 **Medium** | 214 | 59.4% |
+| 🟡 **Medium** | 215 | 59.6% |
 | 🔴 **Hard** | 40 | 11.1% |
-| 🎯 **Total Solved** | **360** | **100%** |
+| 🎯 **Total Solved** | **361** | **100%** |
 | 🔥 **Current Streak** | **145 Days** | — |
 | 📅 **Total Active Days** | **259 Days** | — |
 
@@ -745,6 +745,7 @@ public:
 | 0287 | [Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number/) | 🟡 `Medium` | [📦 Arrays & Hashing](Arrays/) | [Problem](Arrays/0287-find-the-duplicate-number/) | [Solution](Arrays/0287-find-the-duplicate-number/0287-find-the-duplicate-number.cpp) |
 | 0297 | [Serialize and Deserialize Binary Tree](https://leetcode.com/problems/serialize-and-deserialize-binary-tree/) | 🔴 `Hard` | [🌳 Trees & Binary Search Trees](Trees/) | [Problem](Trees/0297-serialize-and-deserialize-binary-tree/) | [Solution](Trees/0297-serialize-and-deserialize-binary-tree/0297-serialize-and-deserialize-binary-tree.cpp) |
 | 0300 | [Longest Increasing Subsequence](https://leetcode.com/problems/longest-increasing-subsequence/) | 🟡 `Medium` | [🧩 Dynamic Programming](DynamicProgramming/) | [Problem](DynamicProgramming/0300-longest-increasing-subsequence/) | [Solution](DynamicProgramming/0300-longest-increasing-subsequence/0300-longest-increasing-subsequence.cpp) |
+| 0309 | [Best Time to Buy and Sell Stock with Cooldown](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/) | 🟡 `Medium` | [🧩 Dynamic Programming](DynamicProgramming/) | [Problem](DynamicProgramming/0309-best-time-to-buy-and-sell-stock-with-cooldown/) | [Solution](DynamicProgramming/0309-best-time-to-buy-and-sell-stock-with-cooldown/0309-best-time-to-buy-and-sell-stock-with-cooldown.cpp) |
 | 0322 | [Coin Change](https://leetcode.com/problems/coin-change/) | 🟡 `Medium` | [🧩 Dynamic Programming](DynamicProgramming/) | [Problem](DynamicProgramming/0322-coin-change/) | [Solution](DynamicProgramming/0322-coin-change/0322-coin-change.cpp) |
 | 0326 | [Power of Three](https://leetcode.com/problems/power-of-three/) | 🟢 `Easy` | [🔢 Math & Number Theory](Math/) | [Problem](Math/0326-power-of-three/) | [Solution](Math/0326-power-of-three/0326-power-of-three.cpp) |
 | 0338 | [Counting Bits](https://leetcode.com/problems/counting-bits/) | 🟢 `Easy` | [⚡ Bit Manipulation](BitManipulation/) | [Problem](BitManipulation/0338-counting-bits/) | [Solution](BitManipulation/0338-counting-bits/0338-counting-bits.cpp) |
@@ -2005,11 +2006,11 @@ This repository is created **purely for learning and educational purposes**. The
 <!-- NEETCODE150:START -->
 ## NeetCode 150 — Progress Tracker
 
-**Total Questions:** 150 · **Solved Questions:** 124 · **Remaining Questions:** 26
+**Total Questions:** 150 · **Solved Questions:** 125 · **Remaining Questions:** 25
 
-**Completion:** 82.7%
+**Completion:** 83.3%
 
-Progress: ████████████████░░░░ 82.7%
+Progress: ████████████████░░░░ 83.3%
 
 Official [roadmap](https://neetcode.io/roadmap) and [practice list](https://neetcode.io/practice), verified 2026-10-18. Topics follow the current official practice order; the roadmap itself is a dependency graph. Titles and ordering are preserved from NeetCode; LeetCode IDs and URLs are cross-checked against its catalog.
 
@@ -2190,13 +2191,13 @@ Generated from existing solution files. Run `python3 organize.py` to refresh; do
 | 109 | Longest Increasing Subsequence | Medium | [LeetCode #300](https://leetcode.com/problems/longest-increasing-subsequence/) | ✅ Yes | [Solution](DynamicProgramming/0300-longest-increasing-subsequence/0300-longest-increasing-subsequence.cpp) |
 | 110 | Partition Equal Subset Sum | Medium | [LeetCode #416](https://leetcode.com/problems/partition-equal-subset-sum/) | ❌ No | — |
 
-### 2-D Dynamic Programming — 4/11 Solved (36.4%)
+### 2-D Dynamic Programming — 5/11 Solved (45.5%)
 
 | # | Problem | Difficulty | LeetCode Link | Solved | Solution |
 |---:|:---|:---:|:---:|:---:|:---|
 | 111 | Unique Paths | Medium | [LeetCode #62](https://leetcode.com/problems/unique-paths/) | ✅ Yes | [Solution](DynamicProgramming/0062-unique-paths/0062-unique-paths.cpp) |
 | 112 | Longest Common Subsequence | Medium | [LeetCode #1143](https://leetcode.com/problems/longest-common-subsequence/) | ✅ Yes | [Solution](DynamicProgramming/1143-longest-common-subsequence/1143-longest-common-subsequence.cpp) |
-| 113 | Best Time to Buy And Sell Stock With Cooldown | Medium | [LeetCode #309](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/) | ❌ No | — |
+| 113 | Best Time to Buy And Sell Stock With Cooldown | Medium | [LeetCode #309](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/) | ✅ Yes | [Solution](DynamicProgramming/0309-best-time-to-buy-and-sell-stock-with-cooldown/0309-best-time-to-buy-and-sell-stock-with-cooldown.cpp) |
 | 114 | Coin Change II | Medium | [LeetCode #518](https://leetcode.com/problems/coin-change-ii/) | ❌ No | — |
 | 115 | Target Sum | Medium | [LeetCode #494](https://leetcode.com/problems/target-sum/) | ✅ Yes | [Solution](Backtracking/0494-target-sum/0494-target-sum.cpp) |
 | 116 | Interleaving String | Medium | [LeetCode #97](https://leetcode.com/problems/interleaving-string/) | ❌ No | — |

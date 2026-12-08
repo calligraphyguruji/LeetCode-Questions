@@ -27,10 +27,10 @@ public:
         unordered_map<int, int> deg; //to track degree out[u] - in[u]
 
         for(auto& pair : pairs){
-            int u = pair[0];
-            int v = pair[1];
+            int u = pair[0]; //pair[u, v] : pair[0] = u
+            int v = pair[1]; //pair[1] = v
 
-            adj[u].push_back(v);
+            adj[u].push_back(v); //make connection of the edge u-->v
 
             deg[u]++; // u gains an outgoing edge
             deg[v]--; // v gains an incoming edge

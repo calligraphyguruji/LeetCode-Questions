@@ -1,5 +1,21 @@
 class Solution {
 public:
+    //Approach: Bottom-Up DP (Space Optimised)
+
+    //Time Complexity = O(n) =>
+    /* 
+    * Single pass through prices array of size n (from index 1 to n - 1).
+    * Each day performs O(1) constant-time state transitions (hold, sold, rest).
+    * Total time = O(n).
+    */
+
+    //Space Complexity = O(1) =>
+    /* 
+    * Uses only 3 rolling state variables (hold, sold, rest) and 3 temporary variables.
+    * No DP table or recursion stack is allocated.
+    * Total auxiliary space = O(1).
+    */
+
     int maxProfit(vector<int>& prices) {
         
         //Step 1: Initialization (Day 0)

@@ -1,5 +1,21 @@
 class Solution {
 public:
+    //Approach: Running Prefix Sum 
+
+    //Time Complexity = O(n) =>
+    /* 
+    * First pass calculates totalSum in O(n) time.
+    * Second pass iterates through n indices, doing O(1) prefixSum and average math per index.
+    * Total time = O(n) + O(n) = O(n).
+    */
+
+    //Space Complexity = O(1) =>
+    /*
+    * Uses only constant scalar variables (totalSum, leftSum, minDiff, bestIdx).
+    * No auxiliary arrays or extra data structures allocated.
+    */
+
+
     int minimumAverageDifference(vector<int>& nums) {
         
         //Step 1: Initialization
@@ -18,7 +34,7 @@ public:
         for(int i = 0; i < n; i++){
             
             leftSum += nums[i];
-            
+
             //Step 3: Compute Averages & Guard Zero
             long long leftAvg = leftSum /(i + 1);
 

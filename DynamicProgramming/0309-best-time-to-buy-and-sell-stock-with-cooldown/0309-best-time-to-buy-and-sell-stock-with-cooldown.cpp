@@ -30,8 +30,8 @@ public:
 
             int p = prices[i];
             //Step 3: Compute Next States (using previous day values)
-            int newHold = max(hold, rest - p);
-            int newSold = hold + p;
+            int newHold = max(hold, rest - p); //rest-p = reamining profit, means buying stock today
+            int newSold = hold + p; 
             int newRest = max(rest, sold);
 
             //Step 4: Update Variables

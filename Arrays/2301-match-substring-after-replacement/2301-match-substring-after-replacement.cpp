@@ -1,5 +1,22 @@
 class Solution {
 public:
+    //Approach: Sliding Window + Hash Table
+
+    //Time Complexity = O(k + n * m) =>
+    /*
+    * 1. Diagonal init (128 chars) takes O(1)
+    * 2. Loading k mappings into table takes O(k)
+    * 3. Sliding (n - m + 1) windows, checking up to m chars each with O(1) lookup => O((n - m + 1) * m)
+    * Total: O(k + n * m)
+    */
+
+    //Space Complexity = O(1) =>
+    /*
+    * Fixed 128 x 128 boolean table `mp` uses constant space regardless of input sizes n, m, k.
+    */
+
+    
+    
     bool matchReplacement(string s, string sub, vector<vector<char>>& mappings) {
         
         int n = s.size();

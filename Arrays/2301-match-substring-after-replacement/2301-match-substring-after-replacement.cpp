@@ -11,7 +11,7 @@ public:
     */
 
     //Space Complexity = O(1) =>
-    /*
+    /* Only a hash table used.
     * Fixed 128 x 128 boolean table `mp` uses constant space regardless of input sizes n, m, k.
     */
 

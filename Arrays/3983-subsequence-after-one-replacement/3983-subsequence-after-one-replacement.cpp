@@ -1,5 +1,20 @@
 class Solution {
 public:
+    //Approach: Prefix-Suffix Greedy Two Pointers
+
+    //Time Complexity = O(n + m) =>
+    /* 
+    * One linear pass over t to build prefix: O(m)
+    * One linear pass over t to build suff: O(m).
+    * Split check : O(n + m)
+    */
+
+    //Space Complexity = O(n) =>
+    /*
+    * prefix and suffix arrays each store n integers: O(n)
+    */
+
+
     bool canMakeSubsequence(string s, string t) {
         
         //1.) Initialization:

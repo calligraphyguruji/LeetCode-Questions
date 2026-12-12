@@ -35,16 +35,16 @@ The goal is simple: **practice daily, think deeply, and get better at solving pr
     <img src="https://img.shields.io/badge/Active_Days-263_Days-blue?style=for-the-badge&logo=calendar&logoColor=white" alt="Active Days" />
   </a>&nbsp;&nbsp;
   <a href="https://leetcode.com/u/calligraphyguruji/">
-    <img src="https://img.shields.io/badge/Problems_Solved-364-2ecc71?style=for-the-badge&logo=codeforces&logoColor=white" alt="Solved" />
+    <img src="https://img.shields.io/badge/Problems_Solved-365-2ecc71?style=for-the-badge&logo=codeforces&logoColor=white" alt="Solved" />
   </a>
 </p>
 
 | Metric | Count | Percentage |
 |:---|:---:|:---:|
-| 🟢 **Easy** | 106 | 29.1% |
-| 🟡 **Medium** | 217 | 59.6% |
-| 🔴 **Hard** | 41 | 11.3% |
-| 🎯 **Total Solved** | **364** | **100%** |
+| 🟢 **Easy** | 106 | 29.0% |
+| 🟡 **Medium** | 218 | 59.7% |
+| 🔴 **Hard** | 41 | 11.2% |
+| 🎯 **Total Solved** | **365** | **100%** |
 | 🔥 **Current Streak** | **149 Days** | — |
 | 📅 **Total Active Days** | **263 Days** | — |
 
@@ -959,6 +959,7 @@ public:
 | 3644 | [Maximum K to Sort a Permutation](https://leetcode.com/problems/maximum-k-to-sort-a-permutation/) | 🟡 `Medium` | [⚡ Bit Manipulation](BitManipulation/) | [Problem](BitManipulation/3644-maximum-k-to-sort-a-permutation/) | [Solution](BitManipulation/3644-maximum-k-to-sort-a-permutation/3644-maximum-k-to-sort-a-permutation.cpp) |
 | 3665 | [Twisted Mirror Path Count](https://leetcode.com/problems/twisted-mirror-path-count/) | 🟡 `Medium` | [🧩 Dynamic Programming](DynamicProgramming/) | [Problem](DynamicProgramming/3665-twisted-mirror-path-count/) | [Solution](DynamicProgramming/3665-twisted-mirror-path-count/3665-twisted-mirror-path-count.cpp) |
 | 3693 | [Climbing Stairs II](https://leetcode.com/problems/climbing-stairs-ii/) | 🟡 `Medium` | [🧩 Dynamic Programming](DynamicProgramming/) | [Problem](DynamicProgramming/3693-climbing-stairs-ii/) | [Solution](DynamicProgramming/3693-climbing-stairs-ii/3693-climbing-stairs-ii.cpp) |
+| 3732 | [Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | 🟡 `Medium` | [🔢 Math & Number Theory](Math/) | [Problem](Math/3732-maximum-product-of-three-elements-after-one-replacement/) | [Solution](Math/3732-maximum-product-of-three-elements-after-one-replacement/3732-maximum-product-of-three-elements-after-one-replacement.cpp) |
 | 3736 | [Minimum Moves to Equal Array Elements III](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-iii/) | 🟢 `Easy` | [🔢 Math & Number Theory](Math/) | [Problem](Math/3736-minimum-moves-to-equal-array-elements-iii/) | [Solution 1](Math/3736-minimum-moves-to-equal-array-elements-iii/3736-minimum-moves-to-equal-array-elements-iii.cpp) · [Solution 2](Math/3736-minimum-moves-to-equal-array-elements-iii/3736-minimum-moves-to-equal-array-elements-iii.java) |
 | 3789 | [Minimum Cost to Acquire Required Items](https://leetcode.com/problems/minimum-cost-to-acquire-required-items/) | 🟡 `Medium` | [🔢 Math & Number Theory](Math/) | [Problem](Math/3789-minimum-cost-to-acquire-required-items/) | [Solution](Math/3789-minimum-cost-to-acquire-required-items/3789-minimum-cost-to-acquire-required-items.cpp) |
 | 3841 | [Palindromic Path Queries in a Tree](https://leetcode.com/problems/palindromic-path-queries-in-a-tree/) | 🔴 `Hard` | [🌳 Trees & Binary Search Trees](Trees/) | [Problem](Trees/3841-palindromic-path-queries-in-a-tree/) | [Solution](Trees/3841-palindromic-path-queries-in-a-tree/3841-palindromic-path-queries-in-a-tree.cpp) |

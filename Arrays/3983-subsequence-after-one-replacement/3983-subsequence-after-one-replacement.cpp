@@ -11,7 +11,8 @@ public:
 
     //Space Complexity = O(n) =>
     /*
-    * prefix and suffix arrays each store n integers: O(n)
+    * Few variables : O(1) space
+    * prefix and suffix arrays each store n integers: O(n) space
     */
 
 

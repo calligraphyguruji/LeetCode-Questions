@@ -1,49 +1,35 @@
 class Solution {
 public:
-    //Approach: Brute Force Approach
+    //Approach:  Approach
 
-    //Time Complexity = O(n * 9) = O(n) =>
+    //Time Complexity = O(n) =>
     /* 
-    * Outer loop runs at most n times : O(n)
-    * Inner loop runs at most 9 times : O(1)
-    * Total : O(n * 1) 
+    *
     */
 
-    //Space Complexity = O(n) =>
+    //Space Complexity = O(1) =>
     /* 
     * Few variables : O(1) space
-    * `result` string stores up to n chars : O(n) space
+    * No extra data structures used for storage.
     */
 
-    
+
     string replaceDigits(string s) {
         
-        //1.) Build new empty result string
-        string result;
+        //1.) Initialization : Start loop from i = 1
+        int i = 1;
 
-        //2.) Loop from i = 0 to s.length() - 1
-        int n = s.length();
+        //2.) Main traversal
+        while(i < s.length()){
 
-        for(int i = 0; i < n; i++){
+            //3.) Convert digit char s[i] to int via s[i] - '0', add to s[i - 1]
+            s[i] = s[i - 1] + (s[i] - '0'); //4.) s[i] : updating in-place
 
-            //3.) If i is even , append s[i] to result
-            if(i % 2 == 0){
-                result += s[i];
-            }
-
-            //4.) If i is odd, loop x times from s[i - 1]
-            // increment by 1 each time, then append result
-            else{
-                int x = s[i] - '0';
-                char c = s[i - 1];
-                for(int j = 0; j < x; j++){
-                    c += 1;
-                }
-                result += c;
-            }
+            i += 2;
         }
+        
 
-        //Finally return the answer
-        return result;
+        //5.) Finally return the answer
+        return s;
     }
 };

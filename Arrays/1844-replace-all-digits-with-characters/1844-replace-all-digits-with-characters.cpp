@@ -2,6 +2,20 @@ class Solution {
 public:
     //Approach: Brute Force Approach
 
+    //Time Complexity = O(n * 9) = O(n) =>
+    /* 
+    * Outer loop runs at most n times : O(n)
+    * Inner loop runs at most 9 times : O(1)
+    * Total : O(n * 1) 
+    */
+
+    //Space Complexity = O(n) =>
+    /* 
+    * Few variables : O(1) space
+    * `result` string stores up to n chars : O(n) space
+    */
+
+    
     string replaceDigits(string s) {
         
         //1.) Build new empty result string

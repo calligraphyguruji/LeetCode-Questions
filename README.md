@@ -1624,6 +1624,7 @@ This repository is created **purely for learning and educational purposes**. The
 | [0763-partition-labels](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0763-partition-labels) |
 | [0981-time-based-key-value-store](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0981-time-based-key-value-store) |
 | [1202-smallest-string-with-swaps](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/1202-smallest-string-with-swaps) |
+| [1844-replace-all-digits-with-characters](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/1844-replace-all-digits-with-characters) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/2243-calculate-digit-sum-of-a-string) |

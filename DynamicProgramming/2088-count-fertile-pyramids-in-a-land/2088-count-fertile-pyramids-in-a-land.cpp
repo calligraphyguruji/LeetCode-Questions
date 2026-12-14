@@ -1,5 +1,23 @@
 class Solution {
 public:
+    //Approach : DP(Bottom-Up + Top-Down) 
+
+    //Time Complexity = O(m * n) =>
+    /*
+     * Two full passes over the m x n grid:
+     * 1) Bottom-up pass for normal pyramids: m * n cells, O(1) work per cell.
+     * 2) Top-down pass for inverse pyramids: m * n cells, O(1) work per cell.
+     * Total = O(2 * m * n) = O(m * n).
+     */
+
+    //Space Complexity = O(n) =>
+    /*
+     * Only two 1D rolling arrays (prev and curr) of size n are allocated
+     * to store DP states of the previous and current rows.
+     * No m x n DP table is created.
+     */
+
+
     int countPass(vector<vector<int>>& grid, int startRow, int endRow, int step){
 
         int n = grid[0].size();

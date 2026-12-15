@@ -1,5 +1,20 @@
 class Solution {
 public:
+    //Approach: Greedy Top-Left Corner Expansion
+
+    //Time Complexity = O(m * n) =>
+    /* 
+    * Outer loops visit each of m * n cells once.
+    * Inner loops walk top edge (c2) and left edge (r2) of each rectangle at most once per group.
+    * Total work across all rectangles <= 3 * m * n => O(m * n).
+    */
+
+    //Space Complexity = O(1) auxiliary, O(m * n) including output =>
+    /* 
+    * Auxiliary: O(1) — uses only fixed integer variables (m, n, r, c, r2, c2); no visited grid or stack.
+    * Output: O(m * n) worst-case — checkerboard of 1x1 groups holds up to (m * n + 1) / 2 groups in result.
+    */
+
     vector<vector<int>> findFarmland(vector<vector<int>>& land) {
         
         //Step 1: Initialization

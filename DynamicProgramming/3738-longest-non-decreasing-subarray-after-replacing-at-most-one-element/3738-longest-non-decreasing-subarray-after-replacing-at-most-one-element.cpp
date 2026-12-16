@@ -1,5 +1,23 @@
 class Solution {
 public:
+    //Approach: Prefix & Suffix Dynamic Programming
+    
+    //Time Complexity = O(n) =>
+    /*
+    * 1. Step 2 (left array): one linear pass from index 1 to n-1 -> O(n).
+    * 2. Step 3 (right array): one linear pass from index n-2 to 0 -> O(n).
+    * 3. Step 4 (max_element + evaluation loop): two linear passes -> O(n).
+    * Total = O(n) + O(n) + O(n) = O(n).
+    */
+
+    //Space Complexity = O(n) =>
+    /*
+    * 1. Auxiliary vector<int> left of size n -> O(n).
+    * 2. Auxiliary vector<int> right of size n -> O(n).
+    * 3. Scalar variables (n, ans, i) -> O(1).
+    * Total = O(n) + O(n) + O(1) = O(n).
+    */
+
     int longestSubarray(vector<int>& nums) {
         
         int n = nums.size();

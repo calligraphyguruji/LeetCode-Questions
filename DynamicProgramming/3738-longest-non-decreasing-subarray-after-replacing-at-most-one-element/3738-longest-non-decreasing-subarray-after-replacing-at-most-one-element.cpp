@@ -52,7 +52,7 @@ public:
         //Step 4: Evaluate each replacement index i
         //Initialize ans = max(left).
         //For i = 0 to n-1
-        int ans = *max_element(left.begin(), left.end());
+        int ans = *max_element(left.begin(), left.end()); //you can also find by running loop to find max of left array.
 
         for(int i = 0; i < n; i++){
             

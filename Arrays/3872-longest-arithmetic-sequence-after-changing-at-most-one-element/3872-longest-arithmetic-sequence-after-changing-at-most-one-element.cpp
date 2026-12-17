@@ -1,5 +1,21 @@
 class Solution {
 public:
+    //Approach : Prefix & Suffix array DP
+
+    //Time Complexity = O(n) =>
+    /*
+    * 1. Build left[] in one linear pass: O(n).
+    * 2. Build right[] in one linear pass: O(n).
+    * 3. Check extend and merge for each index i in one pass with O(1) work: O(n).
+    * Total = O(n) + O(n) + O(n) = O(n).
+    */
+
+    //Space Complexity = O(n) =>
+    /* 
+    * Two auxiliary DP arrays left[] and right[] of size n each.
+    * Total = O(n) + O(n) = O(n).
+    */
+
     int longestArithmetic(vector<int>& nums) {
         
         int n = nums.size();

@@ -1,5 +1,22 @@
 class Solution {
 public:
+    //Approach: 1D Partition DP with Suffix-Cost Contribution (Prefix Sums).
+
+    //Time Complexity = O(n^2) =>
+    /* 
+    * Prefix sums P and C take O(n).
+    * Nested loops (r from 0 to n-1, l from 0 to r) run n*(n+1)/2 times.
+    * Each inner transition computes subCost and updates dp[r] in O(1).
+    * Total: O(n^2).
+    */
+
+    //Space Complexity = O(n) =>
+    /* 
+    * Auxiliary arrays P, C, and dp each store n long long elements.
+    * Total: O(n).
+    */
+
+
     long long minimumCost(vector<int>& nums, vector<int>& cost, int k) {
         
         int n = nums.size();

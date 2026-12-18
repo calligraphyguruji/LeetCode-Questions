@@ -1,6 +1,6 @@
 class Solution {
 public:
-    //Approach : Prefix & Suffix array DP
+    //Approach : Prefix-Suffix array DP
 
     //Time Complexity = O(n) =>
     /*

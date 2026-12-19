@@ -22,7 +22,7 @@ public:
         string result;
 
         //2.) Loop through each word in words
-        for(string& word : words){
+        for(auto word : words){
             //2.a) Append word to built
             result += word;
 

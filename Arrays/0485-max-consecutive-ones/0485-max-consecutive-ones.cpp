@@ -1,5 +1,19 @@
 class Solution {
 public:
+    //Approach: One-Pass Streak Counter (Greedy)
+
+    //Time Complexity = O(n) =>
+    /*
+     * Loop visits each element in nums once.
+     * Constant O(1) work per iteration.
+     * Total = O(n).
+     */
+
+    //Space Complexity = O(1) =>
+    /*
+     * Uses only two integer variables (curr, maxOne).
+     * No extra memory proportional to input size.
+     */
     int findMaxConsecutiveOnes(vector<int>& nums) {
         
         //1.) Initialize a counter variable

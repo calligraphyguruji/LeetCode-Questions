@@ -35,16 +35,16 @@ The goal is simple: **practice daily, think deeply, and get better at solving pr
     <img src="https://img.shields.io/badge/Active_Days-270_Days-blue?style=for-the-badge&logo=calendar&logoColor=white" alt="Active Days" />
   </a>&nbsp;&nbsp;
   <a href="https://leetcode.com/u/calligraphyguruji/">
-    <img src="https://img.shields.io/badge/Problems_Solved-375-2ecc71?style=for-the-badge&logo=codeforces&logoColor=white" alt="Solved" />
+    <img src="https://img.shields.io/badge/Problems_Solved-376-2ecc71?style=for-the-badge&logo=codeforces&logoColor=white" alt="Solved" />
   </a>
 </p>
 
 | Metric | Count | Percentage |
 |:---|:---:|:---:|
-| 🟢 **Easy** | 111 | 29.6% |
-| 🟡 **Medium** | 221 | 58.9% |
-| 🔴 **Hard** | 43 | 11.5% |
-| 🎯 **Total Solved** | **375** | **100%** |
+| 🟢 **Easy** | 112 | 29.8% |
+| 🟡 **Medium** | 221 | 58.8% |
+| 🔴 **Hard** | 43 | 11.4% |
+| 🎯 **Total Solved** | **376** | **100%** |
 | 🔥 **Current Streak** | **156 Days** | — |
 | 📅 **Total Active Days** | **270 Days** | — |
 
@@ -765,6 +765,7 @@ public:
 | 0433 | [Minimum Genetic Mutation](https://leetcode.com/problems/minimum-genetic-mutation/) | 🟡 `Medium` | [🕸️ Graphs & BFS/DFS](Graphs/) | [Problem](Graphs/0433-minimum-genetic-mutation/) | [Solution](Graphs/0433-minimum-genetic-mutation/0433-minimum-genetic-mutation.cpp) |
 | 0435 | [Non-overlapping Intervals](https://leetcode.com/problems/non-overlapping-intervals/) | 🟡 `Medium` | [📦 Arrays & Hashing](Arrays/) | [Problem](Arrays/0435-non-overlapping-intervals/) | [Solution](Arrays/0435-non-overlapping-intervals/0435-non-overlapping-intervals.cpp) |
 | 0443 | [String Compression](https://leetcode.com/problems/string-compression/) | 🟡 `Medium` | [📦 Arrays & Hashing](Arrays/) | [Problem](Arrays/0443-string-compression/) | [Solution](Arrays/0443-string-compression/0443-string-compression.cpp) |
+| 0448 | [Find All Numbers Disappeared in an Array](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/) | 🟢 `Easy` | [📦 Arrays & Hashing](Arrays/) | [Problem](Arrays/0448-find-all-numbers-disappeared-in-an-array/) | [Solution](Arrays/0448-find-all-numbers-disappeared-in-an-array/0448-find-all-numbers-disappeared-in-an-array.cpp) |
 | 0450 | [Delete Node in a BST](https://leetcode.com/problems/delete-node-in-a-bst/) | 🟡 `Medium` | [🌳 Trees & Binary Search Trees](Trees/) | [Problem](Trees/0450-delete-node-in-a-bst/) | [Solution](Trees/0450-delete-node-in-a-bst/0450-delete-node-in-a-bst.cpp) |
 | 0453 | [Minimum Moves to Equal Array Elements](https://leetcode.com/problems/minimum-moves-to-equal-array-elements/) | 🟡 `Medium` | [🔢 Math & Number Theory](Math/) | [Problem](Math/0453-minimum-moves-to-equal-array-elements/) | [Solution](Math/0453-minimum-moves-to-equal-array-elements/0453-minimum-moves-to-equal-array-elements.cpp) |
 | 0462 | [Minimum Moves to Equal Array Elements II](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-ii/) | 🟡 `Medium` | [🔢 Math & Number Theory](Math/) | [Problem](Math/0462-minimum-moves-to-equal-array-elements-ii/) | [Solution](Math/0462-minimum-moves-to-equal-array-elements-ii/0462-minimum-moves-to-equal-array-elements-ii.cpp) |

@@ -35,16 +35,16 @@ The goal is simple: **practice daily, think deeply, and get better at solving pr
     <img src="https://img.shields.io/badge/Active_Days-270_Days-blue?style=for-the-badge&logo=calendar&logoColor=white" alt="Active Days" />
   </a>&nbsp;&nbsp;
   <a href="https://leetcode.com/u/calligraphyguruji/">
-    <img src="https://img.shields.io/badge/Problems_Solved-373-2ecc71?style=for-the-badge&logo=codeforces&logoColor=white" alt="Solved" />
+    <img src="https://img.shields.io/badge/Problems_Solved-374-2ecc71?style=for-the-badge&logo=codeforces&logoColor=white" alt="Solved" />
   </a>
 </p>
 
 | Metric | Count | Percentage |
 |:---|:---:|:---:|
-| 🟢 **Easy** | 109 | 29.2% |
-| 🟡 **Medium** | 221 | 59.2% |
+| 🟢 **Easy** | 110 | 29.4% |
+| 🟡 **Medium** | 221 | 59.1% |
 | 🔴 **Hard** | 43 | 11.5% |
-| 🎯 **Total Solved** | **373** | **100%** |
+| 🎯 **Total Solved** | **374** | **100%** |
 | 🔥 **Current Streak** | **156 Days** | — |
 | 📅 **Total Active Days** | **270 Days** | — |
 
@@ -768,6 +768,7 @@ public:
 | 0450 | [Delete Node in a BST](https://leetcode.com/problems/delete-node-in-a-bst/) | 🟡 `Medium` | [🌳 Trees & Binary Search Trees](Trees/) | [Problem](Trees/0450-delete-node-in-a-bst/) | [Solution](Trees/0450-delete-node-in-a-bst/0450-delete-node-in-a-bst.cpp) |
 | 0453 | [Minimum Moves to Equal Array Elements](https://leetcode.com/problems/minimum-moves-to-equal-array-elements/) | 🟡 `Medium` | [🔢 Math & Number Theory](Math/) | [Problem](Math/0453-minimum-moves-to-equal-array-elements/) | [Solution](Math/0453-minimum-moves-to-equal-array-elements/0453-minimum-moves-to-equal-array-elements.cpp) |
 | 0462 | [Minimum Moves to Equal Array Elements II](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-ii/) | 🟡 `Medium` | [🔢 Math & Number Theory](Math/) | [Problem](Math/0462-minimum-moves-to-equal-array-elements-ii/) | [Solution](Math/0462-minimum-moves-to-equal-array-elements-ii/0462-minimum-moves-to-equal-array-elements-ii.cpp) |
+| 0485 | [Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/) | 🟢 `Easy` | [📦 Arrays & Hashing](Arrays/) | [Problem](Arrays/0485-max-consecutive-ones/) | [Solution](Arrays/0485-max-consecutive-ones/0485-max-consecutive-ones.cpp) |
 | 0493 | [Reverse Pairs](https://leetcode.com/problems/reverse-pairs/) | 🔴 `Hard` | [📦 Arrays & Hashing](Arrays/) | [Problem](Arrays/0493-reverse-pairs/) | [Solution](Arrays/0493-reverse-pairs/0493-reverse-pairs.cpp) |
 | 0494 | [Target Sum](https://leetcode.com/problems/target-sum/) | 🟡 `Medium` | [🔄 Backtracking](Backtracking/) | [Problem](Backtracking/0494-target-sum/) | [Solution](Backtracking/0494-target-sum/0494-target-sum.cpp) |
 | 0496 | [Next Greater Element I](https://leetcode.com/problems/next-greater-element-i/) | 🟢 `Easy` | [📦 Arrays & Hashing](Arrays/) | [Problem](Arrays/0496-next-greater-element-i/) | [Solution](Arrays/0496-next-greater-element-i/0496-next-greater-element-i.cpp) |

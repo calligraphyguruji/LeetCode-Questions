@@ -1378,6 +1378,7 @@ This repository is created **purely for learning and educational purposes**. The
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1882-process-tasks-using-servers](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/1882-process-tasks-using-servers) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/1992-find-all-groups-of-farmland) |
 | [2013-detect-squares](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/2013-detect-squares) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -1616,6 +1617,7 @@ This repository is created **purely for learning and educational purposes**. The
 | [0567-permutation-in-string](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0567-permutation-in-string) |
 | [0763-partition-labels](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0763-partition-labels) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3884-first-matching-character-from-both-ends](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/3983-subsequence-after-one-replacement) |
@@ -1640,6 +1642,7 @@ This repository is created **purely for learning and educational purposes**. The
 | [0981-time-based-key-value-store](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0981-time-based-key-value-store) |
 | [1202-smallest-string-with-swaps](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/1202-smallest-string-with-swaps) |
 | [1844-replace-all-digits-with-characters](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/2243-calculate-digit-sum-of-a-string) |

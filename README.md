@@ -35,16 +35,16 @@ The goal is simple: **practice daily, think deeply, and get better at solving pr
     <img src="https://img.shields.io/badge/Active_Days-270_Days-blue?style=for-the-badge&logo=calendar&logoColor=white" alt="Active Days" />
   </a>&nbsp;&nbsp;
   <a href="https://leetcode.com/u/calligraphyguruji/">
-    <img src="https://img.shields.io/badge/Problems_Solved-374-2ecc71?style=for-the-badge&logo=codeforces&logoColor=white" alt="Solved" />
+    <img src="https://img.shields.io/badge/Problems_Solved-375-2ecc71?style=for-the-badge&logo=codeforces&logoColor=white" alt="Solved" />
   </a>
 </p>
 
 | Metric | Count | Percentage |
 |:---|:---:|:---:|
-| 🟢 **Easy** | 110 | 29.4% |
-| 🟡 **Medium** | 221 | 59.1% |
+| 🟢 **Easy** | 111 | 29.6% |
+| 🟡 **Medium** | 221 | 58.9% |
 | 🔴 **Hard** | 43 | 11.5% |
-| 🎯 **Total Solved** | **374** | **100%** |
+| 🎯 **Total Solved** | **375** | **100%** |
 | 🔥 **Current Streak** | **156 Days** | — |
 | 📅 **Total Active Days** | **270 Days** | — |
 

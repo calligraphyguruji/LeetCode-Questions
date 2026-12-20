@@ -1,5 +1,21 @@
 class Solution {
 public:
+    //Approach: Monotonic Stack + Contribution Technique  
+
+    //Time Complexity = O(n) =>
+    /*
+     * Single loop runs n + 1 iterations (0 to n inclusive).
+     * Each index is pushed once and popped once from stMax and stMin.
+     * Total inner while-loop operations across entire run <= 4n -> amortized O(n).
+     */
+
+    //Space Complexity = O(n) =>
+    /*
+     * Auxiliary stacks stMax and stMin store at most n indices each (strictly monotonic input).
+     * Output uses O(1) extra space (single 64-bit integer).
+     * Overall auxiliary space = O(n).
+     */
+
     long long subArrayRanges(vector<int>& nums) {
         
         //Step 1: Initialization

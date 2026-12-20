@@ -1393,6 +1393,7 @@ This repository is created **purely for learning and educational purposes**. The
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/2097-valid-arrangement-of-pairs) |
+| [2104-sum-of-subarray-ranges](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/2301-match-substring-after-replacement) |
@@ -1734,6 +1735,7 @@ This repository is created **purely for learning and educational purposes**. The
 | [0678-valid-parenthesis-string](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0678-valid-parenthesis-string) |
 | [0739-daily-temperatures](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0853-car-fleet) |
+| [2104-sum-of-subarray-ranges](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/2104-sum-of-subarray-ranges) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Monotonic Stack
@@ -1743,6 +1745,7 @@ This repository is created **purely for learning and educational purposes**. The
 | [0084-largest-rectangle-in-histogram](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0739-daily-temperatures](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0853-car-fleet) |
+| [2104-sum-of-subarray-ranges](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/2104-sum-of-subarray-ranges) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Number Theory
 |  |

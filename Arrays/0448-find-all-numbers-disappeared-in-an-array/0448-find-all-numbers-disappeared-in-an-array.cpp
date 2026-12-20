@@ -1,5 +1,24 @@
 class Solution {
 public:
+    //Approach: Hash Set
+
+    // Time Complexity = O(n) average (O(n^2) worst-case) =>
+    /*
+    * Loop 1 runs n times; hashSet.insert(num) takes O(1) average -> O(n).
+    * Loop 2 runs n times; hashSet.count(i) takes O(1) average -> O(n).
+    * result.push_back(i) takes O(1) amortized.
+    * Total: O(n) + O(n) = O(n) average.
+    * Worst-case: O(n^2) if all keys collide in unordered_set.
+    */
+
+    // Space Complexity = O(n) =>
+    /*
+    * hashSet stores up to n distinct elements -> O(n) auxiliary space.
+    * result holds missing numbers (output space, up to n - 1 elements).
+    * Total auxiliary space: O(n).
+    */
+
+    
     vector<int> findDisappearedNumbers(vector<int>& nums) {
         
         //1.) Make a hash set to store numbers of nums

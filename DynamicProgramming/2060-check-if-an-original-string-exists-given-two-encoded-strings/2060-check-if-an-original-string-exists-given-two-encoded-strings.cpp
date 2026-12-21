@@ -1,5 +1,25 @@
 class Solution {
 public:
+    //Approach : Top-Down DP
+
+    // Time Complexity = O(n * m * D) => O(n * m) if D = 2000 treated as constant
+    /*
+    * n = s1.length (<= 40), m = s2.length (<= 40).
+    * diff stays in [-999, +999] -> D = 1999 (~2000) possible values.
+    * Total unique states (i, j, diff) = (n + 1) * (m + 1) * D.
+    * Each state is computed at most once (visited array skips repeats).
+    * Work per state: at most 3 digit-split iterations (max 3 consecutive digits).
+    * Total = O(3 * n * m * D) = O(n * m * D) (~3.2 * 10^6 worst case).
+    */
+
+    // Space Complexity = O(n * m * D) => O(n * m) if D = 2000 treated as constant
+    /*
+    * visited[41][41][2000] memo table takes O(n * m * D) auxiliary space.
+    * Recursion call stack depth is at most O(n + m) (advances i or j each call).
+    * Total = O(n * m * D + n + m) = O(n * m * D).
+    */
+
+
     string s1, s2;
     int n, m;
     // Step 1 (decl): tracks already-failed (i, j, diff + 1000) states

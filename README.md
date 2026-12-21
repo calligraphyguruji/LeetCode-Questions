@@ -1384,6 +1384,7 @@ This repository is created **purely for learning and educational purposes**. The
 | [1357-apply-discount-every-n-orders](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/1357-apply-discount-every-n-orders) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1441-build-an-array-with-stack-operations](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/1441-build-an-array-with-stack-operations) |
 | [1470-shuffle-the-array](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/1470-shuffle-the-array) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
@@ -1739,6 +1740,7 @@ This repository is created **purely for learning and educational purposes**. The
 | [0678-valid-parenthesis-string](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0678-valid-parenthesis-string) |
 | [0739-daily-temperatures](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0853-car-fleet) |
+| [1441-build-an-array-with-stack-operations](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/1441-build-an-array-with-stack-operations) |
 | [2104-sum-of-subarray-ranges](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/2104-sum-of-subarray-ranges) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -1918,6 +1920,7 @@ This repository is created **purely for learning and educational purposes**. The
 | ------- |
 | [0043-multiply-strings](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0043-multiply-strings) |
 | [0054-spiral-matrix](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0054-spiral-matrix) |
+| [1441-build-an-array-with-stack-operations](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/1441-build-an-array-with-stack-operations) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1929-concatenation-of-array](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/1929-concatenation-of-array) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/2243-calculate-digit-sum-of-a-string) |

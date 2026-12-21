@@ -1,5 +1,23 @@
 class Solution {
 public:
+    //Approach: Stream Simulation (Greedy Matching)
+
+    //Time Complexity = O(n) =>
+    /* 
+    * Let m = target.size() and last = target.back() (last <= n).
+    * Single loop runs once per stream integer from 1 to last.
+    * Each iteration does O(1) work (push "Push", compare with target[i], advance i or push "Pop").
+    * Exact time: O(last), worst case O(n) when target.back() == n.
+    */
+
+    //Space Complexity = O(1) =>
+    /* 
+    * Auxiliary space (excluding output): O(1).
+    * Uses only constant integer variables (num and i); no real stack is created.
+    * Note: output vector holds (2 * last - m) strings, i.e., O(n) output space (at most 2n - 1).
+    */
+
+
     vector<string> buildArray(vector<int>& target, int n) {
         //Step 1 — Initialize:
         //ops = [] to store operations.

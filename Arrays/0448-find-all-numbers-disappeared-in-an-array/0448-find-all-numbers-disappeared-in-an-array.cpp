@@ -38,8 +38,8 @@ public:
         //3.) Find missing number in range[1....n]
         for(int i = 1; i <= nums.size(); i++){
 
-            if(!hashSet.count(i)){
-                result.push_back(i);
+            if(!hashSet.count(i)){ //if not present in hashSet means missing number
+                result.push_back(i); //add that number in result array
             }
         }
 

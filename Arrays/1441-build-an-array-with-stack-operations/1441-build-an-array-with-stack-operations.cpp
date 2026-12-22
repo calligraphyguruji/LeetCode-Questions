@@ -37,7 +37,7 @@ public:
             if(num == target[i]){
                 i++; //keep it
             }
-            else{
+            else{ //if num doesn't match with target
                 ops.push_back("Pop");
             }
 

@@ -1,6 +1,6 @@
 {
   "source": "https://leetcode.com/graphql/",
-  "last_verified_at": "2026-12-21T18:47:27.862333+00:00",
+  "last_verified_at": "2026-12-22T17:00:13.164015+00:00",
   "stats": {
     "username": "calligraphyguruji",
     "calendar_year": 2026,
@@ -8,8 +8,8 @@
     "medium": 223,
     "hard": 44,
     "solved": 379,
-    "current_streak": 158,
-    "active_days": 272,
+    "current_streak": 159,
+    "active_days": 273,
     "streak_basis": "consecutive public submission-calendar days (UTC)",
     "active_days_basis": "LeetCode totalActiveDays for the current UTC year"
   }

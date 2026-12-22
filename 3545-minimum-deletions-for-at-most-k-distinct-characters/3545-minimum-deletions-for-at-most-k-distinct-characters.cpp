@@ -2,7 +2,7 @@ class Solution {
 public:
     //Approach: Freq Counting + Sorting
 
-        // Time Complexity = O(n) =>
+    // Time Complexity = O(n) =>
     /*
      * 1. Counting frequencies scans string s of length n once: O(n).
      * 2. Sorting fixed array of size 26: O(26 log 26) = O(1).

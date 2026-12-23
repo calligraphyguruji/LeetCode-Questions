@@ -13,7 +13,7 @@ public:
 
             //Step 3 — Compute valid start and end choices:
             long long left = i - lastPos[c];
-            long right = n - i;
+            long long right = n - i;
 
             //Step 4 — Update answer and last seen index:
             total += left * right;

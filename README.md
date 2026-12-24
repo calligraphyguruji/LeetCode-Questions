@@ -35,16 +35,16 @@ The goal is simple: **practice daily, think deeply, and get better at solving pr
     <img src="https://img.shields.io/badge/Active_Days-275_Days-blue?style=for-the-badge&logo=calendar&logoColor=white" alt="Active Days" />
   </a>&nbsp;&nbsp;
   <a href="https://leetcode.com/u/calligraphyguruji/">
-    <img src="https://img.shields.io/badge/Problems_Solved-381-2ecc71?style=for-the-badge&logo=codeforces&logoColor=white" alt="Solved" />
+    <img src="https://img.shields.io/badge/Problems_Solved-382-2ecc71?style=for-the-badge&logo=codeforces&logoColor=white" alt="Solved" />
   </a>
 </p>
 
 | Metric | Count | Percentage |
 |:---|:---:|:---:|
-| 🟢 **Easy** | 113 | 29.7% |
-| 🟡 **Medium** | 223 | 58.5% |
+| 🟢 **Easy** | 113 | 29.6% |
+| 🟡 **Medium** | 224 | 58.6% |
 | 🔴 **Hard** | 45 | 11.8% |
-| 🎯 **Total Solved** | **381** | **100%** |
+| 🎯 **Total Solved** | **382** | **100%** |
 | 🔥 **Current Streak** | **161 Days** | — |
 | 📅 **Total Active Days** | **275 Days** | — |
 
@@ -746,6 +746,7 @@ public:
 | 0297 | [Serialize and Deserialize Binary Tree](https://leetcode.com/problems/serialize-and-deserialize-binary-tree/) | 🔴 `Hard` | [🌳 Trees & Binary Search Trees](Trees/) | [Problem](Trees/0297-serialize-and-deserialize-binary-tree/) | [Solution](Trees/0297-serialize-and-deserialize-binary-tree/0297-serialize-and-deserialize-binary-tree.cpp) |
 | 0300 | [Longest Increasing Subsequence](https://leetcode.com/problems/longest-increasing-subsequence/) | 🟡 `Medium` | [🧩 Dynamic Programming](DynamicProgramming/) | [Problem](DynamicProgramming/0300-longest-increasing-subsequence/) | [Solution](DynamicProgramming/0300-longest-increasing-subsequence/0300-longest-increasing-subsequence.cpp) |
 | 0309 | [Best Time to Buy and Sell Stock with Cooldown](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/) | 🟡 `Medium` | [🧩 Dynamic Programming](DynamicProgramming/) | [Problem](DynamicProgramming/0309-best-time-to-buy-and-sell-stock-with-cooldown/) | [Solution](DynamicProgramming/0309-best-time-to-buy-and-sell-stock-with-cooldown/0309-best-time-to-buy-and-sell-stock-with-cooldown.cpp) |
+| 0319 | [Bulb Switcher](https://leetcode.com/problems/bulb-switcher/) | 🟡 `Medium` | [🔢 Math & Number Theory](Math/) | [Problem](Math/0319-bulb-switcher/) | [Solution](Math/0319-bulb-switcher/0319-bulb-switcher.cpp) |
 | 0322 | [Coin Change](https://leetcode.com/problems/coin-change/) | 🟡 `Medium` | [🧩 Dynamic Programming](DynamicProgramming/) | [Problem](DynamicProgramming/0322-coin-change/) | [Solution](DynamicProgramming/0322-coin-change/0322-coin-change.cpp) |
 | 0326 | [Power of Three](https://leetcode.com/problems/power-of-three/) | 🟢 `Easy` | [🔢 Math & Number Theory](Math/) | [Problem](Math/0326-power-of-three/) | [Solution](Math/0326-power-of-three/0326-power-of-three.cpp) |
 | 0338 | [Counting Bits](https://leetcode.com/problems/counting-bits/) | 🟢 `Easy` | [⚡ Bit Manipulation](BitManipulation/) | [Problem](BitManipulation/0338-counting-bits/) | [Solution](BitManipulation/0338-counting-bits/0338-counting-bits.cpp) |

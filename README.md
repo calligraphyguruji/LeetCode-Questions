@@ -1589,6 +1589,7 @@ This repository is created **purely for learning and educational purposes**. The
 | [0150-evaluate-reverse-polish-notation](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0202-happy-number](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0319-bulb-switcher) |
 | [0371-sum-of-two-integers](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0371-sum-of-two-integers) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -2084,6 +2085,10 @@ This repository is created **purely for learning and educational purposes**. The
 |  |
 | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
 
 <!-- NEETCODE150:START -->

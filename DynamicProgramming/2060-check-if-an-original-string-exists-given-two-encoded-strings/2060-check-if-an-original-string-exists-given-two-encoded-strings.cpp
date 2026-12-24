@@ -48,6 +48,7 @@ public:
 
             int num = 0;
             for(int k = i; k < min(n, i+3) && isdigit(s1[k]); k++){
+                //converts integer from consecutive digit chars in s1, left to right (
                 num = num * 10 + (s1[k] - '0');
                 // Step 5 (early exit): return true immediately if any branch succeeds
                 if(solve(k+1, j, diff + num)){
@@ -59,6 +60,7 @@ public:
 
             int num = 0;
             for(int k = j; k < min(m, j+3) && isdigit(s2[k]); k++){
+                //Converts consecutive digit chars in s2 into one integer, left to right.
                 num = num * 10 + (s2[k] - '0');
                 
                 if(solve(i, k+1, diff - num)){

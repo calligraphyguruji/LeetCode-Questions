@@ -1,5 +1,22 @@
 class Solution {
 public:
+    //Approach : Mathematical State Reduction
+
+    //Time Complexity = O(1) =>
+    /*
+    * Fixed number of if-else comparisons (at most 4 checks).
+    * No loops, recursion, or iteration over n or presses.
+    * Runtime stays constant for any valid n and presses.
+    */
+
+    //Space Complexity = O(1) =>
+    /*
+    * No extra arrays, sets, hash maps, or recursion stack used.
+    * Only integer parameters (n, presses) and a single return value.
+    * Auxiliary memory stays constant regardless of input size.
+    */
+
+
     int flipLights(int n, int presses) {
         
         //Step 1 (Handle zero presses): If presses == 0, return 1

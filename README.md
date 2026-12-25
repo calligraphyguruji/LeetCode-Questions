@@ -1594,6 +1594,7 @@ This repository is created **purely for learning and educational purposes**. The
 | [0371-sum-of-two-integers](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0371-sum-of-two-integers) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0672-bulb-switcher-ii](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0672-bulb-switcher-ii) |
 | [0973-k-closest-points-to-origin](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0973-k-closest-points-to-origin) |
 | [1201-ugly-number-iii](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/1352-product-of-the-last-k-numbers) |
@@ -1617,6 +1618,7 @@ This repository is created **purely for learning and educational purposes**. The
 | [0287-find-the-duplicate-number](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0287-find-the-duplicate-number) |
 | [0338-counting-bits](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0338-counting-bits) |
 | [0371-sum-of-two-integers](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0371-sum-of-two-integers) |
+| [0672-bulb-switcher-ii](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0672-bulb-switcher-ii) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -1788,6 +1790,7 @@ This repository is created **purely for learning and educational purposes**. The
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0572-subtree-of-another-tree) |
+| [0672-bulb-switcher-ii](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0672-bulb-switcher-ii) |
 | [0695-max-area-of-island](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0695-max-area-of-island) |
 | [1202-smallest-string-with-swaps](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -1808,6 +1811,7 @@ This repository is created **purely for learning and educational purposes**. The
 | [0200-number-of-islands](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0226-invert-binary-tree) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0297-serialize-and-deserialize-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0672-bulb-switcher-ii) |
 | [0695-max-area-of-island](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0695-max-area-of-island) |
 | [1202-smallest-string-with-swaps](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |

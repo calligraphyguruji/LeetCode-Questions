@@ -29,24 +29,24 @@ The goal is simple: **practice daily, think deeply, and get better at solving pr
 
 <p align="center">
   <a href="https://leetcode.com/u/calligraphyguruji/">
-    <img src="https://img.shields.io/badge/Current_Streak-161_Days-orange?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode Streak" />
+    <img src="https://img.shields.io/badge/Current_Streak-162_Days-orange?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode Streak" />
   </a>&nbsp;&nbsp;
   <a href="https://leetcode.com/u/calligraphyguruji/">
-    <img src="https://img.shields.io/badge/Active_Days-275_Days-blue?style=for-the-badge&logo=calendar&logoColor=white" alt="Active Days" />
+    <img src="https://img.shields.io/badge/Active_Days-276_Days-blue?style=for-the-badge&logo=calendar&logoColor=white" alt="Active Days" />
   </a>&nbsp;&nbsp;
   <a href="https://leetcode.com/u/calligraphyguruji/">
-    <img src="https://img.shields.io/badge/Problems_Solved-382-2ecc71?style=for-the-badge&logo=codeforces&logoColor=white" alt="Solved" />
+    <img src="https://img.shields.io/badge/Problems_Solved-383-2ecc71?style=for-the-badge&logo=codeforces&logoColor=white" alt="Solved" />
   </a>
 </p>
 
 | Metric | Count | Percentage |
 |:---|:---:|:---:|
-| 🟢 **Easy** | 113 | 29.6% |
-| 🟡 **Medium** | 224 | 58.6% |
-| 🔴 **Hard** | 45 | 11.8% |
-| 🎯 **Total Solved** | **382** | **100%** |
-| 🔥 **Current Streak** | **161 Days** | — |
-| 📅 **Total Active Days** | **275 Days** | — |
+| 🟢 **Easy** | 113 | 29.5% |
+| 🟡 **Medium** | 225 | 58.7% |
+| 🔴 **Hard** | 45 | 11.7% |
+| 🎯 **Total Solved** | **383** | **100%** |
+| 🔥 **Current Streak** | **162 Days** | — |
+| 📅 **Total Active Days** | **276 Days** | — |
 
 </div>
 
@@ -792,6 +792,7 @@ public:
 | 0647 | [Palindromic Substrings](https://leetcode.com/problems/palindromic-substrings/) | 🟡 `Medium` | [🧩 Dynamic Programming](DynamicProgramming/) | [Problem](DynamicProgramming/0647-palindromic-substrings/) | [Solution](DynamicProgramming/0647-palindromic-substrings/0647-palindromic-substrings.cpp) |
 | 0652 | [Find Duplicate Subtrees](https://leetcode.com/problems/find-duplicate-subtrees/) | 🟡 `Medium` | [🌳 Trees & Binary Search Trees](Trees/) | [Problem](Trees/0652-find-duplicate-subtrees/) | [Solution](Trees/0652-find-duplicate-subtrees/0652-find-duplicate-subtrees.cpp) |
 | 0662 | [Maximum Width of Binary Tree](https://leetcode.com/problems/maximum-width-of-binary-tree/) | 🟡 `Medium` | [🌳 Trees & Binary Search Trees](Trees/) | [Problem](Trees/0662-maximum-width-of-binary-tree/) | [Solution](Trees/0662-maximum-width-of-binary-tree/0662-maximum-width-of-binary-tree.cpp) |
+| 0672 | [Bulb Switcher II](https://leetcode.com/problems/bulb-switcher-ii/) | 🟡 `Medium` | [🕸️ Graphs & BFS/DFS](Graphs/) | [Problem](Graphs/0672-bulb-switcher-ii/) | [Solution](Graphs/0672-bulb-switcher-ii/0672-bulb-switcher-ii.cpp) |
 | 0678 | [Valid Parenthesis String](https://leetcode.com/problems/valid-parenthesis-string/) | 🟡 `Medium` | [💡 Greedy Algorithms](Greedy/) | [Problem](Greedy/0678-valid-parenthesis-string/) | [Solution](Greedy/0678-valid-parenthesis-string/0678-valid-parenthesis-string.cpp) |
 | 0684 | [Redundant Connection](https://leetcode.com/problems/redundant-connection/) | 🟡 `Medium` | [🕸️ Graphs & BFS/DFS](Graphs/) | [Problem](Graphs/0684-redundant-connection/) | [Solution](Graphs/0684-redundant-connection/0684-redundant-connection.cpp) |
 | 0695 | [Max Area of Island](https://leetcode.com/problems/max-area-of-island/) | 🟡 `Medium` | [🕸️ Graphs & BFS/DFS](Graphs/) | [Problem](Graphs/0695-max-area-of-island/) | [Solution](Graphs/0695-max-area-of-island/0695-max-area-of-island.cpp) |

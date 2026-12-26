@@ -1,5 +1,21 @@
 class Solution {
 public:
+    //Approach: Fixed-Range Boolean Toggle (Parity Array)
+
+    //Time Complexity = O(n) =>
+    /*
+    * First loop traverses all n elements of bulbs once to flip states: O(n).
+    * Second loop scans fixed range 1..100 to collect ON bulbs in sorted order: O(100) = O(1).
+    * Total = O(n + 100) = O(n).
+    */
+
+    //Space Complexity = O(1) =>
+    /*
+    * Auxiliary space: vector<bool> state(101) has fixed size 101 regardless of n -> O(1).
+    * Output space: result holds at most min(n, 100) elements -> O(1) bounded (not O(n)).
+    */
+
+
     vector<int> toggleLightBulbs(vector<int>& bulbs) {
         
         //Step 1: Initialization

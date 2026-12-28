@@ -1,5 +1,23 @@
 class Solution {
 public:
+    //Approach: Greedy Interval Covering with Max-Reach Preprocessing
+
+    //Time Complexity = O(n) =>
+    /*
+    * - Initializing maxEnd of size n takes O(n).
+    * - Pass 1 loops i from 0 to n - 1, doing O(1) work per element => O(n).
+    * - Pass 2 sweeps i from 0 to n - 1, doing O(1) work per element => O(n).
+    * - Total: O(n) + O(n) + O(n) = O(n).
+    */
+
+    //Space Complexity = O(n) =>
+    /*
+    * - maxEnd vector stores n integers => O(n) auxiliary space.
+    * - litSoFar, coveredSoFar, ans, L, R use O(1) extra space.
+    * - Total auxiliary space: O(n).
+    */
+
+
     int minLights(vector<int>& lights) {
         
         int n = lights.size();

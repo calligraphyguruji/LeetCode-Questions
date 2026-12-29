@@ -1,5 +1,20 @@
 class Solution {
 public:
+    //Approach: Iterative Bitmask Push DP
+
+    //Time Complexity = O(n * 2^n) =>
+    /*
+    * Outer loop iterates 2^n bitmask states.
+    * Inner loop checks up to n candidate nodes in O(1) each via bitmask ops.
+    */
+
+    //Space Complexity = O(2^n) =>
+    /*
+    * dp array stores 2^n states (approx. 16 MB for n = 22).
+    * need array takes O(n) space; output takes O(1).
+    */
+
+    
     int maxProfit(int n, vector<vector<int>>& edges, vector<int>& score) {
         
         //Step 1 — Initialization

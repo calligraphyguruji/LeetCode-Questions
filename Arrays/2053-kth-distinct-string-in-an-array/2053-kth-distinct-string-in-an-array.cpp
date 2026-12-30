@@ -1,5 +1,26 @@
 class Solution {
 public:
+    //Approach: Two-Pass Hash Map (Frequency Counting)
+
+    //Time Complexity = O(n * L) =>
+    /*
+     * Let n = arr.size() and L = max length of a string (L <= 5).
+     * Pass 1: Loops through all n strings; hashing & incrementing freq[s] takes O(L) average each => O(n * L).
+     * Pass 2: Loops through at most n strings; hashing & looking up freq[s] takes O(L) average each => O(n * L).
+     * Total: O(n * L) + O(n * L) = O(n * L) average (effectively O(n) since L <= 5).
+     * Note: Worst-case hash collision in unordered_map is O(n^2 * L), rare in practice.
+     */
+
+    //Space Complexity = O(n * L) =>
+    /*
+     * Let n = arr.size() and L = max length of a string (L <= 5).
+     * freq hash map stores up to n unique strings (worst case: all strings distinct).
+     * Each stored string key takes up to O(L) space plus O(1) for its integer count.
+     * Auxiliary space: O(n * L) (effectively O(n) since L <= 5).
+     * Output space: O(L) for the returned string (or "" if not found).
+     */
+
+
     string kthDistinct(vector<string>& arr, int k) {
 
         // Step 1: Initialization

@@ -35,16 +35,16 @@ The goal is simple: **practice daily, think deeply, and get better at solving pr
     <img src="https://img.shields.io/badge/Active_Days-282_Days-blue?style=for-the-badge&logo=calendar&logoColor=white" alt="Active Days" />
   </a>&nbsp;&nbsp;
   <a href="https://leetcode.com/u/calligraphyguruji/">
-    <img src="https://img.shields.io/badge/Problems_Solved-389-2ecc71?style=for-the-badge&logo=codeforces&logoColor=white" alt="Solved" />
+    <img src="https://img.shields.io/badge/Problems_Solved-390-2ecc71?style=for-the-badge&logo=codeforces&logoColor=white" alt="Solved" />
   </a>
 </p>
 
 | Metric | Count | Percentage |
 |:---|:---:|:---:|
-| 🟢 **Easy** | 117 | 30.1% |
-| 🟡 **Medium** | 226 | 58.1% |
+| 🟢 **Easy** | 117 | 30.0% |
+| 🟡 **Medium** | 227 | 58.2% |
 | 🔴 **Hard** | 46 | 11.8% |
-| 🎯 **Total Solved** | **389** | **100%** |
+| 🎯 **Total Solved** | **390** | **100%** |
 | 🔥 **Current Streak** | **168 Days** | — |
 | 📅 **Total Active Days** | **282 Days** | — |
 
@@ -788,6 +788,7 @@ public:
 | 0572 | [Subtree of Another Tree](https://leetcode.com/problems/subtree-of-another-tree/) | 🟢 `Easy` | [🌳 Trees & Binary Search Trees](Trees/) | [Problem](Trees/0572-subtree-of-another-tree/) | [Solution](Trees/0572-subtree-of-another-tree/0572-subtree-of-another-tree.cpp) |
 | 0621 | [Task Scheduler](https://leetcode.com/problems/task-scheduler/) | 🟡 `Medium` | [⛰️ Heaps & Priority Queues](Heaps/) | [Problem](Heaps/0621-task-scheduler/) | [Solution](Heaps/0621-task-scheduler/0621-task-scheduler.cpp) |
 | 0623 | [Add One Row to Tree](https://leetcode.com/problems/add-one-row-to-tree/) | 🟡 `Medium` | [🌳 Trees & Binary Search Trees](Trees/) | [Problem](Trees/0623-add-one-row-to-tree/) | [Solution](Trees/0623-add-one-row-to-tree/0623-add-one-row-to-tree.cpp) |
+| 0636 | [Exclusive Time of Functions](https://leetcode.com/problems/exclusive-time-of-functions/) | 🟡 `Medium` | [📦 Arrays & Hashing](Arrays/) | [Problem](Arrays/0636-exclusive-time-of-functions/) | [Solution](Arrays/0636-exclusive-time-of-functions/0636-exclusive-time-of-functions.cpp) |
 | 0646 | [Maximum Length of Pair Chain](https://leetcode.com/problems/maximum-length-of-pair-chain/) | 🟡 `Medium` | [🧩 Dynamic Programming](DynamicProgramming/) | [Problem](DynamicProgramming/0646-maximum-length-of-pair-chain/) | [Solution](DynamicProgramming/0646-maximum-length-of-pair-chain/0646-maximum-length-of-pair-chain.cpp) |
 | 0647 | [Palindromic Substrings](https://leetcode.com/problems/palindromic-substrings/) | 🟡 `Medium` | [🧩 Dynamic Programming](DynamicProgramming/) | [Problem](DynamicProgramming/0647-palindromic-substrings/) | [Solution](DynamicProgramming/0647-palindromic-substrings/0647-palindromic-substrings.cpp) |
 | 0652 | [Find Duplicate Subtrees](https://leetcode.com/problems/find-duplicate-subtrees/) | 🟡 `Medium` | [🌳 Trees & Binary Search Trees](Trees/) | [Problem](Trees/0652-find-duplicate-subtrees/) | [Solution](Trees/0652-find-duplicate-subtrees/0652-find-duplicate-subtrees.cpp) |

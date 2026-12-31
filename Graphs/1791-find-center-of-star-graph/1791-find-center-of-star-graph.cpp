@@ -1,5 +1,21 @@
 class Solution {
 public:
+    //Approach: Degree Map (Hash Map) 
+
+    //Time Complexity = O(n) =>
+    /*
+    * Loop runs over all n - 1 edges once: O(n).
+    * unordered_map lookup/update is O(1) average per edge.
+    * Total = O(n) average (O(n^2) worst case on hash collisions).
+    */
+
+    //Space Complexity = O(n) =>
+    /*
+    * unordered_map<int, int> deg stores degree count for up to n unique nodes.
+    * Total auxiliary space = O(n).
+    */
+
+
     int findCenter(vector<vector<int>>& edges) {
         
         //1.) Degree Map

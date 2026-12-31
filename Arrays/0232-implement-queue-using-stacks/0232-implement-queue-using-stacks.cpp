@@ -1,45 +1,51 @@
 class MyQueue {
-public: 
-    //Time Complexity = O(n) = O(n) + O(1) + O(1) + O(1)
-    //Space Complexity = O(n) => cause two stacks used
-    
-    //We will use two stacks
-    stack<int> s1 ;
-    stack<int> s2 ;
-
-    MyQueue() { //constructor
+public:
+    MyQueue() {
         
     }
     
-    void push(int x) { //Time Complexity = O(1)
-        //Step 1 : s1 elements copy -> s2
-        while(!s1.empty()){
-            s2.push(s1.top()) ;
-            s1.pop() ; //after copying into s2, pop from s1 
-        }
-        //Step 2 : s1.push(data)
-        s1.push(x) ;
+    stack<int> st1; //in
+    stack<int> st2; //out
+
+    void transfer(){
         
-        //Step 3 : s2 elements copy -> s1
-        while(!s2.empty()){
-            s1.push(s2.top()) ;
-            s2.pop(); //after copying into s1, pop from s2
+        // pour only when out is empty
+        if(!st2.empty()){
+            return;
+        }
+        
+        //if st2.empty()
+        while(!st1.empty()){
+            st2.push(st1.top());
+            st1.pop();
         }
 
     }
-    
-    int pop() { //Time Complexity = O(1)
-        int ans = s1.top() ;
-        s1.pop();
-        return ans ;
+    void push(int x) {
+
+        st1.push(x);
+        
     }
     
-    int peek() { //Time Complexity = O(1)
-        return s1.top() ;//front
+    int pop() {
+        
+        transfer();
+        int front = st2.top();// save front before pop
+        st2.pop();
+
+        return front;
     }
     
-    bool empty() { //Time Complexity = O(1)
-        return s1.empty() ;
+    int peek() {
+        
+        transfer();
+
+        return st2.top();
+    }
+    
+    bool empty() {
+        
+        return st1.empty() && st2.empty();
     }
 };
 

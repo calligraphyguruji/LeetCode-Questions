@@ -1380,6 +1380,7 @@ This repository is created **purely for learning and educational purposes**. The
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0485-max-consecutive-ones](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0485-max-consecutive-ones) |
 | [0621-task-scheduler](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0621-task-scheduler) |
+| [0636-exclusive-time-of-functions](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0636-exclusive-time-of-functions) |
 | [0695-max-area-of-island](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0695-max-area-of-island) |
 | [0704-binary-search](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0704-binary-search) |
 | [0739-daily-temperatures](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0739-daily-temperatures) |
@@ -1773,6 +1774,7 @@ This repository is created **purely for learning and educational purposes**. The
 | [0143-reorder-list](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0143-reorder-list) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0155-min-stack) |
+| [0636-exclusive-time-of-functions](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0636-exclusive-time-of-functions) |
 | [0678-valid-parenthesis-string](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0678-valid-parenthesis-string) |
 | [0739-daily-temperatures](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0853-car-fleet) |

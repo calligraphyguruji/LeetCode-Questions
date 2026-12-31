@@ -35,16 +35,16 @@ The goal is simple: **practice daily, think deeply, and get better at solving pr
     <img src="https://img.shields.io/badge/Active_Days-282_Days-blue?style=for-the-badge&logo=calendar&logoColor=white" alt="Active Days" />
   </a>&nbsp;&nbsp;
   <a href="https://leetcode.com/u/calligraphyguruji/">
-    <img src="https://img.shields.io/badge/Problems_Solved-390-2ecc71?style=for-the-badge&logo=codeforces&logoColor=white" alt="Solved" />
+    <img src="https://img.shields.io/badge/Problems_Solved-391-2ecc71?style=for-the-badge&logo=codeforces&logoColor=white" alt="Solved" />
   </a>
 </p>
 
 | Metric | Count | Percentage |
 |:---|:---:|:---:|
-| 🟢 **Easy** | 117 | 30.0% |
-| 🟡 **Medium** | 227 | 58.2% |
+| 🟢 **Easy** | 118 | 30.2% |
+| 🟡 **Medium** | 227 | 58.1% |
 | 🔴 **Hard** | 46 | 11.8% |
-| 🎯 **Total Solved** | **390** | **100%** |
+| 🎯 **Total Solved** | **391** | **100%** |
 | 🔥 **Current Streak** | **168 Days** | — |
 | 📅 **Total Active Days** | **282 Days** | — |
 
@@ -894,6 +894,7 @@ public:
 | 1672 | [Richest Customer Wealth](https://leetcode.com/problems/richest-customer-wealth/) | 🟢 `Easy` | [📦 Arrays & Hashing](Arrays/) | [Problem](Arrays/1672-richest-customer-wealth/) | [Solution 1](Arrays/1672-richest-customer-wealth/1672-richest-customer-wealth-approach-2-2d-array-traversal.cpp) · [Solution 2](Arrays/1672-richest-customer-wealth/1672-richest-customer-wealth.cpp) |
 | 1678 | [Goal Parser Interpretation](https://leetcode.com/problems/goal-parser-interpretation/) | 🟢 `Easy` | [📦 Arrays & Hashing](Arrays/) | [Problem](Arrays/1678-goal-parser-interpretation/) | [Solution](Arrays/1678-goal-parser-interpretation/1678-goal-parser-interpretation.cpp) |
 | 1688 | [Count of Matches in Tournament](https://leetcode.com/problems/count-of-matches-in-tournament/) | 🟢 `Easy` | [🔢 Math & Number Theory](Math/) | [Problem](Math/1688-count-of-matches-in-tournament/) | [Solution](Math/1688-count-of-matches-in-tournament/1688-count-of-matches-in-tournament.cpp) |
+| 1700 | [Number of Students Unable to Eat Lunch](https://leetcode.com/problems/number-of-students-unable-to-eat-lunch/) | 🟢 `Easy` | [📦 Arrays & Hashing](Arrays/) | [Problem](Arrays/1700-number-of-students-unable-to-eat-lunch/) | [Solution](Arrays/1700-number-of-students-unable-to-eat-lunch/1700-number-of-students-unable-to-eat-lunch.cpp) |
 | 1716 | [Calculate Money in Leetcode Bank](https://leetcode.com/problems/calculate-money-in-leetcode-bank/) | 🟢 `Easy` | [🔢 Math & Number Theory](Math/) | [Problem](Math/1716-calculate-money-in-leetcode-bank/) | [Solution](Math/1716-calculate-money-in-leetcode-bank/1716-calculate-money-in-leetcode-bank.cpp) |
 | 1768 | [Merge Strings Alternately](https://leetcode.com/problems/merge-strings-alternately/) | 🟢 `Easy` | [📦 Arrays & Hashing](Arrays/) | [Problem](Arrays/1768-merge-strings-alternately/) | [Solution](Arrays/1768-merge-strings-alternately/1768-merge-strings-alternately.cpp) |
 | 1791 | [Find Center of Star Graph](https://leetcode.com/problems/find-center-of-star-graph/) | 🟢 `Easy` | [🕸️ Graphs & BFS/DFS](Graphs/) | [Problem](Graphs/1791-find-center-of-star-graph/) | [Solution](Graphs/1791-find-center-of-star-graph/1791-find-center-of-star-graph.cpp) |

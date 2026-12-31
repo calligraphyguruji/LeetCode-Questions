@@ -29,24 +29,24 @@ The goal is simple: **practice daily, think deeply, and get better at solving pr
 
 <p align="center">
   <a href="https://leetcode.com/u/calligraphyguruji/">
-    <img src="https://img.shields.io/badge/Current_Streak-167_Days-orange?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode Streak" />
+    <img src="https://img.shields.io/badge/Current_Streak-168_Days-orange?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode Streak" />
   </a>&nbsp;&nbsp;
   <a href="https://leetcode.com/u/calligraphyguruji/">
-    <img src="https://img.shields.io/badge/Active_Days-281_Days-blue?style=for-the-badge&logo=calendar&logoColor=white" alt="Active Days" />
+    <img src="https://img.shields.io/badge/Active_Days-282_Days-blue?style=for-the-badge&logo=calendar&logoColor=white" alt="Active Days" />
   </a>&nbsp;&nbsp;
   <a href="https://leetcode.com/u/calligraphyguruji/">
-    <img src="https://img.shields.io/badge/Problems_Solved-388-2ecc71?style=for-the-badge&logo=codeforces&logoColor=white" alt="Solved" />
+    <img src="https://img.shields.io/badge/Problems_Solved-389-2ecc71?style=for-the-badge&logo=codeforces&logoColor=white" alt="Solved" />
   </a>
 </p>
 
 | Metric | Count | Percentage |
 |:---|:---:|:---:|
-| 🟢 **Easy** | 116 | 29.9% |
-| 🟡 **Medium** | 226 | 58.2% |
-| 🔴 **Hard** | 46 | 11.9% |
-| 🎯 **Total Solved** | **388** | **100%** |
-| 🔥 **Current Streak** | **167 Days** | — |
-| 📅 **Total Active Days** | **281 Days** | — |
+| 🟢 **Easy** | 117 | 30.1% |
+| 🟡 **Medium** | 226 | 58.1% |
+| 🔴 **Hard** | 46 | 11.8% |
+| 🎯 **Total Solved** | **389** | **100%** |
+| 🔥 **Current Streak** | **168 Days** | — |
+| 📅 **Total Active Days** | **282 Days** | — |
 
 </div>
 
@@ -895,6 +895,7 @@ public:
 | 1688 | [Count of Matches in Tournament](https://leetcode.com/problems/count-of-matches-in-tournament/) | 🟢 `Easy` | [🔢 Math & Number Theory](Math/) | [Problem](Math/1688-count-of-matches-in-tournament/) | [Solution](Math/1688-count-of-matches-in-tournament/1688-count-of-matches-in-tournament.cpp) |
 | 1716 | [Calculate Money in Leetcode Bank](https://leetcode.com/problems/calculate-money-in-leetcode-bank/) | 🟢 `Easy` | [🔢 Math & Number Theory](Math/) | [Problem](Math/1716-calculate-money-in-leetcode-bank/) | [Solution](Math/1716-calculate-money-in-leetcode-bank/1716-calculate-money-in-leetcode-bank.cpp) |
 | 1768 | [Merge Strings Alternately](https://leetcode.com/problems/merge-strings-alternately/) | 🟢 `Easy` | [📦 Arrays & Hashing](Arrays/) | [Problem](Arrays/1768-merge-strings-alternately/) | [Solution](Arrays/1768-merge-strings-alternately/1768-merge-strings-alternately.cpp) |
+| 1791 | [Find Center of Star Graph](https://leetcode.com/problems/find-center-of-star-graph/) | 🟢 `Easy` | [🕸️ Graphs & BFS/DFS](Graphs/) | [Problem](Graphs/1791-find-center-of-star-graph/) | [Solution](Graphs/1791-find-center-of-star-graph/1791-find-center-of-star-graph.cpp) |
 | 1816 | [Truncate Sentence](https://leetcode.com/problems/truncate-sentence/) | 🟢 `Easy` | [📦 Arrays & Hashing](Arrays/) | [Problem](Arrays/1816-truncate-sentence/) | [Solution](Arrays/1816-truncate-sentence/1816-truncate-sentence.cpp) |
 | 1844 | [Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) | 🟢 `Easy` | [📦 Arrays & Hashing](Arrays/) | [Problem](Arrays/1844-replace-all-digits-with-characters/) | [Solution](Arrays/1844-replace-all-digits-with-characters/1844-replace-all-digits-with-characters.cpp) |
 | 1859 | [Sorting the Sentence](https://leetcode.com/problems/sorting-the-sentence/) | 🟢 `Easy` | [📦 Arrays & Hashing](Arrays/) | [Problem](Arrays/1859-sorting-the-sentence/) | [Solution](Arrays/1859-sorting-the-sentence/1859-sorting-the-sentence.cpp) |

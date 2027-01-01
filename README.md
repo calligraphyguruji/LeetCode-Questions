@@ -29,24 +29,24 @@ The goal is simple: **practice daily, think deeply, and get better at solving pr
 
 <p align="center">
   <a href="https://leetcode.com/u/calligraphyguruji/">
-    <img src="https://img.shields.io/badge/Current_Streak-168_Days-orange?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode Streak" />
+    <img src="https://img.shields.io/badge/Current_Streak-169_Days-orange?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode Streak" />
   </a>&nbsp;&nbsp;
   <a href="https://leetcode.com/u/calligraphyguruji/">
-    <img src="https://img.shields.io/badge/Active_Days-0_Days-blue?style=for-the-badge&logo=calendar&logoColor=white" alt="Active Days" />
+    <img src="https://img.shields.io/badge/Active_Days-1_Days-blue?style=for-the-badge&logo=calendar&logoColor=white" alt="Active Days" />
   </a>&nbsp;&nbsp;
   <a href="https://leetcode.com/u/calligraphyguruji/">
-    <img src="https://img.shields.io/badge/Problems_Solved-391-2ecc71?style=for-the-badge&logo=codeforces&logoColor=white" alt="Solved" />
+    <img src="https://img.shields.io/badge/Problems_Solved-392-2ecc71?style=for-the-badge&logo=codeforces&logoColor=white" alt="Solved" />
   </a>
 </p>
 
 | Metric | Count | Percentage |
 |:---|:---:|:---:|
-| 🟢 **Easy** | 118 | 30.2% |
-| 🟡 **Medium** | 227 | 58.1% |
-| 🔴 **Hard** | 46 | 11.8% |
-| 🎯 **Total Solved** | **391** | **100%** |
-| 🔥 **Current Streak** | **168 Days** | — |
-| 📅 **Total Active Days** | **0 Days** | — |
+| 🟢 **Easy** | 119 | 30.4% |
+| 🟡 **Medium** | 227 | 57.9% |
+| 🔴 **Hard** | 46 | 11.7% |
+| 🎯 **Total Solved** | **392** | **100%** |
+| 🔥 **Current Streak** | **169 Days** | — |
+| 📅 **Total Active Days** | **1 Days** | — |
 
 </div>
 
@@ -741,6 +741,7 @@ public:
 | 0263 | [Ugly Number](https://leetcode.com/problems/ugly-number/) | 🟢 `Easy` | [🔢 Math & Number Theory](Math/) | [Problem](Math/0263-ugly-number/) | [Solution](Math/0263-ugly-number/0263-ugly-number.cpp) |
 | 0264 | [Ugly Number II](https://leetcode.com/problems/ugly-number-ii/) | 🟡 `Medium` | [🧩 Dynamic Programming](DynamicProgramming/) | [Problem](DynamicProgramming/0264-ugly-number-ii/) | [Solution](DynamicProgramming/0264-ugly-number-ii/0264-ugly-number-ii.cpp) |
 | 0268 | [Missing Number](https://leetcode.com/problems/missing-number/) | 🟢 `Easy` | [⚡ Bit Manipulation](BitManipulation/) | [Problem](BitManipulation/0268-missing-number/) | [Solution](BitManipulation/0268-missing-number/0268-missing-number.cpp) |
+| 0278 | [First Bad Version](https://leetcode.com/problems/first-bad-version/) | 🟢 `Easy` | [🔍 Binary Search](BinarySearch/) | [Problem](BinarySearch/0278-first-bad-version/) | [Solution](BinarySearch/0278-first-bad-version/0278-first-bad-version.cpp) |
 | 0279 | [Perfect Squares](https://leetcode.com/problems/perfect-squares/) | 🟡 `Medium` | [🧩 Dynamic Programming](DynamicProgramming/) | [Problem](DynamicProgramming/0279-perfect-squares/) | [Solution](DynamicProgramming/0279-perfect-squares/0279-perfect-squares.cpp) |
 | 0287 | [Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number/) | 🟡 `Medium` | [📦 Arrays & Hashing](Arrays/) | [Problem](Arrays/0287-find-the-duplicate-number/) | [Solution](Arrays/0287-find-the-duplicate-number/0287-find-the-duplicate-number.cpp) |
 | 0297 | [Serialize and Deserialize Binary Tree](https://leetcode.com/problems/serialize-and-deserialize-binary-tree/) | 🔴 `Hard` | [🌳 Trees & Binary Search Trees](Trees/) | [Problem](Trees/0297-serialize-and-deserialize-binary-tree/) | [Solution](Trees/0297-serialize-and-deserialize-binary-tree/0297-serialize-and-deserialize-binary-tree.cpp) |

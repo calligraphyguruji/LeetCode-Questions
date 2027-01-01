@@ -32,7 +32,7 @@ The goal is simple: **practice daily, think deeply, and get better at solving pr
     <img src="https://img.shields.io/badge/Current_Streak-168_Days-orange?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode Streak" />
   </a>&nbsp;&nbsp;
   <a href="https://leetcode.com/u/calligraphyguruji/">
-    <img src="https://img.shields.io/badge/Active_Days-282_Days-blue?style=for-the-badge&logo=calendar&logoColor=white" alt="Active Days" />
+    <img src="https://img.shields.io/badge/Active_Days-0_Days-blue?style=for-the-badge&logo=calendar&logoColor=white" alt="Active Days" />
   </a>&nbsp;&nbsp;
   <a href="https://leetcode.com/u/calligraphyguruji/">
     <img src="https://img.shields.io/badge/Problems_Solved-391-2ecc71?style=for-the-badge&logo=codeforces&logoColor=white" alt="Solved" />
@@ -46,7 +46,7 @@ The goal is simple: **practice daily, think deeply, and get better at solving pr
 | 🔴 **Hard** | 46 | 11.8% |
 | 🎯 **Total Solved** | **391** | **100%** |
 | 🔥 **Current Streak** | **168 Days** | — |
-| 📅 **Total Active Days** | **282 Days** | — |
+| 📅 **Total Active Days** | **0 Days** | — |
 
 </div>
 

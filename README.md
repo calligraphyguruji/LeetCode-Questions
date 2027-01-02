@@ -1706,6 +1706,7 @@ This repository is created **purely for learning and educational purposes**. The
 | [0567-permutation-in-string](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0567-permutation-in-string) |
 | [0678-valid-parenthesis-string](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0678-valid-parenthesis-string) |
 | [0763-partition-labels](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0763-partition-labels) |
+| [0796-rotate-string](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0796-rotate-string) |
 | [0831-masking-personal-information](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0831-masking-personal-information) |
 | [0981-time-based-key-value-store](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0981-time-based-key-value-store) |
 | [1202-smallest-string-with-swaps](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/1202-smallest-string-with-swaps) |
@@ -2048,6 +2049,7 @@ This repository is created **purely for learning and educational purposes**. The
 | ------- |
 | [0459-repeated-substring-pattern](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0459-repeated-substring-pattern) |
 | [0572-subtree-of-another-tree](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0572-subtree-of-another-tree) |
+| [0796-rotate-string](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0796-rotate-string) |
 | [2301-match-substring-after-replacement](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/2301-match-substring-after-replacement) |
 ## Hash Function
 |  |

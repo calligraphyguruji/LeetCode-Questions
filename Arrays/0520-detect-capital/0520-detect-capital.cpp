@@ -1,5 +1,20 @@
 class Solution {
 public:
+    //Approach: Capitals Counting
+
+   // Time Complexity = O(n) =>
+    /*
+    * Single loop traverses every character in word once.
+    * n = word.size()
+    * Final 3 case checks run in O(1).
+    */
+
+    // Space Complexity = O(1) =>
+    /*
+    * Only constant extra variables used (n, capitalCount).
+    * No extra arrays, strings, or data structures created.
+    */
+
     bool detectCapitalUse(string word) {
         
         int n = word.size();

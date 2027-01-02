@@ -1,13 +1,13 @@
 {
   "source": "https://leetcode.com/graphql/",
-  "last_verified_at": "2027-01-02T09:18:51.044089+00:00",
+  "last_verified_at": "2027-01-02T09:44:49.670025+00:00",
   "stats": {
     "username": "calligraphyguruji",
     "calendar_year": 2027,
-    "easy": 121,
+    "easy": 122,
     "medium": 228,
     "hard": 47,
-    "solved": 396,
+    "solved": 397,
     "current_streak": 170,
     "active_days": 2,
     "streak_basis": "consecutive public submission-calendar days (UTC)",

@@ -1,5 +1,24 @@
 class Solution {
 public:
+    //Approach: Reverse Single-Pass + Lookup-Table Masking
+
+    //Time Complexity = O(n) =>
+    /*
+    * s.find('@') scans up to n chars -> O(n).
+    * Email branch lowercases and appends domain (n - at chars) -> O(n).
+    * Phone branch scans s once right-to-left -> O(n), reverses 4 chars -> O(1).
+    * Total: O(n) (bounded O(1) since n <= 40).
+    */
+
+    //Space Complexity = O(n) output | O(1) auxiliary =>
+    /*
+    * Email branch: output string ans stores up to n + 5 chars -> O(n).
+    * Phone branch: digits (int), last4 (max 4 chars), country (fixed 4 entries),
+    *               and output (max 17 chars) -> O(1).
+    * Auxiliary space (excluding output): O(1).
+    */
+
+
     string maskPII(string s) {
                 
         //1.) Initialization

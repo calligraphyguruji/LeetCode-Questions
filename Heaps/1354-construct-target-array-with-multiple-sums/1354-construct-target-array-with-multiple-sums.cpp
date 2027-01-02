@@ -1,5 +1,25 @@
 class Solution {
 public:
+    //Approach: Reverse Greedy + Max-Heap + Modulo Optimization 
+
+    //Time Complexity = O(n log n + log S * log n) =>  (S = sum(target))
+    /*
+    * Building max-heap with n pushes takes O(n log n)
+    * (becomes O(n) if built with heapify constructor).
+    * Each modulo step shrinks totalSum to < (2/3) * totalSum,
+    * so the while loop runs at most O(log S) times.
+    * Each iteration does 1 pop + 1 push on heap of size n -> O(log n).
+    * Note: S <= n * maxVal, so log S = O(log n + log maxVal).
+    * Total (current code): O(n log n + log S * log n)
+    * Total (with heapify): O(n + log S * log n)
+    */
+
+    //Space Complexity = O(n) =>
+    /*
+    * Max-heap (pq) stores n integers -> O(n) auxiliary space.
+    * Remaining variables (totalSum, rest, maxVal, prev) and bool output -> O(1).
+    */
+
     bool isPossible(vector<int>& target) {
         
         //Step 1: Initialization
@@ -51,6 +71,7 @@ public:
             pq.push(prev);
         }
 
+        //fallback Condition
         return false;
     
     }

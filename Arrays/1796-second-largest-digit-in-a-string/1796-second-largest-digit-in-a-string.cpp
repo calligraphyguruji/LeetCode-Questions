@@ -1,5 +1,22 @@
 class Solution {
 public:
+    //Approach: Second Largest Digit Finding
+
+    //Time Complexity = O(n) =>
+    /* 
+    * Sinle loop at most runs n times : O(n)
+    * Work in per iteration is constant 
+    * Check only some if else if conditions : O(1)
+    * Total Work : O(n * 1) = O(n)
+    */
+
+    //Space Complexity = O(1) =>
+    /* 
+    * No extra data structurs created for storage.
+    * Only a few variables are used : O(1) space.
+    */
+
+    
     int secondHighest(string s) {
         
         //1.) Initialization

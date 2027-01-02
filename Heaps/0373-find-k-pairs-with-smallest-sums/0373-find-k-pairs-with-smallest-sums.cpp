@@ -1,5 +1,24 @@
 class Solution {
 public:
+    //Approach: Min-Heap Based Top Smallest {Sum, u, v} Storing
+
+   
+    //Time Complexity = O(k * log(min(m, k))) =>
+    /*
+    * Seeding loop runs min(m, k) times; each heap push takes O(log(min(m, k))).
+    * Main while loop runs at most k times; each iteration does 1 pop + at most 1 push.
+    * Heap size never exceeds min(m, k), so each pop/push takes O(log(min(m, k))).
+    * Total = O(min(m, k) * log(min(m, k)) + k * log(min(m, k))) = O(k * log(min(m, k))).
+    */
+
+    //Space Complexity = O(min(m, k)) =>
+    /*
+    * Auxiliary space: min-heap stores at most min(m, k) tuples => O(min(m, k)).
+    * Output space: result vector stores k pairs => O(k) (excluded from auxiliary space).
+    */
+
+
+
     typedef tuple<int, int, int> T;
     vector<vector<int>> kSmallestPairs(vector<int>& nums1, vector<int>& nums2, int k) {
         

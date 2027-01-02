@@ -35,16 +35,16 @@ The goal is simple: **practice daily, think deeply, and get better at solving pr
     <img src="https://img.shields.io/badge/Active_Days-2_Days-blue?style=for-the-badge&logo=calendar&logoColor=white" alt="Active Days" />
   </a>&nbsp;&nbsp;
   <a href="https://leetcode.com/u/calligraphyguruji/">
-    <img src="https://img.shields.io/badge/Problems_Solved-395-2ecc71?style=for-the-badge&logo=codeforces&logoColor=white" alt="Solved" />
+    <img src="https://img.shields.io/badge/Problems_Solved-396-2ecc71?style=for-the-badge&logo=codeforces&logoColor=white" alt="Solved" />
   </a>
 </p>
 
 | Metric | Count | Percentage |
 |:---|:---:|:---:|
-| 🟢 **Easy** | 120 | 30.4% |
-| 🟡 **Medium** | 228 | 57.7% |
+| 🟢 **Easy** | 121 | 30.6% |
+| 🟡 **Medium** | 228 | 57.6% |
 | 🔴 **Hard** | 47 | 11.9% |
-| 🎯 **Total Solved** | **395** | **100%** |
+| 🎯 **Total Solved** | **396** | **100%** |
 | 🔥 **Current Streak** | **170 Days** | — |
 | 📅 **Total Active Days** | **2 Days** | — |
 
@@ -781,6 +781,7 @@ public:
 | 0513 | [Find Bottom Left Tree Value](https://leetcode.com/problems/find-bottom-left-tree-value/) | 🟡 `Medium` | [🌳 Trees & Binary Search Trees](Trees/) | [Problem](Trees/0513-find-bottom-left-tree-value/) | [Solution](Trees/0513-find-bottom-left-tree-value/0513-find-bottom-left-tree-value.cpp) |
 | 0515 | [Find Largest Value in Each Tree Row](https://leetcode.com/problems/find-largest-value-in-each-tree-row/) | 🟡 `Medium` | [🌳 Trees & Binary Search Trees](Trees/) | [Problem](Trees/0515-find-largest-value-in-each-tree-row/) | [Solution](Trees/0515-find-largest-value-in-each-tree-row/0515-find-largest-value-in-each-tree-row.cpp) |
 | 0516 | [Longest Palindromic Subsequence](https://leetcode.com/problems/longest-palindromic-subsequence/) | 🟡 `Medium` | [🧩 Dynamic Programming](DynamicProgramming/) | [Problem](DynamicProgramming/0516-longest-palindromic-subsequence/) | [Solution](DynamicProgramming/0516-longest-palindromic-subsequence/0516-longest-palindromic-subsequence.cpp) |
+| 0520 | [Detect Capital](https://leetcode.com/problems/detect-capital/) | 🟢 `Easy` | [📦 Arrays & Hashing](Arrays/) | [Problem](Arrays/0520-detect-capital/) | [Solution](Arrays/0520-detect-capital/0520-detect-capital.cpp) |
 | 0540 | [Single Element in a Sorted Array](https://leetcode.com/problems/single-element-in-a-sorted-array/) | 🟡 `Medium` | [🔍 Binary Search](BinarySearch/) | [Problem](BinarySearch/0540-single-element-in-a-sorted-array/) | [Solution](BinarySearch/0540-single-element-in-a-sorted-array/0540-single-element-in-a-sorted-array.cpp) |
 | 0542 | [01 Matrix](https://leetcode.com/problems/01-matrix/) | 🟡 `Medium` | [🕸️ Graphs & BFS/DFS](Graphs/) | [Problem](Graphs/0542-01-matrix/) | [Solution](Graphs/0542-01-matrix/0542-01-matrix.cpp) |
 | 0543 | [Diameter of Binary Tree](https://leetcode.com/problems/diameter-of-binary-tree/) | 🟢 `Easy` | [🌳 Trees & Binary Search Trees](Trees/) | [Problem](Trees/0543-diameter-of-binary-tree/) | [Solution](Trees/0543-diameter-of-binary-tree/0543-diameter-of-binary-tree.cpp) |

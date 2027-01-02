@@ -1,5 +1,22 @@
 class Solution {
 public:
+    //Approach: Bounded KMP with Modulo Indexing
+
+    // Time Complexity = O(n + m) =>
+    /*
+    * Step 2 (LPS build): scans b once -> O(m).
+    * Step 3 (KMP scan): i runs from 0 to limit - 1, where limit = (ceil(m / n) + 1) * n < m + 2n.
+    * j increments at most once per i step and only decreases on lps jumps -> O(n + m) total.
+    * Total: O(m) + O(n + m) = O(n + m).
+    */
+
+    // Space Complexity = O(m) =>
+    /*
+    * lps vector stores m integers -> O(m) auxiliary space.
+    * No repeated string is allocated (a[i % n] reads virtually) -> O(1) extra text space.
+    * Total: O(m).
+    */
+
     int repeatedStringMatch(string a, string b) {
         // Step 1: Initialization
         // Compute minimum repeats k = ceil(m / n) and max text length limit = (k + 1) * n.

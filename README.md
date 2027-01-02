@@ -35,16 +35,16 @@ The goal is simple: **practice daily, think deeply, and get better at solving pr
     <img src="https://img.shields.io/badge/Active_Days-2_Days-blue?style=for-the-badge&logo=calendar&logoColor=white" alt="Active Days" />
   </a>&nbsp;&nbsp;
   <a href="https://leetcode.com/u/calligraphyguruji/">
-    <img src="https://img.shields.io/badge/Problems_Solved-393-2ecc71?style=for-the-badge&logo=codeforces&logoColor=white" alt="Solved" />
+    <img src="https://img.shields.io/badge/Problems_Solved-394-2ecc71?style=for-the-badge&logo=codeforces&logoColor=white" alt="Solved" />
   </a>
 </p>
 
 | Metric | Count | Percentage |
 |:---|:---:|:---:|
 | 🟢 **Easy** | 120 | 30.5% |
-| 🟡 **Medium** | 227 | 57.8% |
+| 🟡 **Medium** | 228 | 57.9% |
 | 🔴 **Hard** | 46 | 11.7% |
-| 🎯 **Total Solved** | **393** | **100%** |
+| 🎯 **Total Solved** | **394** | **100%** |
 | 🔥 **Current Streak** | **170 Days** | — |
 | 📅 **Total Active Days** | **2 Days** | — |
 
@@ -758,6 +758,7 @@ public:
 | 0365 | [Water and Jug Problem](https://leetcode.com/problems/water-and-jug-problem/) | 🟡 `Medium` | [🕸️ Graphs & BFS/DFS](Graphs/) | [Problem](Graphs/0365-water-and-jug-problem/) | [Solution](Graphs/0365-water-and-jug-problem/0365-water-and-jug-problem.cpp) |
 | 0368 | [Largest Divisible Subset](https://leetcode.com/problems/largest-divisible-subset/) | 🟡 `Medium` | [🧩 Dynamic Programming](DynamicProgramming/) | [Problem](DynamicProgramming/0368-largest-divisible-subset/) | [Solution](DynamicProgramming/0368-largest-divisible-subset/0368-largest-divisible-subset.cpp) |
 | 0371 | [Sum of Two Integers](https://leetcode.com/problems/sum-of-two-integers/) | 🟡 `Medium` | [⚡ Bit Manipulation](BitManipulation/) | [Problem](BitManipulation/0371-sum-of-two-integers/) | [Solution](BitManipulation/0371-sum-of-two-integers/0371-sum-of-two-integers.cpp) |
+| 0373 | [Find K Pairs with Smallest Sums](https://leetcode.com/problems/find-k-pairs-with-smallest-sums/) | 🟡 `Medium` | [⛰️ Heaps & Priority Queues](Heaps/) | [Problem](Heaps/0373-find-k-pairs-with-smallest-sums/) | [Solution](Heaps/0373-find-k-pairs-with-smallest-sums/0373-find-k-pairs-with-smallest-sums.cpp) |
 | 0378 | [Kth Smallest Element in a Sorted Matrix](https://leetcode.com/problems/kth-smallest-element-in-a-sorted-matrix/) | 🟡 `Medium` | [⛰️ Heaps & Priority Queues](Heaps/) | [Problem](Heaps/0378-kth-smallest-element-in-a-sorted-matrix/) | [Solution](Heaps/0378-kth-smallest-element-in-a-sorted-matrix/0378-kth-smallest-element-in-a-sorted-matrix.cpp) |
 | 0387 | [First Unique Character in a String](https://leetcode.com/problems/first-unique-character-in-a-string/) | 🟢 `Easy` | [📦 Arrays & Hashing](Arrays/) | [Problem](Arrays/0387-first-unique-character-in-a-string/) | [Solution](Arrays/0387-first-unique-character-in-a-string/0387-first-unique-character-in-a-string.cpp) |
 | 0410 | [Split Array Largest Sum](https://leetcode.com/problems/split-array-largest-sum/) | 🔴 `Hard` | [🔍 Binary Search](BinarySearch/) | [Problem](BinarySearch/0410-split-array-largest-sum/) | [Solution](BinarySearch/0410-split-array-largest-sum/0410-split-array-largest-sum.cpp) |

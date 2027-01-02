@@ -1,5 +1,21 @@
 class Solution {
 public:
+    //Approach: String Concatenation (String Doubling) + Substring Search
+
+    // Time Complexity = O(n) avg, O(n^2) worst =>
+    /*
+    * Length check takes O(1).
+    * Concatenating s + s takes O(n) to copy 2n characters.
+    * std::string::find runs in O(n) typical, O(n^2) worst-case (e.g., repeated chars).
+    * Use KMP / Z-algorithm on s + s for guaranteed O(n) worst-case time.
+    */
+
+    // Space Complexity = O(n) => (NOT O(1))
+    /*
+    * doubled = s + s allocates a new string of size 2n -> O(n) auxiliary space.
+    * Only boolean result is returned -> O(1) output space.
+    */
+
     bool rotateString(string s, string goal) {
         
         // Step 1 — Length Guard: Unequal strings cannot be rotations; prevents false partial matches.

@@ -35,16 +35,16 @@ The goal is simple: **practice daily, think deeply, and get better at solving pr
     <img src="https://img.shields.io/badge/Active_Days-2_Days-blue?style=for-the-badge&logo=calendar&logoColor=white" alt="Active Days" />
   </a>&nbsp;&nbsp;
   <a href="https://leetcode.com/u/calligraphyguruji/">
-    <img src="https://img.shields.io/badge/Problems_Solved-400-2ecc71?style=for-the-badge&logo=codeforces&logoColor=white" alt="Solved" />
+    <img src="https://img.shields.io/badge/Problems_Solved-401-2ecc71?style=for-the-badge&logo=codeforces&logoColor=white" alt="Solved" />
   </a>
 </p>
 
 | Metric | Count | Percentage |
 |:---|:---:|:---:|
-| 🟢 **Easy** | 124 | 31.0% |
-| 🟡 **Medium** | 229 | 57.2% |
-| 🔴 **Hard** | 47 | 11.8% |
-| 🎯 **Total Solved** | **400** | **100%** |
+| 🟢 **Easy** | 124 | 30.9% |
+| 🟡 **Medium** | 230 | 57.4% |
+| 🔴 **Hard** | 47 | 11.7% |
+| 🎯 **Total Solved** | **401** | **100%** |
 | 🔥 **Current Streak** | **170 Days** | — |
 | 📅 **Total Active Days** | **2 Days** | — |
 
@@ -801,6 +801,7 @@ public:
 | 0672 | [Bulb Switcher II](https://leetcode.com/problems/bulb-switcher-ii/) | 🟡 `Medium` | [🕸️ Graphs & BFS/DFS](Graphs/) | [Problem](Graphs/0672-bulb-switcher-ii/) | [Solution](Graphs/0672-bulb-switcher-ii/0672-bulb-switcher-ii.cpp) |
 | 0678 | [Valid Parenthesis String](https://leetcode.com/problems/valid-parenthesis-string/) | 🟡 `Medium` | [💡 Greedy Algorithms](Greedy/) | [Problem](Greedy/0678-valid-parenthesis-string/) | [Solution](Greedy/0678-valid-parenthesis-string/0678-valid-parenthesis-string.cpp) |
 | 0684 | [Redundant Connection](https://leetcode.com/problems/redundant-connection/) | 🟡 `Medium` | [🕸️ Graphs & BFS/DFS](Graphs/) | [Problem](Graphs/0684-redundant-connection/) | [Solution](Graphs/0684-redundant-connection/0684-redundant-connection.cpp) |
+| 0686 | [Repeated String Match](https://leetcode.com/problems/repeated-string-match/) | 🟡 `Medium` | [📦 Arrays & Hashing](Arrays/) | [Problem](Arrays/0686-repeated-string-match/) | [Solution](Arrays/0686-repeated-string-match/0686-repeated-string-match.cpp) |
 | 0695 | [Max Area of Island](https://leetcode.com/problems/max-area-of-island/) | 🟡 `Medium` | [🕸️ Graphs & BFS/DFS](Graphs/) | [Problem](Graphs/0695-max-area-of-island/) | [Solution](Graphs/0695-max-area-of-island/0695-max-area-of-island.cpp) |
 | 0703 | [Kth Largest Element in a Stream](https://leetcode.com/problems/kth-largest-element-in-a-stream/) | 🟢 `Easy` | [⛰️ Heaps & Priority Queues](Heaps/) | [Problem](Heaps/0703-kth-largest-element-in-a-stream/) | [Solution](Heaps/0703-kth-largest-element-in-a-stream/0703-kth-largest-element-in-a-stream.cpp) |
 | 0704 | [Binary Search](https://leetcode.com/problems/binary-search/) | 🟢 `Easy` | [🔍 Binary Search](BinarySearch/) | [Problem](BinarySearch/0704-binary-search/) | [Solution](BinarySearch/0704-binary-search/0704-binary-search.cpp) |

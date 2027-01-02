@@ -35,16 +35,16 @@ The goal is simple: **practice daily, think deeply, and get better at solving pr
     <img src="https://img.shields.io/badge/Active_Days-2_Days-blue?style=for-the-badge&logo=calendar&logoColor=white" alt="Active Days" />
   </a>&nbsp;&nbsp;
   <a href="https://leetcode.com/u/calligraphyguruji/">
-    <img src="https://img.shields.io/badge/Problems_Solved-398-2ecc71?style=for-the-badge&logo=codeforces&logoColor=white" alt="Solved" />
+    <img src="https://img.shields.io/badge/Problems_Solved-400-2ecc71?style=for-the-badge&logo=codeforces&logoColor=white" alt="Solved" />
   </a>
 </p>
 
 | Metric | Count | Percentage |
 |:---|:---:|:---:|
-| 🟢 **Easy** | 122 | 30.7% |
-| 🟡 **Medium** | 229 | 57.5% |
+| 🟢 **Easy** | 124 | 31.0% |
+| 🟡 **Medium** | 229 | 57.2% |
 | 🔴 **Hard** | 47 | 11.8% |
-| 🎯 **Total Solved** | **398** | **100%** |
+| 🎯 **Total Solved** | **400** | **100%** |
 | 🔥 **Current Streak** | **170 Days** | — |
 | 📅 **Total Active Days** | **2 Days** | — |
 
@@ -771,6 +771,7 @@ public:
 | 0448 | [Find All Numbers Disappeared in an Array](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/) | 🟢 `Easy` | [📦 Arrays & Hashing](Arrays/) | [Problem](Arrays/0448-find-all-numbers-disappeared-in-an-array/) | [Solution](Arrays/0448-find-all-numbers-disappeared-in-an-array/0448-find-all-numbers-disappeared-in-an-array.cpp) |
 | 0450 | [Delete Node in a BST](https://leetcode.com/problems/delete-node-in-a-bst/) | 🟡 `Medium` | [🌳 Trees & Binary Search Trees](Trees/) | [Problem](Trees/0450-delete-node-in-a-bst/) | [Solution](Trees/0450-delete-node-in-a-bst/0450-delete-node-in-a-bst.cpp) |
 | 0453 | [Minimum Moves to Equal Array Elements](https://leetcode.com/problems/minimum-moves-to-equal-array-elements/) | 🟡 `Medium` | [🔢 Math & Number Theory](Math/) | [Problem](Math/0453-minimum-moves-to-equal-array-elements/) | [Solution](Math/0453-minimum-moves-to-equal-array-elements/0453-minimum-moves-to-equal-array-elements.cpp) |
+| 0459 | [Repeated Substring Pattern](https://leetcode.com/problems/repeated-substring-pattern/) | 🟢 `Easy` | [📦 Arrays & Hashing](Arrays/) | [Problem](Arrays/0459-repeated-substring-pattern/) | [Solution](Arrays/0459-repeated-substring-pattern/0459-repeated-substring-pattern.cpp) |
 | 0462 | [Minimum Moves to Equal Array Elements II](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-ii/) | 🟡 `Medium` | [🔢 Math & Number Theory](Math/) | [Problem](Math/0462-minimum-moves-to-equal-array-elements-ii/) | [Solution](Math/0462-minimum-moves-to-equal-array-elements-ii/0462-minimum-moves-to-equal-array-elements-ii.cpp) |
 | 0482 | [License Key Formatting](https://leetcode.com/problems/license-key-formatting/) | 🟢 `Easy` | [📦 Arrays & Hashing](Arrays/) | [Problem](Arrays/0482-license-key-formatting/) | [Solution](Arrays/0482-license-key-formatting/0482-license-key-formatting.cpp) |
 | 0485 | [Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/) | 🟢 `Easy` | [📦 Arrays & Hashing](Arrays/) | [Problem](Arrays/0485-max-consecutive-ones/) | [Solution](Arrays/0485-max-consecutive-ones/0485-max-consecutive-ones.cpp) |
@@ -813,6 +814,7 @@ public:
 | 0783 | [Minimum Distance Between BST Nodes](https://leetcode.com/problems/minimum-distance-between-bst-nodes/) | 🟢 `Easy` | [🌳 Trees & Binary Search Trees](Trees/) | [Problem](Trees/0783-minimum-distance-between-bst-nodes/) | [Solution](Trees/0783-minimum-distance-between-bst-nodes/0783-minimum-distance-between-bst-nodes.cpp) |
 | 0785 | [Is Graph Bipartite?](https://leetcode.com/problems/is-graph-bipartite/) | 🟡 `Medium` | [🕸️ Graphs & BFS/DFS](Graphs/) | [Problem](Graphs/0785-is-graph-bipartite/) | [Solution](Graphs/0785-is-graph-bipartite/0785-is-graph-bipartite.cpp) |
 | 0787 | [Cheapest Flights Within K Stops](https://leetcode.com/problems/cheapest-flights-within-k-stops/) | 🟡 `Medium` | [🕸️ Graphs & BFS/DFS](Graphs/) | [Problem](Graphs/0787-cheapest-flights-within-k-stops/) | [Solution](Graphs/0787-cheapest-flights-within-k-stops/0787-cheapest-flights-within-k-stops.cpp) |
+| 0796 | [Rotate String](https://leetcode.com/problems/rotate-string/) | 🟢 `Easy` | [📦 Arrays & Hashing](Arrays/) | [Problem](Arrays/0796-rotate-string/) | [Solution](Arrays/0796-rotate-string/0796-rotate-string.cpp) |
 | 0797 | [All Paths From Source to Target](https://leetcode.com/problems/all-paths-from-source-to-target/) | 🟡 `Medium` | [🕸️ Graphs & BFS/DFS](Graphs/) | [Problem](Graphs/0797-all-paths-from-source-to-target/) | [Solution](Graphs/0797-all-paths-from-source-to-target/0797-all-paths-from-source-to-target.cpp) |
 | 0814 | [Binary Tree Pruning](https://leetcode.com/problems/binary-tree-pruning/) | 🟡 `Medium` | [🌳 Trees & Binary Search Trees](Trees/) | [Problem](Trees/0814-binary-tree-pruning/) | [Solution](Trees/0814-binary-tree-pruning/0814-binary-tree-pruning.cpp) |
 | 0831 | [Masking Personal Information](https://leetcode.com/problems/masking-personal-information/) | 🟡 `Medium` | [📦 Arrays & Hashing](Arrays/) | [Problem](Arrays/0831-masking-personal-information/) | [Solution](Arrays/0831-masking-personal-information/0831-masking-personal-information.cpp) |

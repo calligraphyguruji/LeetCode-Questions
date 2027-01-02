@@ -1705,6 +1705,7 @@ This repository is created **purely for learning and educational purposes**. The
 | [0567-permutation-in-string](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0567-permutation-in-string) |
 | [0678-valid-parenthesis-string](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0678-valid-parenthesis-string) |
 | [0763-partition-labels](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0763-partition-labels) |
+| [0831-masking-personal-information](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0831-masking-personal-information) |
 | [0981-time-based-key-value-store](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0981-time-based-key-value-store) |
 | [1202-smallest-string-with-swaps](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/1202-smallest-string-with-swaps) |
 | [1796-second-largest-digit-in-a-string](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/1796-second-largest-digit-in-a-string) |

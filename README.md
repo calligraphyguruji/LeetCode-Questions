@@ -1700,6 +1700,7 @@ This repository is created **purely for learning and educational purposes**. The
 | [0212-word-search-ii](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0212-word-search-ii) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0424-longest-repeating-character-replacement](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0424-longest-repeating-character-replacement) |
+| [0459-repeated-substring-pattern](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0459-repeated-substring-pattern) |
 | [0482-license-key-formatting](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0482-license-key-formatting) |
 | [0520-detect-capital](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0520-detect-capital) |
 | [0567-permutation-in-string](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0567-permutation-in-string) |
@@ -2045,6 +2046,7 @@ This repository is created **purely for learning and educational purposes**. The
 ## String Matching
 |  |
 | ------- |
+| [0459-repeated-substring-pattern](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0459-repeated-substring-pattern) |
 | [0572-subtree-of-another-tree](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0572-subtree-of-another-tree) |
 | [2301-match-substring-after-replacement](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/2301-match-substring-after-replacement) |
 ## Hash Function
@@ -2162,6 +2164,14 @@ This repository is created **purely for learning and educational purposes**. The
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0278-first-bad-version) |
+## Z Algorithm
+|  |
+| ------- |
+| [0459-repeated-substring-pattern](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0459-repeated-substring-pattern) |
+## Knuth–Morris–Pratt Algorithm
+|  |
+| ------- |
+| [0459-repeated-substring-pattern](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0459-repeated-substring-pattern) |
 <!---LeetCode Topics End-->
 
 <!-- NEETCODE150:START -->

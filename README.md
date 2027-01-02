@@ -1707,6 +1707,7 @@ This repository is created **purely for learning and educational purposes**. The
 | [0520-detect-capital](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0520-detect-capital) |
 | [0567-permutation-in-string](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0567-permutation-in-string) |
 | [0678-valid-parenthesis-string](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0678-valid-parenthesis-string) |
+| [0686-repeated-string-match](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0686-repeated-string-match) |
 | [0763-partition-labels](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0763-partition-labels) |
 | [0796-rotate-string](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0796-rotate-string) |
 | [0831-masking-personal-information](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0831-masking-personal-information) |
@@ -2051,6 +2052,7 @@ This repository is created **purely for learning and educational purposes**. The
 | ------- |
 | [0459-repeated-substring-pattern](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0459-repeated-substring-pattern) |
 | [0572-subtree-of-another-tree](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0572-subtree-of-another-tree) |
+| [0686-repeated-string-match](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0686-repeated-string-match) |
 | [0796-rotate-string](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0796-rotate-string) |
 | [2301-match-substring-after-replacement](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/2301-match-substring-after-replacement) |
 ## Hash Function
@@ -2172,10 +2174,16 @@ This repository is created **purely for learning and educational purposes**. The
 |  |
 | ------- |
 | [0459-repeated-substring-pattern](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0459-repeated-substring-pattern) |
+| [0686-repeated-string-match](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0686-repeated-string-match) |
 ## Knuth–Morris–Pratt Algorithm
 |  |
 | ------- |
 | [0459-repeated-substring-pattern](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0459-repeated-substring-pattern) |
+| [0686-repeated-string-match](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0686-repeated-string-match) |
+## Boyer–Moore String-Search Algorithm
+|  |
+| ------- |
+| [0686-repeated-string-match](https://github.com/calligraphyguruji/LeetCode-Questions/tree/master/0686-repeated-string-match) |
 <!---LeetCode Topics End-->
 
 <!-- NEETCODE150:START -->
